@@ -27,7 +27,7 @@ export const DEVICES: Pillar[] = [
       primary: {
         label: "Ask about my Hisense model",
         message:
-          "Hello, I have a Hisense [exact model] in [country]. I searched the TV’s app store for [player]. The result was [listed or missing]. Can you help me check my setup?",
+          "Hello, I have a Hisense [exact model] in [country]. The TV displays [software version]. I searched the TV’s app store for [player]. The result was [listed or missing]. Can you help me check my setup?",
         ref: "Device-Hisense-Hero",
       },
       secondary: { label: "Check my TV", href: "#install" },
@@ -37,19 +37,20 @@ export const DEVICES: Pillar[] = [
         id: "compatibility",
         h2: "Which VIDAA version does my Hisense model use?",
         paragraphs: [
-          "Hisense publishes the user interface in the specifications for each model. These South African listings identify two different VIDAA versions. To check a particular player, open the store on your own TV.",
+          "For the 75A6H, the South African product sheet gives VIDAA U4.2 as the user interface. Hisense’s Disney+ support table lists that same model twice, once under U4 4K and once under U5 4K. Before installing a player, record the software version shown in your own TV’s settings, then search for the player in its store.",
         ],
         table: {
           caption: "VIDAA versions listed by Hisense South Africa",
-          columns: ["Hisense model", "Published interface"],
+          columns: ["Hisense model", "Interface on the product sheet", "Software in the Disney+ support table"],
           rows: [
-            ["32A4H", "VIDAA U5"],
-            ["75A6H", "VIDAA U4.2"],
+            ["32A4H", "VIDAA U5", "U5 2K"],
+            ["75A6H", "VIDAA U4.2", "U4 4K and U5 4K (two entries)"],
           ],
         },
         sources: [
           { label: "Hisense South Africa: 32A4H specifications", href: "https://hisense.co.za/products/32a4h-smart-tv/" },
           { label: "Hisense South Africa: 75A6H specifications", href: "https://hisense.co.za/products/hisense-75a6h-uhd-4k-tv/" },
+          { label: "Hisense South Africa: Disney+ software table by TV model", href: "https://hisense.co.za/knowledge-center/" },
           { label: "Hisense South Africa: regional app availability", href: "https://hisense.co.za/technology/vidaa/" },
         ],
       },
@@ -57,7 +58,7 @@ export const DEVICES: Pillar[] = [
         id: "install",
         h2: "How do I check a player on my own TV?",
         bullets: [
-          "Read the full model code from the label on your TV or its box. Note the country where you use the set.",
+          "Read the full model code from the label on your TV or its box. Record the software version shown in the TV’s settings and the country where you use it.",
           "Open the apps section on the TV. Search for the player by name and check the publisher, price and supported login method in its listing.",
           "If the player is listed and suits your setup, install it from the TV’s store. Test a source you are authorised to watch before choosing a plan.",
         ],
@@ -85,7 +86,7 @@ export const DEVICES: Pillar[] = [
       },
       {
         q: "What information will help support check my TV?",
-        a: "Share the model code, country, player name and the result of the store search. Keep account passwords and private playlist links out of the message.",
+        a: "Share the model code, the software version displayed on the TV, your country, the player name and the result of the store search. Keep account passwords and private playlist links out of the message.",
       },
     ],
     related: [
