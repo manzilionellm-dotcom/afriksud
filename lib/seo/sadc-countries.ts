@@ -243,7 +243,7 @@ export const SADC_COUNTRIES: SadcCountry[] = [
     cities: ["Lusaka", "Kitwe", "Ndola", "Kabwe", "Chingola", "Livingstone"],
     localChannels: ["ZNBC TV1", "ZNBC TV2", "ZNBC TV3", "MUVI TV", "Diamond TV"],
     isps: ["MTN Zambia", "Airtel Zambia", "Zamtel", "Liquid Zambia"],
-    payments: ["MTN MoMo Zambia", "Airtel Money", "ZICTA", "USD", "Visa", "Mastercard"],
+    payments: ["MTN MoMo Zambia", "Airtel Money", "USD", "Visa", "Mastercard"],
     currency: { code: "ZMW", symbol: "K", usdParityNote: "USD welcome" },
     pricing: [
       { months: 1, price: "K260" },

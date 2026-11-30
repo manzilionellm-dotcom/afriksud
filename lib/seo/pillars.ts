@@ -13,6 +13,8 @@ export type PillarSection = {
   /** Optional — sections may carry only bullets or only steps. */
   paragraphs?: string[];
   bullets?: string[];
+  table?: { caption: string; columns: string[]; rows: string[][] };
+  sources?: { label: string; href: string }[];
   /** Optional step list rendered as <ol> + emitted as HowTo schema. */
   steps?: { title: string; text: string }[];
 };

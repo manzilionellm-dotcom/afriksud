@@ -15,115 +15,87 @@ const ZA = "en-za" as const;
 export const DEVICES: Pillar[] = [
   {
     slug: "hisense-vidaa",
-    eyebrow: "Hisense VIDAA · Install guide",
-    h1: "IPTV on Hisense Smart TV (VIDAA OS) — South Africa 2026",
-    metaTitle:
-      "IPTV Hisense VIDAA Smart TV 2026 — Install in 10 Min",
+    eyebrow: "Hisense VIDAA · Device guide",
+    h1: "Can my Hisense VIDAA TV run an IPTV app in South Africa?",
+    metaTitle: "Hisense VIDAA IPTV apps in South Africa: check your TV",
     metaDescription:
-      "Install IPTV on a Hisense Smart TV (VIDAA OS) in South Africa — IPTV Smarters Pro, M3U link, 4K SuperSport. Works on every Hisense U6, U7, U8 and ULED.",
+      "Find your Hisense model and check its VIDAA app store before paying for a player. Compare two South African model specifications and check for firmware updates.",
     lead:
-      "Hisense Smart TVs running VIDAA OS are the second most-popular Smart TV brand in South Africa after Samsung — and IPTV installs cleanly on every Hisense 2022+ model from the VIDAA App Store. This guide walks through the complete Mzansi Stream install on a Hisense U6, U7, U8 or ULED using IPTV Smarters Pro.",
-    trustLine:
-      "Hisense VIDAA 2022+ · IPTV Smarters Pro · 4K UHD SuperSport · Native install",
+      "Look up the exact model number on your TV, then search for the player in the VIDAA store on that set. Hisense South Africa says app availability varies by region. A TV’s release year or ULED label alone cannot confirm which player you can install.",
+    trustLine: "Manufacturer specifications checked on 30 November 2026.",
     cta: {
       primary: {
-        label: "Get the Hisense M3U link →",
+        label: "Ask about my Hisense model",
         message:
-          "Hi! I want IPTV on my Hisense Smart TV — please send the M3U link and setup steps for IPTV Smarters Pro on VIDAA.",
+          "Hello, I have a Hisense [exact model] in [country]. The TV displays [software version]. I searched the TV’s app store for [player]. The result was [listed or missing]. Can you help me check my setup?",
         ref: "Device-Hisense-Hero",
       },
-      secondary: { label: "Jump to install steps →", href: "#install" },
+      secondary: { label: "Check my TV", href: "#install" },
     },
     sections: [
       {
         id: "compatibility",
-        h2: "Which Hisense TVs support IPTV?",
+        h2: "Which VIDAA version does my Hisense model use?",
         paragraphs: [
-          "Every Hisense Smart TV running VIDAA OS (2022 onwards, U6, U7, U8 series and the ULED line-up) installs IPTV directly from the VIDAA Smart App Store. Older Hisense Smart TVs (2018-2021) typically run a legacy VIDAA build that may not stock IPTV Smarters Pro — for those, install Smart IPTV or add a Firestick.",
+          "For the 75A6H, the South African product sheet gives VIDAA U4.2 as the user interface. Hisense’s Disney+ support table lists that same model twice, once under U4 4K and once under U5 4K. Before installing a player, record the software version shown in your own TV’s settings, then search for the player in its store.",
         ],
-        bullets: [
-          "Hisense U6K / U6N / U6Q (2022+) — fully supported, 4K HDR.",
-          "Hisense U7K / U7N / U7Q — fully supported, 4K HDR.",
-          "Hisense U8K / U8N / U8Q — fully supported, 4K Mini-LED.",
-          "Hisense A6 / A7 series — supported.",
-          "Hisense ULED X / ULED — fully supported.",
-          "Hisense Laser TV (Trichroma) — supported with HDMI fallback.",
+        table: {
+          caption: "VIDAA versions listed by Hisense South Africa",
+          columns: ["Hisense model", "Interface on the product sheet", "Software in the Disney+ support table"],
+          rows: [
+            ["32A4H", "VIDAA U5", "U5 2K"],
+            ["75A6H", "VIDAA U4.2", "U4 4K and U5 4K (two entries)"],
+          ],
+        },
+        sources: [
+          { label: "Hisense South Africa: 32A4H specifications", href: "https://hisense.co.za/products/32a4h-smart-tv/" },
+          { label: "Hisense South Africa: 75A6H specifications", href: "https://hisense.co.za/products/hisense-75a6h-uhd-4k-tv/" },
+          { label: "Hisense South Africa: Disney+ software table by TV model", href: "https://hisense.co.za/knowledge-center/" },
+          { label: "Hisense South Africa: regional app availability", href: "https://hisense.co.za/technology/vidaa/" },
         ],
       },
       {
         id: "install",
-        h2: "Install IPTV on Hisense VIDAA — step-by-step",
-        steps: [
-          {
-            title: "Open the VIDAA Smart App Store",
-            text: "Press the Home button → scroll to Apps → open the VIDAA App Store.",
-          },
-          {
-            title: "Search for IPTV Smarters Pro",
-            text: "Type 'IPTV Smarters' in the search bar. Install the free app. If it doesn't appear, use Smart IPTV as a fallback.",
-          },
-          {
-            title: "Open IPTV Smarters Pro",
-            text: "Choose 'Login with Xtream Codes API'. Enter the URL, username and password Mzansi Stream sent on WhatsApp.",
-          },
-          {
-            title: "Wait for the channel list",
-            text: "VIDAA can take a while to load the channel list the first time. Later launches are usually faster.",
-          },
-          {
-            title: "Set the EPG",
-            text: "EPG auto-detects via Xtream Codes. If it doesn't, paste the XMLTV URL we sent into Settings → EPG.",
-          },
-          {
-            title: "Test SuperSport in 4K",
-            text: "Find SuperSport PSL or Premier League — 4K UHD should play with HDR if your stream is HDR-encoded.",
-          },
+        h2: "How do I check a player on my own TV?",
+        bullets: [
+          "Read the full model code from the label on your TV or its box. Record the software version shown in the TV’s settings and the country where you use it.",
+          "Open the apps section on the TV. Search for the player by name and check the publisher, price and supported login method in its listing.",
+          "If the player is listed and suits your setup, install it from the TV’s store. Test a source you are authorised to watch before choosing a plan.",
         ],
       },
       {
         id: "vidaa-quirks",
-        h2: "VIDAA-specific quirks and fixes",
-        bullets: [
-          "VIDAA voice search sometimes hijacks the remote mid-stream — disable in Settings → System → Voice if you don't use it.",
-          "Hisense U6 series defaults to 50Hz HDMI output — switch to 60Hz in Picture → Advanced for smoother sport.",
-          "Auto-DLNA service can cause mid-stream stutter — disable in Network → DLNA.",
-          "VIDAA U8 supports HDR10+ and Dolby Vision; IPTV Smarters Pro plays both natively.",
-          "First-launch app store load is slow on older VIDAA builds — be patient.",
+        h2: "What can I do if the player is missing?",
+        paragraphs: [
+          "Check whether your TV offers a firmware update. VIDAA’s instructions are to open System Settings, choose Support, then System Upgrade and Check Firmware Upgrade. Menu names can differ by model or region.",
+          "Search the store again after an update. If the player is still missing, check a different listed player against the provider’s requirements, or use an HDMI device that supports your chosen player.",
+        ],
+        sources: [
+          { label: "VIDAA support: how to check for a firmware update", href: "https://www.vidaa.com/customer_support/can-i-update-my-vidaa-software/" },
         ],
       },
     ],
     faq: [
       {
-        q: "Can I install IPTV on a Hisense Smart TV?",
-        a: "Yes. Every Hisense Smart TV running VIDAA OS (2022+) installs IPTV directly from the VIDAA App Store via IPTV Smarters Pro. No Firestick required.",
+        q: "Will IPTV Smarters Pro appear on every Hisense TV sold since 2022?",
+        a: "Check the store on your specific TV in the country where you use it. Hisense says third-party apps are available on selected TVs and availability depends on region.",
       },
       {
-        q: "Does Hisense U6 support 4K IPTV?",
-        a: "Yes. The Hisense U6 series streams Mzansi Stream's 4K SuperSport, Premier League and movie channels in 4K UHD with HDR10.",
+        q: "Does the VIDAA version confirm that a stream will play in 4K?",
+        a: "Check the display specification for your model and the resolution offered by the app and your service. Hisense also identifies the internet connection as a factor in playback quality.",
       },
       {
-        q: "What if IPTV Smarters Pro isn't in my Hisense store?",
-        a: "Install Smart IPTV instead (works on older VIDAA from 2018+) or add a Firestick 4K to a free HDMI port.",
-      },
-      {
-        q: "Does Hisense ULED support Dolby Vision IPTV?",
-        a: "Yes — Hisense ULED and U8 models play Dolby Vision streams via IPTV Smarters Pro natively.",
-      },
-      {
-        q: "How much does IPTV cost for a Hisense TV?",
-        a: "Mzansi Stream is R99/month on the 12-month plan or R149/month on the 3-month plan. Same lineup for every device.",
+        q: "What information will help support check my TV?",
+        a: "Share the model code, the software version displayed on the TV, your country, the player name and the result of the store search. Keep account passwords and private playlist links out of the message.",
       },
     ],
     related: [
-      { label: "Best IPTV in South Africa 2026", href: "/best-iptv-south-africa-2026" },
-      { label: "IPTV for Samsung Smart TV (Tizen)", href: "/iptv-samsung-smart-tv" },
-      { label: "IPTV Firestick — install guide", href: "/iptv-firestick-south-africa" },
-      { label: "All devices supported", href: "/devices" },
-      { label: "Watch SuperSport without DStv", href: "/iptv-supersport-without-dstv" },
+      { label: "Device setup guides", href: "/devices" },
+      { label: "Fire TV Stick setup guide", href: "/iptv-firestick-south-africa" },
     ],
-    hasHowTo: true,
+    hasHowTo: false,
     datePublished: "2026-02-15",
-    dateModified: "2026-05-16",
+    dateModified: "2026-11-30",
     preferredLocale: ZA,
   },
 
