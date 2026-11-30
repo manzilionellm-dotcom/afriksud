@@ -21,11 +21,13 @@ import { ORG_ID, WEBSITE_ID } from "../../lib/seo/entity";
 export function PillarTemplate({
   pillar,
   locale,
+  path = `/${pillar.slug}`,
 }: {
   pillar: Pillar;
   locale: Locale;
+  path?: string;
 }) {
-  const canonical = localeUrl(locale, `/${pillar.slug}`);
+  const canonical = localeUrl(locale, path);
   const primaryHref = generateWhatsAppLink(
     pillar.cta.primary.message,
     "",
@@ -194,6 +196,26 @@ export function PillarTemplate({
               {s.paragraphs?.map((p, i) => (
                 <p key={i}>{p}</p>
               ))}
+              {s.table && (
+                <div className="tableWrap">
+                  <table className="compareTable">
+                    <caption>{s.table.caption}</caption>
+                    <thead>
+                      <tr>
+                        {s.table.columns.map((column) => <th key={column} scope="col">{column}</th>)}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {s.table.rows.map(([heading, ...cells]) => (
+                        <tr key={heading}>
+                          <th scope="row">{heading}</th>
+                          {cells.map((cell, index) => <td key={index}>{cell}</td>)}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
               {s.bullets ? (
                 <ul className="longformList">
                   {s.bullets.map((b) => (
@@ -210,6 +232,13 @@ export function PillarTemplate({
                   ))}
                 </ol>
               ) : null}
+              {s.sources && (
+                <ul className="longformList" aria-label="Sources">
+                  {s.sources.map((source) => (
+                    <li key={source.href}><a href={source.href}>{source.label}</a></li>
+                  ))}
+                </ul>
+              )}
             </section>
           ))}
 
@@ -266,7 +295,7 @@ export function PillarTemplate({
 
           <InternalLinkHub
             locale={locale}
-            exclude={[`/${pillar.slug}`]}
+            exclude={[path]}
           />
         </article>
       </LongformShell>
