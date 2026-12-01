@@ -13,6 +13,7 @@ import {
   getSALanguagePage,
 } from "../../../../lib/seo/sa-languages";
 import { LongformShell } from "../../../../components/client/LongformShell";
+import { waMeLink } from "../../../../components/shared/utils";
 import { JsonLd } from "../../../../lib/seo/jsonld";
 import { breadcrumbSchema } from "../../../../lib/seo/breadcrumb";
 
@@ -78,7 +79,7 @@ export default async function SALanguagePage({ params }: Props) {
           <h1>{data.hero.h1}</h1>
           <p className="longformLead">{data.hero.lead}</p>
           <div className="ctaRow">
-            <a href="#trial" className="btnPrimary">
+            <a href={waMeLink(data.hero.cta)} className="btnPrimary">
               {data.hero.cta} →
             </a>
           </div>

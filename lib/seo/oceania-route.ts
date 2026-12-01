@@ -1,7 +1,14 @@
 import type { Metadata } from "next";
-import { LOCALE_META } from "../locales";
-import { OCEANIA_MARKETS, type OceaniaMarket } from "../oceania-offer";
+import { DEFAULT_LOCALE, LOCALES, LOCALE_META } from "../locales";
+import { OCEANIA_MARKETS, isOceaniaMarket, type OceaniaMarket } from "../oceania-offer";
 import { localeUrl, ogImagesFor } from "../url";
+
+// The other regional trial URLs point to South Africa and stay out of this group.
+export const trialLocales = [DEFAULT_LOCALE, ...LOCALES.filter(isOceaniaMarket)];
+export const trialLanguages: Record<string, string> = Object.fromEntries([
+  ...trialLocales.map((locale) => [LOCALE_META[locale].hreflang, localeUrl(locale, "/free-trial")]),
+  ["x-default", localeUrl(DEFAULT_LOCALE, "/free-trial")],
+]);
 
 export function oceaniaRouteMetadata(
   market: OceaniaMarket,
@@ -29,14 +36,14 @@ export function oceaniaRouteMetadata(
   const { path, title, description } = pages[view];
   const canonical = localeUrl(market, path);
   const images = ogImagesFor(market);
+  const ownLanguage = { [LOCALE_META[market].hreflang]: canonical, "x-default": canonical };
+  const languages = view === "trial" ? trialLanguages : ownLanguage;
   return {
     title,
     description,
     alternates: {
       canonical,
-      languages: isCanonical && view !== "terms"
-        ? { [LOCALE_META[market].hreflang]: canonical, "x-default": canonical }
-        : undefined,
+      languages: isCanonical && view !== "terms" ? languages : undefined,
     },
     openGraph: {
       type: "website",
