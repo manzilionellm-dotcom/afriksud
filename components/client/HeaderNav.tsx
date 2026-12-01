@@ -2,7 +2,7 @@
 // components/client/HeaderNav.tsx
 
 import React, { useEffect, useState } from "react";
-import { isOceaniaMarket } from "../../lib/oceania-offer";
+import { OCEANIA_MARKETS, isOceaniaMarket } from "../../lib/oceania-offer";
 import { useLang } from "./LanguageProvider";
 import { LocaleSwitcher } from "./LocaleSwitcher";
 import { dict } from "../shared/dict";
@@ -35,22 +35,27 @@ export function HeaderNav() {
       .userChoice.then((c) => { if (c.outcome === "accepted") setInstallPrompt(null); });
   };
 
-  const navLinks = [
-    { href: isOceaniaMarket(lang) ? `/${lang}#plans` : "#offers", label: t.nav.offers },
-    { href: "#channels",      label: t.nav.channels },
-    { href: "#countries",     label: t.nav.countries },
-    { href: "#international", label: t.nav.international },
-    { href: "#devices",       label: t.nav.devices },
-    { href: "#cities",        label: t.nav.cities },
-    { href: "#faq",           label: t.nav.faq },
-    { href: "#setup",         label: t.nav.setup },
+  const home = `/${lang}`;
+  const navLinks = isOceaniaMarket(lang) ? [
+    { href: `${home}#plans`, label: t.nav.offers },
+    { href: `${home}/free-trial`, label: "Free trial" },
+    { href: `${home}/sa-abroad/${OCEANIA_MARKETS[lang].slug}`, label: "Viewing guide" },
+  ] : [
+    { href: `${home}#offers`, label: t.nav.offers },
+    { href: `${home}#channels`,      label: t.nav.channels },
+    { href: `${home}#countries`,     label: t.nav.countries },
+    { href: `${home}#international`, label: t.nav.international },
+    { href: `${home}#devices`,       label: t.nav.devices },
+    { href: `${home}#cities`,        label: t.nav.cities },
+    { href: `${home}#faq`,           label: t.nav.faq },
+    { href: `${home}#setup`,         label: t.nav.setup },
   ];
 
   return (
     <>
       <header className="header">
         <nav className="nav">
-          <a href="#" className="brand" aria-label="Mzansi Stream">
+          <a href={home} className="brand" aria-label="Mzansi Stream">
             <MzansiLogo size={34} showText={true} />
           </a>
           <div className="links">

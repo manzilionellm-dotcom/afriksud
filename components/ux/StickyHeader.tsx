@@ -46,7 +46,7 @@ export function StickyHeader() {
         style={{ paddingTop: "env(safe-area-inset-top)" }}
       >
         <nav className="mx-auto flex h-14 md:h-16 max-w-[1200px] items-center justify-between px-4 sm:px-6">
-          <a href="#" className="flex items-center gap-2 shrink-0" aria-label="Mzansi Stream">
+          <a href={`/${lang}`} className="flex items-center gap-2 shrink-0" aria-label="Mzansi Stream">
             <MzansiLogo size={32} showText={true} />
           </a>
           <div className="hidden md:flex items-center gap-5">

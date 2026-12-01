@@ -99,7 +99,7 @@ export function BottomTabBar() {
         style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
       >
         <div className="mx-auto flex h-16 max-w-[640px] items-stretch">
-          <Tab k="home" label="Home" Icon={Home} href="#" />
+          <Tab k="home" label="Home" Icon={Home} href={`/${lang}`} />
           <Tab k="channels" label={t.nav.channels} Icon={Tv} href="#channels" />
           <Tab
             k="plans"
