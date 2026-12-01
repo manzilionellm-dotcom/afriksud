@@ -3,7 +3,7 @@ import Link from "next/link";
 import { localeUrl, ogImagesFor } from "../../../lib/url";
 
 import { isOceaniaMarket } from "../../../lib/oceania-offer";
-import { oceaniaRouteMetadata } from "../../../lib/seo/oceania-route";
+import { oceaniaRouteMetadata, trialLanguages } from "../../../lib/seo/oceania-route";
 import { OceaniaOffer } from "../../../components/seo/OceaniaOffer";
 
 const TRIAL_PATH = "/free-trial";
@@ -23,11 +23,7 @@ export async function generateMetadata({
       "Try Mzansi Stream for 24 hours on your TV or phone. No card needed. Send your country and device on WhatsApp to arrange setup and check availability.",
     alternates: {
       canonical: TRIAL_CANONICAL,
-      // x-default is this page, not the homepage. Other locales canonicalise
-      // here and stay out of the hreflang cluster.
-      languages: isCanonical
-        ? { "en-ZA": TRIAL_CANONICAL, "x-default": TRIAL_CANONICAL }
-        : undefined,
+      languages: isCanonical ? trialLanguages : undefined,
     },
     openGraph: {
       images: ogImagesFor("en-za"),

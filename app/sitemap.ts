@@ -3,6 +3,7 @@
 import type { MetadataRoute } from "next";
 import { DEFAULT_LOCALE, LOCALES, LOCALE_META, type Locale } from "../lib/locales";
 import { indexableCanonicalLocale } from "../lib/seo/indexability";
+import { trialLocales, trialLanguages } from "../lib/seo/oceania-route";
 import { hreflangFor, hreflangForProgrammatic, localeUrl } from "../lib/url";
 import { SADC_SLUGS } from "../lib/seo/sadc-countries";
 import { SA_CITY_SLUGS } from "../lib/seo/cities";
@@ -65,16 +66,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   entries.push(withAlternates("/blog", 0.7, "weekly"));
   entries.push(withAlternates("/referral", 0.5, "monthly"));
   entries.push(withAlternates("/affiliate", 0.5, "monthly"));
-  // 200 URL only. Unprefixed /free-trial 301s here and must not be listed.
-  {
-    const trial = localeUrl(DEFAULT_LOCALE, "/free-trial");
+  for (const locale of trialLocales) {
     entries.push({
-      url: trial,
+      url: localeUrl(locale, "/free-trial"),
       changeFrequency: "monthly",
       priority: 0.6,
-      alternates: {
-        languages: { "en-ZA": trial, "x-default": trial },
-      },
+      alternates: { languages: trialLanguages },
     });
   }
 
