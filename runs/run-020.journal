@@ -1,0 +1,16 @@
+# Run 020 — GSC routing corrections, 2026-12-02
+
+Branch: `fix/gsc-2026-12-02`
+Base: `bce6b81f2b9006e836c68247ed6a36a07e92b84e`
+Bounded scope: prepare and verify three exact legacy aliases for PR review. Production deployment and GSC validation belong to the subsequent reviewed release.
+
+- [x] Read repository instructions and measure live homepage, robots and sitemap before editing; retain the initial multi-site audit.
+- [x] Fetch all 32 GSC examples and classify current status, canonical and intentional exclusions; record results in `.company/qa/T0-gsc-2026-12-02.md`.
+- [x] Verify the three equivalent canonical targets are 200 and present in the production sitemap.
+- [x] Add only `/communities/portuguese`, `/communities/pakistani`, and `/cities/gqeberha` as direct 301 aliases to their existing en-za pages.
+- [x] Preserve all other routes, page content, deliberate noindex, canonical consolidations and old hashed asset 404s.
+- [x] Diagnose the pre-existing QA false negative: two generated Oceania titles were not counted by the literal-only regex.
+- [x] Evaluate actual metadata in the gate; retain 12 unique titles, reject missing/empty/duplicate values, and pass gate self-tests.
+- [x] Run lint, type-check, build and QA gates: all exit 0.
+- [x] Exercise the built app over real HTTP: all three aliases return 301 directly to 200 destinations.
+- [x] Prepare the narrow PR payload with exact URLs and explicit release follow-up; no direct main write.

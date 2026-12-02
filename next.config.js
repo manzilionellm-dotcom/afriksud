@@ -22,6 +22,11 @@ const nextConfig = {
     // Vercel preview SITE_URL, and duplicate content with the canonical
     // /[locale]/* tree. 301 to the canonical English equivalents.
     return [
+      // Exact legacy URLs from the 2 December 2026 GSC export. Their
+      // locale-prefixed equivalents are published and listed in the sitemap.
+      { source: "/communities/portuguese", destination: "/en-za/communities/portuguese", statusCode: 301 },
+      { source: "/communities/pakistani", destination: "/en-za/communities/pakistani", statusCode: 301 },
+      { source: "/cities/gqeberha", destination: "/en-za/cities/gqeberha", statusCode: 301 },
       // Lot1 ETAPE2-404
       { source: "/firestick", destination: "/en-za/iptv-firestick-south-africa", permanent: true },
       // www → apex before trailing-slash normalisation so `/en-za/` on

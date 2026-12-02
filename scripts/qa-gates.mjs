@@ -1,17 +1,21 @@
 #!/usr/bin/env node
 // scripts/qa-gates.mjs
-// USINE v8 quality gates. Dependency-free (no transpiler needed): checks are
-// performed against source text so this runs in any CI without booting Next.
+// USINE v8 quality gates. Source checks run without booting Next. Homepage
+// metadata uses the installed TypeScript compiler to include generated titles.
 // Exit 0 = green, exit 1 = red. `--self-test` validates the gate logic itself.
 //
 // Loi #5: "vert" = exit 0, jamais une opinion. Interdit d'assouplir un check.
 
-import { readFileSync, readdirSync, statSync } from "node:fs";
+import { readFileSync, readdirSync, statSync, mkdtempSync, rmSync } from "node:fs";
 import { join, extname } from "node:path";
+import { tmpdir } from "node:os";
+import { createRequire } from "node:module";
+import { execFileSync } from "node:child_process";
 import process from "node:process";
 
 const ROOT = process.cwd();
 const SELF_TEST = process.argv.includes("--self-test");
+const require = createRequire(import.meta.url);
 
 const failures = [];
 const notes = [];
@@ -75,22 +79,45 @@ function gateSecrets(files) {
 }
 
 // ── GATE 3: homepage titles unique + native per locale (the T1 fix).
-function gateHomeMeta() {
-  const src = read(join(ROOT, "lib/seo/home-meta.ts"));
-  if (!src) { fail("lib/seo/home-meta.ts introuvable."); return; }
-  const resolved = [...src.matchAll(/^\s*title:\s*"([^"]+)"/gm)].map((m) => m[1]);
-  if (resolved.length < 12) {
-    fail(`home-meta: ${resolved.length} titres trouvés, 12 attendus (un par locale).`);
-    return;
+function homeTitleProblems(meta) {
+  const problems = [];
+  const keys = Object.keys(meta);
+  if (keys.length !== FROZEN_LOCALES.length || keys.some((key) => !FROZEN_LOCALES.includes(key))) {
+    problems.push(`home-meta: ${FROZEN_LOCALES.length} locales exactes attendues.`);
   }
   const seen = new Map();
-  const dups = [];
-  for (const t of resolved) {
+  for (const locale of FROZEN_LOCALES) {
+    const t = meta[locale]?.title;
+    if (typeof t !== "string" || !t.trim()) {
+      problems.push(`home-meta: titre absent ou vide pour ${locale}.`);
+      continue;
+    }
     seen.set(t, (seen.get(t) ?? 0) + 1);
-    if (seen.get(t) === 2) dups.push(t);
+    if (seen.get(t) === 2) problems.push(`Titre homepage dupliqué: ${t}`);
   }
-  if (dups.length) fail(`Titres homepage dupliqués: ${dups.join(" | ")}`);
-  else ok(`${resolved.length} titres homepage uniques.`);
+  return problems;
+}
+
+function gateHomeMeta() {
+  const source = join(ROOT, "lib/seo/home-meta.ts");
+  if (!read(source)) { fail("lib/seo/home-meta.ts introuvable."); return; }
+  const directory = mkdtempSync(join(tmpdir(), "mzansi-home-meta-"));
+  try {
+    // Evaluate the actual metadata, including oceaniaHomeMeta(), without
+    // changing page content or counting only string literals in source text.
+    execFileSync(process.execPath, [
+      require.resolve("typescript/bin/tsc"), "--target", "ES2022", "--module", "commonjs",
+      "--skipLibCheck", "--outDir", directory, source,
+    ], { cwd: ROOT, encoding: "utf8", stdio: "pipe" });
+    const { HOME_META } = require(join(directory, "seo/home-meta.js"));
+    const problems = homeTitleProblems(HOME_META);
+    if (problems.length) problems.forEach(fail);
+    else ok(`${FROZEN_LOCALES.length} titres homepage résolus, non vides et uniques.`);
+  } catch (error) {
+    fail(`home-meta: impossible de vérifier les valeurs résolues: ${error.stdout || error.message}`);
+  } finally {
+    rmSync(directory, { recursive: true, force: true });
+  }
 }
 
 // ── GATE 4: hreflang helper emits x-default + self-referential map.
@@ -447,6 +474,15 @@ function run() {
 // ── Self-test: validate gate logic against in-memory fixtures.
 function selfTest() {
   const localFail = [];
+  const validMeta = Object.fromEntries(FROZEN_LOCALES.map((locale) => [locale, { title: `Title ${locale}` }]));
+  if (homeTitleProblems(validMeta).length) localFail.push("home-meta faux positif");
+  const missingMeta = { ...validMeta };
+  delete missingMeta["en-au"];
+  if (!homeTitleProblems(missingMeta).length) localFail.push("home-meta locale absente non détectée");
+  const duplicateMeta = { ...validMeta, "en-nz": validMeta["en-au"] };
+  if (!homeTitleProblems(duplicateMeta).some((problem) => problem.includes("dupliqué"))) localFail.push("home-meta doublon non détecté");
+  const emptyMeta = { ...validMeta, "en-au": { title: " " } };
+  if (!homeTitleProblems(emptyMeta).length) localFail.push("home-meta titre vide non détecté");
   // Placeholder regex must fire on a placeholder and not on clean text.
   if (!PLACEHOLDER.test("prix {{À_DÉFINIR}}")) localFail.push("placeholder regex faux négatif");
   if (PLACEHOLDER.test("prix R99 clean")) localFail.push("placeholder regex faux positif");
