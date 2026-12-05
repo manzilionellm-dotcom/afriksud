@@ -329,6 +329,7 @@ export default async function LocaleHome({ params }: Props) {
                 <p className="diasporaLinksTitle">Compare your viewing options</p>
                 <ul>
                   <li><Link href="/en-za/device-workshop">Device setup and troubleshooting workshop</Link></li>
+                  <li><Link href="/en-za/tv-buying-guides">Buying and comparing TV services in South Africa</Link></li>
                   <li><Link href="/en-za/blog/dstv-price-south-africa">DStv Stream and satellite prices in rand</Link></li>
                   <li><Link href="/en-za/blog/dstv-open-time-2026">DStv Open Time 2026 dates and eligibility</Link></li>
                   <li><Link href="/en-za/blog/sabc-without-dstv">How to watch SABC directly</Link></li>

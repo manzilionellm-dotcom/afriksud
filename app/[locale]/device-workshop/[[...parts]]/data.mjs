@@ -673,5 +673,9 @@ export default {
     "back": "Back to the main guide",
     "choose": "Choose a question",
     "next": "Confirm before you pay"
+  },
+  "otherSeries": {
+    "root": "en-za/tv-buying-guides",
+    "label": "South African TV buying guides"
   }
 };
