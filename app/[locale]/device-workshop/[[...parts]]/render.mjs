@@ -16,7 +16,7 @@ function formHTML(mode,scenario,params,article,site,url) {
     return `<label>${escape(translate(c.label))}<input name="${escape(c.key)}"${bounds} required></label>`;
   }).join('');
   const results=data.invalid?'<p class="error" role="alert">'+escape(L.invalid)+'</p>':'<dl class="result">'+data.results.map(([a,b])=>'<div><dt>'+escape(translate(a))+'</dt><dd>'+escape(translateValue(b))+'</dd></div>').join('')+'</dl>';
-  return `<section class="box"><h2>${escape(L.form)}</h2><p>${escape(L.preset)}</p><form method="get" action="${escape(url)}#result"><div class="fields">${inputs}</div><button type="submit">${escape(L.calculate)}</button></form><div id="result"><h3>${escape(L.result)}</h3>${results}</div><p class="small">${escape(site.method || data.method)}</p></section>`;
+  return `<section class="box"><h2>${escape(L.form)}</h2>${params.size ? "" : "<p>"+escape(L.preset)+"</p>"}<form method="get" action="${escape(url)}#result"><div class="fields">${inputs}</div><button type="submit">${escape(L.calculate)}</button></form><div id="result"><h3>${escape(L.result)}</h3>${results}</div><p class="small">${escape(site.method || data.method)}</p></section>`;
 }
 function deviceHTML(d,article,site) {
   const L=site.labels;
@@ -40,7 +40,8 @@ export function renderGuide(site,requestUrl) {
     graph.push({'@type':'CollectionPage',name:heading,url:canonical,inLanguage:site.lang,description});
   }else{
     const articlePath=base+'/'+article[0],active=scenario??site.cases[0];
-    heading=article[1]+(scenario?' · '+scenario.name:'');
+    const edited = Boolean(scenario && request.search && site.mode !== 'device');
+    heading=article[1]+(edited?' · '+L.result:scenario?' · '+scenario.name:'');
     description=scenario?scenario.name+' · '+article[2]:article[2];ogType='article';
     crumbs.push({name:article[1],url:origin+articlePath});
     if(scenario)crumbs.push({name:scenario.name,url:canonical});
@@ -56,7 +57,7 @@ export function renderGuide(site,requestUrl) {
     } else {
       body+=formHTML(site.mode,active,request.searchParams,article,site,path);
     }
-    const detail=[site.brand+' ·',L.prompt,article[1],scenario?'('+scenario.name+')':'','—',L.ask].filter(Boolean).join(' ');
+    const detail=[site.brand+' ·',L.prompt,article[1],scenario && !edited?'('+scenario.name+')':'','—',L.ask].filter(Boolean).join(' ');
     const whatsapp=site.phone||'447307410512';
     body+=section(L.next,anchor('https://wa.me/'+whatsapp+'?text='+encodeURIComponent(detail+' …'),L.contact,'cta'));
     if(scenario)body+='<p>'+anchor(articlePath,L.back)+'</p>';
