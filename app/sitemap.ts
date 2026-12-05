@@ -1,3 +1,4 @@
+import viewingGuideUrls from "../lib/viewing-guide-paths.json";
 // app/sitemap.ts
 
 import type { MetadataRoute } from "next";
@@ -47,7 +48,7 @@ function withAlternates(
   };
 }
 
-export default function sitemap(): MetadataRoute.Sitemap {
+function existingSitemap(): MetadataRoute.Sitemap {
   const entries: SitemapEntry[] = [];
 
   // Home — every locale variant gets its own entry, anchored on en-za as canonical.
@@ -196,4 +197,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   void LOCALE_META;
 
   return entries;
+}
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  return [...existingSitemap(), ...viewingGuideUrls.map(url => ({ url }))];
 }

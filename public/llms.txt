@@ -15,3 +15,5 @@
 
 - [Detailed reference](https://iptvmzansi.com/llms-full.txt)
 - [Sitemap](https://iptvmzansi.com/sitemap.xml)
+
+- [South African TV device workshop](https://iptvmzansi.com/en-za/device-workshop)
