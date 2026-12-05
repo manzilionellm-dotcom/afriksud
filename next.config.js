@@ -27,6 +27,31 @@ const nextConfig = {
       { source: "/communities/portuguese", destination: "/en-za/communities/portuguese", statusCode: 301 },
       { source: "/communities/pakistani", destination: "/en-za/communities/pakistani", statusCode: 301 },
       { source: "/cities/gqeberha", destination: "/en-za/cities/gqeberha", statusCode: 301 },
+      // Retired unprefixed routes that still appear as 404 in Search Console.
+      ...[
+        "/communities/chinese",
+        "/communities/congolese-drc",
+        "/communities/french",
+        "/communities/german",
+        "/communities/greek",
+        "/communities/indian",
+        "/communities/nigerian",
+        "/cities/polokwane",
+        "/cities/pretoria",
+        "/sadc/eswatini",
+        "/devices/iphone-ipad",
+        "/iptv-eft-snapscan-payment",
+      ].map((source) => ({
+        source,
+        destination: `/en-za${source}`,
+        statusCode: 301,
+      })),
+      // Preserve the two language selections on the retired short device URL.
+      {
+        source: "/:locale(fr|en-ae)/iphone-ipad",
+        destination: "/:locale/devices/iphone-ipad",
+        statusCode: 301,
+      },
       // Lot1 ETAPE2-404
       { source: "/firestick", destination: "/en-za/iptv-firestick-south-africa", permanent: true },
       // www → apex before trailing-slash normalisation so `/en-za/` on
