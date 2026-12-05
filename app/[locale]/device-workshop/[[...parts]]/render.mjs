@@ -67,6 +67,8 @@ export function renderGuide(site,requestUrl) {
     graph.push({'@type':scenario?'WebPage':'BlogPosting',headline:heading,description:article[2],inLanguage:site.lang,url:canonical,mainEntityOfPage:canonical,author:{'@type':'Organization',name:site.brand,url:origin+site.home}});
   }
   graph.push({'@type':'BreadcrumbList',itemListElement:crumbs.map((c,i)=>({'@type':'ListItem',position:i+1,name:c.name,item:c.url}))});
+  const adviceDest=({"en":["en-za/tv-advice","South African household TV buying guides"]})[site.lang.split('-')[0]] || ["en-za/tv-advice","South African household TV buying guides"];
+  const adviceNav='<p>'+anchor('/'+adviceDest[0],adviceDest[1])+'</p>';
   const seriesNav=site.otherSeries?'<p>'+anchor('/'+site.otherSeries.root,site.otherSeries.label)+'</p>':'';
   let languageTags='';
   if(site.parallel) {
@@ -79,6 +81,6 @@ export function renderGuide(site,requestUrl) {
   const pageTitle=heading+' | '+site.brand;
   const breadcrumb=crumbs.slice(0,-1).map(c=>anchor(c.url,c.name)).join(' / ');
   const refs='<ul>'+site.sources.map(([name,url])=>'<li>'+anchor(url,name)+'</li>').join('')+'</ul>';
-  const html=`<!doctype html><html lang="${escape(site.lang)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(pageTitle)}</title><meta name="description" content="${escape(shortDescription)}"><meta name="robots" content="${indexable?'index,follow':'noindex,follow'}"><link rel="canonical" href="${escape(canonical)}">${languageTags}<meta property="og:title" content="${escape(pageTitle)}"><meta property="og:description" content="${escape(shortDescription)}"><meta property="og:type" content="${ogType}"><meta property="og:url" content="${escape(canonical)}"><link rel="stylesheet" href="/viewing-guides-v1.css">${jsonLd({'@context':'https://schema.org','@graph':graph})}</head><body><header>${homeLink}${rootLink}</header><main><article><nav class="crumb" aria-label="${escape(L.home)}">${breadcrumb}</nav><h1>${escape(heading)}</h1><p class="lede">${escape(article?article[2]:description)}</p>${seriesNav}${body}${section(L.sources,refs)}</article></main><footer>${homeLink} · ${rootLink}</footer></body></html>`;
+  const html=`<!doctype html><html lang="${escape(site.lang)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(pageTitle)}</title><meta name="description" content="${escape(shortDescription)}"><meta name="robots" content="${indexable?'index,follow':'noindex,follow'}"><link rel="canonical" href="${escape(canonical)}">${languageTags}<meta property="og:title" content="${escape(pageTitle)}"><meta property="og:description" content="${escape(shortDescription)}"><meta property="og:type" content="${ogType}"><meta property="og:url" content="${escape(canonical)}"><link rel="stylesheet" href="/viewing-guides-v1.css">${jsonLd({'@context':'https://schema.org','@graph':graph})}</head><body><header>${homeLink}${rootLink}</header><main><article><nav class="crumb" aria-label="${escape(L.home)}">${breadcrumb}</nav><h1>${escape(heading)}</h1><p class="lede">${escape(article?article[2]:description)}</p>${seriesNav}${adviceNav}${body}${section(L.sources,refs)}</article></main><footer>${homeLink} · ${rootLink}</footer></body></html>`;
   return {html,indexable};
 }
