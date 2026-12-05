@@ -8,6 +8,7 @@ import { LOCALES, LOCALE_META, type Locale } from "../../../../lib/locales";
 import { hreflangForProgrammatic, localeUrl, SITE_URL } from "../../../../lib/url";
 import { robotsForProgrammatic } from "../../../../lib/seo/indexability";
 import { SADC_SLUGS, getSadcCountry } from "../../../../lib/seo/sadc-countries";
+import { waMeLink } from "../../../../components/shared/utils";
 import { LanguageProvider } from "../../../../components/client/LanguageProvider";
 import { HeaderNav } from "../../../../components/client/HeaderNav";
 import { FooterSection } from "../../../../components/client/LocalizedSections";
@@ -108,6 +109,11 @@ export default async function SadcCountryPage({ params }: Props) {
 
   const canonical = localeUrl(locale as Locale, `/sadc/${country}`);
 
+  const quoteHref = waMeLink(
+    `I am comparing TV plans for ${data.name}. Viewing country: __. Device model: __. Programme or fixture: __. Please confirm availability, the total prepaid price and how I can pay.`,
+    canonical,
+  );
+
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -115,7 +121,7 @@ export default async function SadcCountryPage({ params }: Props) {
     description: data.hero.lead,
     image: `${SITE_URL}/og-image.jpg`,
     datePublished: "2026-01-15",
-    dateModified: "2026-05-15",
+    dateModified: "2026-12-05",
     author: { "@id": ORG_ID },
     publisher: { "@id": ORG_ID },
     mainEntityOfPage: canonical,
@@ -182,7 +188,7 @@ export default async function SadcCountryPage({ params }: Props) {
     })),
   };
 
-  const directAnswer = `Mzansi Stream is a no-contract way to watch SuperSport-style, SABC, kykNET and international folders in 4K UHD where the source supports it, from anywhere in ${data.name} — line-up to confirm on WhatsApp. Pricing starts at ${data.pricing[0].price} for one month with no contract and no decoder. Activation runs on WhatsApp. Pay in ${data.payments.slice(0, 3).join(", ")} or via international card and PayPal — ${data.currency.code} accepted${data.currency.usdParityNote ? ` (${data.currency.usdParityNote})` : ""}. Test 4K on ${data.isps.slice(0, 3).join(", ")} or other ${data.name} networks during the 24-hour trial.`;
+  const directAnswer = `The one-month prepaid plan shown for ${data.name} is ${data.pricing[0].price}. Ask for the exact programme or fixture, date and viewing country before choosing a plan. If someone abroad is paying, include where the television will actually be used. The operator can then check the device and quote the total in the currency you will pay.`;
 
   return (
     <>
@@ -207,16 +213,16 @@ export default async function SadcCountryPage({ params }: Props) {
               <h1>{data.hero.h1}</h1>
               <p className="longformLead">{data.hero.lead}</p>
               <p className="trustStrip" style={{ marginTop: 16 }}>
-                {data.flag} Nationwide {data.name} coverage · 4K SuperSport · Pay in {data.payments.slice(0, 3).join(", ")} · From {data.pricing[0].price}
+                {data.flag} {data.name} · One month {data.pricing[0].price} · Prices in {data.currency.code}
               </p>
               <div className="ctaRow">
                 <a
-                  href="#trial"
+                  href={quoteHref}
                   className="btnPrimary"
-                  data-track-ref={`Sadc-${country}-Hero-Trial`}
+                  data-track-ref={`Sadc-${country}-Hero-Quote`}
                   data-track-placement={`Sadc-${country}-Hero`}
                 >
-                  Free 24h trial →
+                  Ask about a programme on WhatsApp
                 </a>
                 <a
                   href="#pricing"
@@ -230,12 +236,12 @@ export default async function SadcCountryPage({ params }: Props) {
             </header>
 
             <DirectAnswerBlock
-              question={`How do I watch SuperSport and SA channels in ${data.name}?`}
+              question={`How do I check a TV programme before paying in ${data.name}?`}
               answer={directAnswer}
               keyFacts={[
-                `Runs over ${data.isps.join(", ")} like any home internet — test 4K on the 24-hour trial.`,
+                `For a live event, give the teams or programme title and the date you expect to watch.`,
                 `Local broadcasters listed (to confirm on WhatsApp): ${data.localChannels.slice(0, 6).join(", ")}.`,
-                `Cities served include ${data.cities.slice(0, 4).join(", ")} and every other major ${data.name} metro.`,
+                `For a replay, ask about the complete edition, commentary language and viewing window.`,
               ]}
             />
 
@@ -277,6 +283,9 @@ export default async function SadcCountryPage({ params }: Props) {
             <section className="longformSection" id="channels">
               <h2>Local channels and DStv alternative in {data.name}</h2>
               <p>{data.dstvNote}</p>
+              {data.dstvComparisonUrl && (
+                <p><a href={data.dstvComparisonUrl}>Compare the official DStv {data.name} packages</a></p>
+              )}
               <p>
                 <strong>Local channels listed (to confirm on WhatsApp):</strong>{" "}
                 {data.localChannels.join(", ")}.
@@ -305,7 +314,7 @@ export default async function SadcCountryPage({ params }: Props) {
             <section className="longformSection">
               <h2>How to get IPTV in {data.name} — 3 steps</h2>
               <ol className="longformList">
-                <li>Message us on WhatsApp.</li>
+                <li><a href={quoteHref}>Send your viewing country, device and programme on WhatsApp.</a></li>
                 <li>
                   Pick a plan (from {data.pricing[0].price}) and pay via{" "}
                   {data.payments.slice(0, 3).join(", ")} or card.
@@ -340,17 +349,22 @@ export default async function SadcCountryPage({ params }: Props) {
             />
 
             <section className="longformSection" id="trial">
-              <h2>Get started in {data.name} today</h2>
-              <p>
-                24-hour free trial, no card. Activated on WhatsApp. Pay in {data.payments.slice(0, 4).join(", ")} or
-                via international card.
-              </p>
+              <h2>Get a written quote for your household</h2>
+              <p>Tell us which programme you need and where you will watch it. Ask for the plan duration, the full price in your payment currency and any device or screen restrictions before paying.</p>
+              <a
+                href={quoteHref}
+                className="btnPrimary"
+                data-track-ref={`Sadc-${country}-Quote`}
+                data-track-placement={`Sadc-${country}-Contact`}
+              >
+                Request my quote on WhatsApp
+              </a>
             </section>
           </article>
         </main>
 
         <FooterSection />
-        <StickyBottomCta />
+        <StickyBottomCta pageOffer={{ quoteHref, pricingLabel: `1 month · ${data.pricing[0].price}` }} />
         <PopiaConsentBanner />
       </LanguageProvider>
     </>

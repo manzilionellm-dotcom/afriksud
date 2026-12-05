@@ -32,6 +32,7 @@ export type SadcCountry = {
   meta: { title: string; description: string };
   /** Local DStv-Africa pricing reference, used in the comparison block. */
   dstvNote: string;
+  dstvComparisonUrl?: string;
   /** Env var key for the country-specific WhatsApp number. */
   whatsappEnvKey: string;
 };
@@ -243,7 +244,7 @@ export const SADC_COUNTRIES: SadcCountry[] = [
     cities: ["Lusaka", "Kitwe", "Ndola", "Kabwe", "Chingola", "Livingstone"],
     localChannels: ["ZNBC TV1", "ZNBC TV2", "ZNBC TV3", "MUVI TV", "Diamond TV"],
     isps: ["MTN Zambia", "Airtel Zambia", "Zamtel", "Liquid Zambia"],
-    payments: ["MTN MoMo Zambia", "Airtel Money", "ZICTA", "USD", "Visa", "Mastercard"],
+    payments: ["MTN MoMo Zambia", "Airtel Money", "Visa", "Mastercard"],
     currency: { code: "ZMW", symbol: "K", usdParityNote: "USD welcome" },
     pricing: [
       { months: 1, price: "K260" },
@@ -252,14 +253,15 @@ export const SADC_COUNTRIES: SadcCountry[] = [
       { months: 12, price: "K1,560", tag: "Best value" },
     ],
     hero: {
-      h1: "Best IPTV Zambia 2026 — SuperSport and ZNBC in 4K",
-      lead: "Live channels in 4K — SuperSport-style, ZNBC TV1/TV2/TV3, MUVI TV and DStv Africa-style folders, line-up to confirm on WhatsApp. Pay with MTN MoMo, Airtel Money or USD. Activated on WhatsApp.",
+      h1: "IPTV in Zambia: compare prices, programmes and devices",
+      lead: "Choosing TV for a household in Zambia? Start with the ZNBC bulletin, match or series you actually want. Give the programme title, viewing country and TV model when requesting a written quote.",
     },
     meta: {
-      title: "IPTV Zambia 2026 — DStv Alternative, SuperSport 4K",
-      description: "Best IPTV Zambia — SuperSport, ZNBC in 4K. MTN MoMo, Airtel Money, USD. From K260/mo, no decoder.",
+      title: "IPTV in Zambia: check programmes and compare prepaid prices",
+      description: "Compare prepaid terms for a Zambian household. Check the exact programme, viewing device and total charge before paying by mobile money or card.",
     },
-    dstvNote: "DStv Premium Zambia is well over K1,500/mo — Mzansi Stream from K260.",
+    dstvNote: "Start with a programme or fixture and check which DStv Zambia package carries it. Then ask Mzansi about that same title, viewing location and device before comparing the two prepaid totals.",
+    dstvComparisonUrl: "https://www.dstv.com/en-zm/buy/compare-packages/",
     whatsappEnvKey: "NEXT_PUBLIC_WHATSAPP_ZM",
   },
   {

@@ -37,7 +37,9 @@ const PLANS_LABEL: Record<Locale, string> = {
   fr: "Voir les tarifs dès R99/mois",
 };
 
-export function StickyBottomCta() {
+type PageOffer = { quoteHref: string; pricingLabel: string };
+
+export function StickyBottomCta({ pageOffer }: { pageOffer?: PageOffer } = {}) {
   const { lang } = useLang();
   const [visible, setVisible] = useState(false);
 
@@ -53,20 +55,20 @@ export function StickyBottomCta() {
   return (
     <div className="stickyBottomCta" role="region" aria-label="Quick actions">
       <a
-        href={isOceaniaMarket(lang) ? `/${lang}/free-trial` : "#trial"}
+        href={pageOffer?.quoteHref ?? (isOceaniaMarket(lang) ? `/${lang}/free-trial` : "#trial")}
         className="stickyBottomCtaPrimary"
-        data-track-ref="Sticky-Bottom-Trial"
+        data-track-ref={pageOffer ? "Sticky-Bottom-Quote" : "Sticky-Bottom-Trial"}
         data-track-placement="Sticky-Bottom-CTA"
       >
-        {TRIAL_LABEL[lang] ?? TRIAL_LABEL["en-za"]}
+        {pageOffer ? "WhatsApp" : TRIAL_LABEL[lang] ?? TRIAL_LABEL["en-za"]}
       </a>
       <a
-        href={isOceaniaMarket(lang) ? `/${lang}#plans` : "#offers"}
+        href={pageOffer ? "#pricing" : isOceaniaMarket(lang) ? `/${lang}#plans` : "#offers"}
         className="stickyBottomCtaSecondary"
         data-track-ref="Sticky-Bottom-Pricing"
         data-track-placement="Sticky-Bottom-CTA"
       >
-        {PLANS_LABEL[lang] ?? PLANS_LABEL["en-za"]}
+        {pageOffer?.pricingLabel ?? PLANS_LABEL[lang] ?? PLANS_LABEL["en-za"]}
       </a>
     </div>
   );

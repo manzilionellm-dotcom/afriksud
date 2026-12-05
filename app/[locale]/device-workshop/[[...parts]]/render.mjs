@@ -34,9 +34,16 @@ export function renderGuide(site,requestUrl) {
   let heading,description,body,graph=[],ogType='website';
   const rootLink=anchor(base,L.guides),homeLink=anchor(site.home,site.brand);
   const crumbs=[{name:site.brand,url:origin+site.home},{name:site.title,url:origin+base}];
+  function contactSection(subject, source, context='') {
+    const detail=[site.brand+' ·',L.prompt,subject,context,'—',L.ask].filter(Boolean).join(' ');
+    const phone=site.phone||'447307410512';
+    const message=detail+' …\n'+source;
+    return section(L.next,anchor('https://wa.me/'+phone+'?text='+encodeURIComponent(message),L.contact,'cta'));
+  }
   if(!article){
     heading=site.title;description=site.intro;
     body=section(L.choose,links(site.articles.map(a=>[base+'/'+a[0],a[1]])));
+    body+=contactSection(site.title,origin+base);
     graph.push({'@type':'CollectionPage',name:heading,url:canonical,inLanguage:site.lang,description});
   }else{
     const articlePath=base+'/'+article[0],active=scenario??site.cases[0];
@@ -57,9 +64,8 @@ export function renderGuide(site,requestUrl) {
     } else {
       body+=formHTML(site.mode,active,request.searchParams,article,site,path);
     }
-    const detail=[site.brand+' ·',L.prompt,article[1],scenario && !edited?'('+scenario.name+')':'','—',L.ask].filter(Boolean).join(' ');
-    const whatsapp=site.phone||'447307410512';
-    body+=section(L.next,anchor('https://wa.me/'+whatsapp+'?text='+encodeURIComponent(detail+' …'),L.contact,'cta'));
+    const source=origin+articlePath+(scenario?'/'+scenario.slug:'');
+    body+=contactSection(article[1],source,scenario && !edited?'('+scenario.name+')':'');
     if(scenario)body+='<p>'+anchor(articlePath,L.back)+'</p>';
     else body+=section(L.examples,links(site.cases.slice(1).map(s=>[articlePath+'/'+s.slug,s.name])));
     const i=site.articles.indexOf(article);

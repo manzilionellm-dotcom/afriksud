@@ -11,7 +11,7 @@ import { robotsForProgrammatic } from "../../../lib/seo/indexability";
 import { pillarMetaLocalized } from "../../../lib/seo/pillar-meta-i18n";
 import { DSTV_SA_PRICES, DSTV_PRICE_SOURCE } from "../../../lib/seo/dstv-sa-prices";
 import { DstvSavingsCalculator } from "../../../components/client/DstvSavingsCalculator";
-import { generateWhatsAppLink } from "../../../components/shared/utils";
+import { waMeLink } from "../../../components/shared/utils";
 import { LanguageProvider } from "../../../components/client/LanguageProvider";
 import { HeaderNav } from "../../../components/client/HeaderNav";
 import { FooterSection } from "../../../components/client/LocalizedSections";
@@ -59,12 +59,17 @@ const FAQ = [
   { q: "Can I keep DStv without a satellite dish?", a: "DStv offers streaming-only packages in South Africa. Check your device, broadband and the package that carries the shows you want." },
   { q: "How do I cancel an ordinary DStv subscription?", a: "Use DStv Self Service, choose My Products and the correct package, then schedule Disconnect for your next payment date. If you have a fixed-term or internet bundle, request an account-specific quote before changing it." },
   { q: "Can I keep a particular sports event or series?", a: "Check the exact fixture or episode with its broadcaster for your country. A channel name is insufficient to confirm a live match, full series or future replay." },
-  { q: "What can I test on Mzansi?", a: "The free 24-hour trial lets you check your own TV, remote, programme guide, sound and connection before you pay. Ask on WhatsApp with your country and device. No card is required." },
+  { q: "What can I test on Mzansi?", a: "Ask which test options are available for your viewing country and device. Check the TV remote, programme guide, audio and connection at your usual viewing time before committing to a prepaid term." },
 ];
 
 export default async function DstvAlternativePage({ params }: Props) {
   const { locale } = await params;
   if (!(LOCALES as readonly string[]).includes(locale)) notFound();
+
+  const quoteHref = waMeLink(
+    "I am comparing DStv and Mzansi. My viewing country: __. Device model: __. Programme or fixture: __. Please confirm availability, the billing currency and the full prepaid total.",
+    localeUrl(locale as Locale, "/dstv-alternative"),
+  );
 
   const articleSchema = {
     "@context": "https://schema.org",
@@ -74,7 +79,7 @@ export default async function DstvAlternativePage({ params }: Props) {
       "Compare a cheaper DStv package, direct broadcaster access and prepaid streaming using the amount due today.",
     image: `${SITE_URL}/og-image.jpg`,
     datePublished: "2026-01-15",
-    dateModified: "2026-11-26",
+    dateModified: "2026-12-05",
     author: { "@type": "Organization", name: SITE.brand },
     publisher: {
       "@type": "Organization",
@@ -136,7 +141,7 @@ export default async function DstvAlternativePage({ params }: Props) {
               <p className="longformEyebrow">DStv Alternative · 2026 Guide</p>
               <h1>DStv too expensive? Compare your South African options</h1>
               <p className="longformLead">Start with the shows your household watched last week and the amount you can spend today. DStv Stream Starter is R99 for one month. A month of Mzansi Stream is USD 15. Mzansi’s USD 65 annual offer is paid in full, which works out to USD 5.42 a month.</p>
-              <p className="trustStrip">South Africa · Prices checked 26 November 2026 · All amounts in rand</p>
+              <p className="trustStrip">South Africa · DStv prices checked 26 November 2026 · DStv in rand · Mzansi in US dollars</p>
               <div className="ctaRow">
                 <a href="#calculator" className="btnSecondary">Compare my costs</a>
                 <Link href="/en-za/blog/dstv-price-south-africa" className="btnSecondary">Read the full price guide</Link>
@@ -167,12 +172,12 @@ export default async function DstvAlternativePage({ params }: Props) {
             <section className="longformSection" id="pricing">
               <h2>What you pay Mzansi today</h2>
               <ul className="longformList"><li>One month — USD 15</li><li>Day pass — USD 5</li><li>Twelve months — USD 65</li></ul>
-              <p>Each term is prepaid. A full year of DStv Stream Starter would cost R1,188 at its current monthly price. That is R11 less than the Mzansi annual subscription. Programme availability and device compatibility matter as much as the difference.</p>
+              <p>Twelve Starter Stream payments of R99 add up to R1,188. For Mzansi, ask your card provider for the rand total on a USD 65 payment, including its conversion fee. Compare that quote with R1,188. Also check whether both plans carry the programmes you want on your device.</p>
             </section>
             <section className="longformSection" id="trial">
-              <h2>Try it before changing your DStv account</h2>
-              <p>Tell us your country and device. Test the picture, audio and listings for 24 hours without a card. If you later want to leave DStv, use its own account service to <Link href="/en-za/cancel-dstv-2026">schedule disconnection at your next payment date</Link>.</p>
-              <div className="ctaRow"><a href={generateWhatsAppLink("I’m in [country] and use [device]. I’d like to try Mzansi Stream for 24 hours before I pay.", "", "DStv-Alt-Trial-CTA")} className="btnPrimary" data-track-ref="DStv-Alt-Trial-CTA" target="_blank" rel="noreferrer">Try Mzansi Stream free for 24 hours</a></div>
+              <h2>Check the exact programme before changing your DStv account</h2>
+              <p>Give the viewing country, TV model and programme title. Ask which prepaid term covers your needs and what currency will appear on the payment request. If you later want to leave DStv, use its own account service to <Link href="/en-za/cancel-dstv-2026">schedule disconnection at your next payment date</Link>.</p>
+              <div className="ctaRow"><a href={quoteHref} className="btnPrimary" data-track-ref="DStv-Alt-Quote-CTA" target="_blank" rel="noreferrer">Check a programme and price on WhatsApp</a></div>
             </section>
 
             <section className="longformSection" id="faq">
@@ -188,7 +193,7 @@ export default async function DstvAlternativePage({ params }: Props) {
         </main>
 
         <FooterSection />
-        <StickyBottomCta />
+        <StickyBottomCta pageOffer={{ quoteHref, pricingLabel: "See prepaid prices" }} />
         <PopiaConsentBanner />
       </LanguageProvider>
     </>
