@@ -392,7 +392,7 @@ export default {
         "playback": "Try the live section and an on-demand item independently when both are offered. Note whether either starts with sound but no picture.",
         "support": "Give support the complete Hisense model code, VIDAA version if shown, store country and the search term you used.",
         "caveat": "A listing for a Hisense Android TV or Roku TV describes a different platform. Verify the VIDAA listing for the specific viewing service.",
-        "source": "https://support.apple.com/en-is/guide/tvplus/apda10aaed81/web"
+        "source": "https://www.youtube.com/watch?v=QBe6XbNoy7I"
       }
     },
     {
