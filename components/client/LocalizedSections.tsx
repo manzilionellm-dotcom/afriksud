@@ -14,7 +14,7 @@ import { DSTV_PRICE_SOURCE } from "../../lib/seo/dstv-sa-prices";
 import { isOceaniaMarket } from "../../lib/oceania-offer";
 import { usePathname } from "next/navigation";
 import { LiveStatus } from "./LiveStatus";
-import { WA_ARIA_LABEL, fabLang, waNeutralHref } from "../shared/wa-neutral";
+import { WA_ARIA_LABEL, enquiryText, fabLang, waNeutralHref } from "../shared/wa-neutral";
 
 function useUA() {
   const [ua, setUA] = useState("");
@@ -83,6 +83,7 @@ export function TrialBanner() {
   const { lang } = useLang();
   const t = dict[lang];
   const ua = useUA();
+  const pageUrl = SITE.domain + (usePathname() || `/${lang}`);
   return (
     <div className="trialBanner">
       <span className="trialBadge">{t.trial.badge}</span>
@@ -93,7 +94,7 @@ export function TrialBanner() {
       </div>
       <a
         className="trialCta"
-        href={generateWhatsAppLink(t.whatsapp.trial, ua, "Trial-Banner")}
+        href={generateWhatsAppLink(enquiryText(lang, t.whatsapp.trial, pageUrl), ua, "Trial-Banner")}
         target="_blank"
         rel="noreferrer"
       >
@@ -291,6 +292,7 @@ export function DeviceSection() {
   const { lang } = useLang();
   const t = dict[lang];
   const ua = useUA();
+  const pageUrl = SITE.domain + (usePathname() || `/${lang}`);
   return (
     <section id="devices" className="section">
       <div className="sectionHead">
@@ -308,7 +310,7 @@ export function DeviceSection() {
       <div className="stepsCtaWrap" style={{ marginTop: 28 }}>
         <a
           className="btnSecondary"
-          href={generateWhatsAppLink(t.whatsapp.generic, ua, "Device-Section")}
+          href={generateWhatsAppLink(enquiryText(lang, t.whatsapp.generic, pageUrl), ua, "Device-Section")}
           target="_blank"
           rel="noreferrer"
         >
@@ -324,6 +326,7 @@ export function SACities() {
   const { lang } = useLang();
   const t = dict[lang];
   const ua = useUA();
+  const pageUrl = SITE.domain + (usePathname() || `/${lang}`);
   return (
     <section id="cities" className="section">
       <div className="sectionHead">
@@ -337,7 +340,7 @@ export function SACities() {
             <p className="cityText">{city.text}</p>
             <a
               className="btnPlan"
-              href={generateWhatsAppLink(`Hi! I want Mzansi Stream in ${city.name}.`, ua, `City-${city.name}`)}
+              href={generateWhatsAppLink(enquiryText(lang, `Hi! I want Mzansi Stream in ${city.name}.`, pageUrl), ua, `City-${city.name}`)}
               target="_blank"
               rel="noreferrer"
             >
@@ -355,6 +358,7 @@ export function QuickSetup() {
   const { lang } = useLang();
   const t = dict[lang];
   const ua = useUA();
+  const pageUrl = SITE.domain + (usePathname() || `/${lang}`);
   return (
     <section id="setup" className="section">
       <div className="sectionHead">
@@ -372,7 +376,7 @@ export function QuickSetup() {
       <div className="stepsCtaWrap">
         <a
           className="btnPrimary"
-          href={generateWhatsAppLink(t.whatsapp.generic, ua, "Setup-CTA")}
+          href={generateWhatsAppLink(enquiryText(lang, t.whatsapp.generic, pageUrl), ua, "Setup-CTA")}
           target="_blank"
           rel="noreferrer"
         >

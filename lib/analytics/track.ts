@@ -72,7 +72,7 @@ export function captureAttribution(locale?: string): Attribution | null {
     if (existing) return JSON.parse(existing) as Attribution;
     const url = new URL(window.location.href);
     const a: Attribution = {
-      landingPath: url.pathname + url.search,
+      landingPath: url.pathname,
       referrer: document.referrer || "",
       utm_source: url.searchParams.get("utm_source") || undefined,
       utm_medium: url.searchParams.get("utm_medium") || undefined,
@@ -120,7 +120,7 @@ export function attributionSummary(): string {
     : "direct";
   const parts = [`Source: ${source}`];
   if (utm) parts.push(`utm: ${utm}`);
-  if (a.landingPath) parts.push(`landing: ${a.landingPath}`);
+  if (a.landingPath) parts.push(`landing: ${a.landingPath.split(/[?#]/, 1)[0]}`);
   return parts.join(" | ");
 }
 
@@ -147,7 +147,7 @@ export function track(name: TrackEvent | string, props: TrackProps = {}) {
     ...(a?.utm_source ? { utm_source: a.utm_source } : {}),
     ...(a?.utm_medium ? { utm_medium: a.utm_medium } : {}),
     ...(a?.utm_campaign ? { utm_campaign: a.utm_campaign } : {}),
-    ...(a?.landingPath ? { landing_path: a.landingPath } : {}),
+    ...(a?.landingPath ? { landing_path: a.landingPath.split(/[?#]/, 1)[0] } : {}),
     path: window.location.pathname,
   };
   if (liveSink) {

@@ -7,6 +7,8 @@ import React, { useState } from "react";
 import { Home, Tv, Sparkles, MessageCircle } from "lucide-react";
 import { useLang } from "../client/LanguageProvider";
 import { dict } from "../shared/dict";
+import { enquiryText, fabLang, WA_NEUTRAL_MESSAGE } from "../shared/wa-neutral";
+import { SITE } from "../shared/site";
 import { generateWhatsAppLink } from "../shared/utils";
 import { tapHaptic } from "./haptic";
 import { PricingSheet } from "./PricingCarousel";
@@ -21,7 +23,8 @@ export function BottomTabBar() {
 
   const handleHelp = () => {
     const ua = typeof navigator !== "undefined" ? navigator.userAgent : "";
-    const url = generateWhatsAppLink(t.whatsapp.generic, ua, "BottomTab-Help");
+    const message = enquiryText(lang, WA_NEUTRAL_MESSAGE[fabLang(lang)], SITE.domain + window.location.pathname);
+    const url = generateWhatsAppLink(message, ua, "BottomTab-Help");
     window.open(url, "_blank", "noopener,noreferrer");
   };
 

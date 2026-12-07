@@ -5,6 +5,7 @@ import React from "react";
 import { MessageCircle, ArrowRight } from "lucide-react";
 import { useLang } from "../client/LanguageProvider";
 import { dict } from "../shared/dict";
+import { WA_NEUTRAL_MESSAGE, enquiryText, fabLang } from "../shared/wa-neutral";
 import { waMeLink } from "../shared/utils";
 import { tapHaptic } from "./haptic";
 
@@ -13,9 +14,8 @@ const HERO_POSTER_SRC = "/og-image.jpg";
 export function HeroV2({ pageUrl }: { pageUrl: string }) {
   const { lang } = useLang();
   const t = dict[lang];
-  const details = lang.startsWith("en-")
-    ? "\nViewing country: ___\nDevice model: ___\nMy question: ___"
-    : "";
+  const trialMessage = enquiryText(lang, t.trial.cta, pageUrl);
+  const advisorMessage = enquiryText(lang, WA_NEUTRAL_MESSAGE[fabLang(lang)], pageUrl);
   const headline = (t.hero.titleA || "").trim();
   const accent = (t.hero.titleB || "").trim();
 
@@ -90,7 +90,7 @@ export function HeroV2({ pageUrl }: { pageUrl: string }) {
 
           <div className="mt-7 flex flex-col sm:flex-row gap-3 sm:gap-4">
             <a
-              href={waMeLink(t.whatsapp.trial + details, pageUrl)}
+              href={waMeLink(trialMessage, "Hero-Trial")}
               target="_blank"
               rel="noopener noreferrer"
               data-track-placement="hero-trial"
@@ -101,7 +101,7 @@ export function HeroV2({ pageUrl }: { pageUrl: string }) {
               {t.trial.cta}
             </a>
             <a
-              href={waMeLink(t.whatsapp.generic + details, pageUrl)}
+              href={waMeLink(advisorMessage, "Hero-Advisor")}
               target="_blank"
               rel="noopener noreferrer"
               data-track-placement="hero-advisor"

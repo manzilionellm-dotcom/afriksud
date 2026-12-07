@@ -1,14 +1,18 @@
+"use client";
 // Server-rendered floating WhatsApp button. Mounted once from
 // app/[locale]/layout.tsx so every locale page ships a real <a> in the
 // first HTML response. The number is fixed — do not read it from env.
 // Copy lives in components/shared/wa-neutral.ts (shared with LiveStatus).
 
+import { usePathname } from "next/navigation";
+import { SITE } from "../shared/site";
 import type { Locale } from "../../lib/locales";
 import { WA_ARIA_LABEL, fabLang, waNeutralHref } from "../shared/wa-neutral";
 
 export function WhatsAppFabLink({ locale }: { locale: Locale }) {
   const lang = fabLang(locale);
-  const href = waNeutralHref(locale);
+  const pageUrl = SITE.domain + (usePathname() || `/${locale}`);
+  const href = waNeutralHref(locale, pageUrl);
 
   return (
     <a

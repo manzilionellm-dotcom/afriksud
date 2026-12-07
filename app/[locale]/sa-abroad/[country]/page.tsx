@@ -28,6 +28,8 @@ import { OceaniaOffer } from "../../../../components/seo/OceaniaOffer";
 import { JsonLd } from "../../../../lib/seo/jsonld";
 import { LongformShell } from "../../../../components/client/LongformShell";
 import { DiasporaSoftSellCta } from "../../../../components/seo/DiasporaSoftSellCta";
+import { dict } from "../../../../components/shared/dict";
+import { enquiryText } from "../../../../components/shared/wa-neutral";
 import { waMeLink } from "../../../../components/shared/utils";
 import { plans } from "../../../../components/shared/plans";
 
@@ -48,10 +50,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   const place = saAbroadPlace(data);
-  const trialHref = waMeLink(
-    `I am reading the guide for ${place}. Can I try Mzansi Stream on my device?\nViewing country: ___\nDevice model: ___\nProgramme or question: ___`,
-    localeUrl(locale as Locale, `/sa-abroad/${country}`),
-  );
   const title = `South African TV in ${place}: a viewing guide`;
   const description = `Find South African news and programme listings in ${place}. Check local times, device setup and prepaid Mzansi Stream prices before choosing a plan.`;
 
@@ -109,10 +107,11 @@ export default async function SaAbroadCountryPage({ params }: Props) {
   }
 
   const place = saAbroadPlace(data);
-  const trialHref = waMeLink(
-    `I am reading the guide for ${place}. Can I try Mzansi Stream on my device?\nViewing country: ___\nDevice model: ___\nProgramme or question: ___`,
+  const trialHref = waMeLink(enquiryText(
+    locale as Locale,
+    dict[locale as Locale].trial.cta,
     localeUrl(locale as Locale, `/sa-abroad/${country}`),
-  );
+  ));
   const canonical = `${SITE_URL}${saAbroadPath(data)}`;
   const faq = saAbroadFaq(data);
   const faqSchema = {

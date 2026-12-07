@@ -5,13 +5,15 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
 
+import { enquiryText } from "../shared/wa-neutral";
 import { waMeLink } from "../shared/utils";
 import { localeUrl } from "../../lib/url";
 
-export const EN_ZA_TRIAL_WA_HREF = waMeLink(
-  "Can I try Mzansi Stream on my device for 24 hours?\nViewing country: ___\nDevice model: ___\nMy question: ___",
+export const EN_ZA_TRIAL_WA_HREF = waMeLink(enquiryText(
+  "en-za",
+  "Can I try Mzansi Stream on my device for 24 hours?",
   localeUrl("en-za"),
-);
+));
 
 const wrap: CSSProperties = {
   display: "flex",
