@@ -4,6 +4,7 @@ import viewingGuideUrls from "../lib/viewing-guide-paths.json";
 import type { MetadataRoute } from "next";
 import { DEFAULT_LOCALE, LOCALES, LOCALE_META, type Locale } from "../lib/locales";
 import { indexableCanonicalLocale } from "../lib/seo/indexability";
+import { dstvComparisonLanguages } from "../lib/seo/dstv-alternative";
 import { trialLocales, trialLanguages } from "../lib/seo/oceania-route";
 import { hreflangFor, hreflangForProgrammatic, localeUrl } from "../lib/url";
 import { SADC_SLUGS } from "../lib/seo/sadc-countries";
@@ -63,7 +64,7 @@ function existingSitemap(): MetadataRoute.Sitemap {
   }
 
   // Pillar SEO pages.
-  entries.push(withAlternates("/dstv-alternative", 0.95));
+  entries.push(withAlternates("/dstv-alternative", 0.95, "weekly", undefined, dstvComparisonLanguages));
   entries.push(withAlternates("/blog", 0.7, "weekly"));
   entries.push(withAlternates("/referral", 0.5, "monthly"));
   entries.push(withAlternates("/affiliate", 0.5, "monthly"));
