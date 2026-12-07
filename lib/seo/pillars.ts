@@ -746,173 +746,153 @@ export const PILLARS: Pillar[] = [
 
   // ─── 2. IPTV FIRESTICK SOUTH AFRICA ─────────────────────────────────
   {
-    slug: "iptv-firestick-south-africa",
-    eyebrow: "Firestick install · 10-minute setup",
-    h1: "IPTV Firestick South Africa — Install in 10 Minutes (2026 Guide)",
-    metaTitle:
-      "IPTV Firestick South Africa 2026 — TiviMate Setup in 10 Min",
-    metaDescription:
-      "Step-by-step IPTV Firestick setup for South Africa in 2026 — TiviMate Premium, M3U link, EPG, 4K SuperSport. Works on Vumatel, Openserve, Frogfoot. One month USD 15.",
-    lead:
-      "The Amazon Firestick 4K is the most popular IPTV device in South Africa in 2026 — cheap, plug-and-play, and TiviMate Premium gives the slickest IPTV experience on any platform. This guide walks through the complete Mzansi Stream install on Firestick using TiviMate or IPTV Smarters Pro, with troubleshooting for the common SA-specific issues (Vumatel DNS, Openserve buffering, EPG load order).",
-    trustLine:
-      "TiviMate or IPTV Smarters Pro · 4K UHD SuperSport · EPG included · 10-minute install · WhatsApp support",
-    cta: {
-      primary: {
-        label: "Get the Firestick M3U link →",
-        message:
-          "Hi! I want IPTV on my Firestick — please send the M3U link and setup steps for TiviMate.",
-        ref: "Pillar-Firestick-Hero",
+    "slug": "iptv-firestick-south-africa",
+    "eyebrow": "Fire TV setup · South Africa",
+    "h1": "How to set up IPTV on a Fire TV Stick in South Africa",
+    "metaTitle": "Fire TV Stick IPTV Setup in South Africa: Fire OS or Vega OS?",
+    "metaDescription": "Identify your Fire TV Stick model, check whether it runs Fire OS or Vega OS, and find a compatible player for an authorised playlist.",
+    "lead": "Check your Fire TV Stick's exact model and generation before installing an IPTV player. Fire TV Stick 4K Select (2025), 4K (3rd Gen, 2026) and HD (2026) use Vega OS. An Android APK for Fire OS cannot run on Vega OS. On Vega, look for a compatible player in the Amazon Appstore on your stick. On Fire OS, check the app's supported devices and follow its publisher's instructions.",
+    "trustLine": "Check the model first · Verify player and playlist compatibility · WhatsApp setup help",
+    "cta": {
+      "primary": {
+        "label": "Ask us to check your Fire TV model →",
+        "message": "Hi! I'd like to check whether my Fire TV Stick works with my authorised playlist. Viewing country: __. Exact device model and generation: __. App or playback problem: __.",
+        "ref": "Pillar-Firestick-Hero"
       },
-      secondary: { label: "Jump to the setup steps →", href: "#install" },
+      "secondary": {
+        "label": "Jump to the setup steps →",
+        "href": "#install"
+      }
     },
-    sections: [
+    "sections": [
       {
-        id: "why-firestick",
-        h2: "Why Firestick is the #1 IPTV device in South Africa",
-        paragraphs: [
-          "The Amazon Firestick 4K and Firestick 4K Max have become the default IPTV device for South African households because they tick every practical box: under R1,000 from Takealot, plug into any HDMI TV including older non-Smart sets, run TiviMate Premium with no rooting or jailbreaking, and stream 4K HDR over any standard fibre line.",
-          "Compared to a Smart TV's built-in OS, the Firestick gives you a dedicated remote, faster app launches, regular Amazon firmware updates and a single playlist that survives even if the TV changes. For a family that rotates the IPTV setup between bedrooms or holiday homes, the Firestick is unbeatable.",
-        ],
+        "id": "why-firestick",
+        "h2": "Is your Fire TV Stick running Fire OS or Vega OS?",
+        "bullets": [
+          "Vega OS: Fire TV Stick 4K Select (2025), 4K (3rd Gen, 2026) and HD (2026).",
+          "Fire OS 8: Fire TV Stick 4K Plus (2025) and Fire TV Stick 4K Max (2nd Gen, 2023).",
+          "Amazon reuses the names HD and 4K across generations. Match the exact model to Amazon's official specifications linked below."
+        ]
       },
       {
-        id: "what-you-need",
-        h2: "What you need before starting",
-        bullets: [
-          "Amazon Firestick 4K or Firestick 4K Max (HD Firestick works but caps at 1080p).",
-          "Stable internet — minimum 10 Mbps for HD, 25 Mbps for 4K SuperSport.",
-          "Amazon account (any country — the Firestick works fine with a UK/US account on a SA TV).",
-          "Mzansi Stream M3U link + portal credentials (we send these on WhatsApp).",
-          "About 10 minutes of uninterrupted time for the first install.",
-        ],
-        paragraphs: [
-          "If your Firestick is on the original Amazon firmware (2019 or earlier), update to FireOS 7+ first via Settings → My Fire TV → About → Check for Updates. TiviMate's installer requires recent FireOS for the sideload to succeed cleanly.",
-        ],
+        "id": "what-you-need",
+        "h2": "What to check before installing a player",
+        "bullets": [
+          "Note the exact model and generation on the box or under Settings → My Fire TV → About.",
+          "Check the player's listing on your own stick in South Africa and verify that it accepts your provider's playlist format.",
+          "Use an official player download or storefront and a playlist you're authorised to use. Keep passwords and playlist URLs private."
+        ]
       },
       {
-        id: "install",
-        h2: "Install IPTV on Firestick — 10-minute step-by-step",
-        steps: [
+        "id": "install",
+        "h2": "Model-first setup: choose the right instructions",
+        "steps": [
           {
-            title: "Enable third-party apps on Firestick",
-            text: "On the Firestick home screen, go to Settings → My Fire TV → Developer Options → Install Unknown Apps → enable for Downloader. If Developer Options is hidden, tap 'About' seven times to unlock it.",
+            "title": "Identify the operating system",
+            "text": "Match the model and generation to Amazon's device specifications."
           },
           {
-            title: "Install Downloader",
-            text: "From the Firestick search bar (magnifying glass icon), type 'Downloader' and install the official app by AFTVnews (orange icon).",
+            "title": "Choose a compatible player",
+            "text": "On Vega OS, search the Amazon Appstore on the stick. Do not install a Fire OS APK. On Fire OS, check the publisher's official installation instructions for your model."
           },
           {
-            title: "Sideload TiviMate via Downloader",
-            text: "Open Downloader, click in the URL field and enter 'tivimate.com/companion' (we send the exact current URL on WhatsApp because the TiviMate domain changes occasionally). Install when the APK download completes.",
+            "title": "Add an authorised playlist",
+            "text": "Check that the app accepts the format your provider supplies. Enter the details in the app and keep them private."
           },
           {
-            title: "Open TiviMate and add your M3U playlist",
-            text: "Launch TiviMate, choose 'Add playlist' → 'Enter URL'. Paste the M3U URL we sent you on WhatsApp. Name the playlist 'Mzansi Stream'.",
-          },
-          {
-            title: "Set the EPG (TV guide) source",
-            text: "TiviMate auto-detects the EPG from the M3U metadata. If it doesn't, manually paste the XMLTV URL we send alongside the M3U.",
-          },
-          {
-            title: "Test the 4K SuperSport stream",
-            text: "Find SuperSport PSL or Premier League in the channel list and start the stream. If the picture stutters, use the troubleshooting section below. This step does not promise a buffer-free 4K picture.",
-          },
-        ],
-        paragraphs: [
-          "TiviMate is the cleanest UX but it's not free — the Premium licence is once-off (about R250 lifetime) and unlocks multi-playlist, picture-in-picture and recording. If you'd rather a free alternative, IPTV Smarters Pro works identically with the same Mzansi Stream M3U link.",
-        ],
+            "title": "Test a programme you can legally watch",
+            "text": "Play a known programme your provider authorises you to watch. Note whether it starts, has sound or buffers. Do not infer that other programmes are available."
+          }
+        ]
       },
       {
-        id: "iptv-smarters",
-        h2: "Alternative — IPTV Smarters Pro on Firestick (free)",
-        paragraphs: [
-          "IPTV Smarters Pro is the standard free alternative to TiviMate. The UX is more 'classic IPTV' (less polished but completely functional) and the install is identical: sideload via Downloader, then enter the M3U URL we send on WhatsApp.",
-          "Use IPTV Smarters Pro if you don't want to pay for TiviMate Premium, if you need M3U URL switching on a multi-household account, or if you're running the same M3U on a low-spec Firestick HD where TiviMate's animations stutter.",
-        ],
+        "id": "iptv-smarters",
+        "h2": "What if my usual player isn't listed?",
+        "paragraphs": [
+          "A player might not be available on both operating systems or in every region. Check the app developer's support information and the store on your stick. Confirm compatibility before paying."
+        ]
       },
       {
-        id: "vumatel-openserve",
-        h2: "Streaming on Vumatel, Openserve and Frogfoot in 2026",
-        paragraphs: [
-          "On SA fibre (Vumatel, Openserve, Frogfoot), 4K mostly depends on your Wi-Fi and router. This page does not publish a latency figure — test 4K SuperSport on the 24-hour trial before you pay.",
-          "If you're on MTN Fibre, Vodacom Fibre or Rain 5G, performance is also excellent — slightly higher latency but no impact on 4K stability. Octotel and MetroFibre also stream cleanly.",
-          "The only consistently flaky setup we see is older WiFi routers (Huawei B315s, ZTE H168N) that bottleneck the 5GHz radio at 80 Mbps. If your Firestick is on the 5GHz radio but capped at 1080p, replace the router or hard-wire the Firestick over Ethernet (Amazon sells a USB-Ethernet adapter for R250).",
-        ],
+        "id": "vumatel-openserve",
+        "h2": "Compare playback on your own network",
+        "paragraphs": [
+          "Try the same authorised programme on the same stick on Wi-Fi near the router, then over Ethernet if your model supports a compatible adapter. Change only the connection. Note whether the stream starts and how often it pauses."
+        ]
       },
       {
-        id: "troubleshooting",
-        h2: "Common Firestick IPTV problems and fixes",
-        bullets: [
-          "Stream starts in HD then drops to 480p — your router is throttling. Switch from 2.4GHz to 5GHz, or hard-wire via USB-Ethernet adapter.",
-          "EPG (TV guide) is empty — paste the XMLTV URL we sent on WhatsApp into TiviMate → Settings → EPG → Add URL.",
-          "TiviMate says 'Subscription not active' — wait 30 seconds and retry. The M3U URL caches at the CDN; activation takes up to 60 seconds after we send it.",
-          "SuperSport feeds buffer during a big match — reboot the Firestick, check 5 GHz Wi-Fi, and message us on WhatsApp with the channel name if it persists.",
-          "Firestick remote stops responding mid-stream — typical Firestick issue, hold Home + Back for 10 seconds to soft-reset, no IPTV side fix needed.",
-        ],
+        "id": "troubleshooting",
+        "h2": "Quick checks for common setup problems",
+        "bullets": [
+          "App not found: confirm the model, operating system and store region.",
+          "Playlist rejected: check the format and details privately with the provider.",
+          "TV guide empty: check whether your provider and app support programme guides.",
+          "Picture buffers: compare the same stream with one network setting changed at a time."
+        ]
       },
       {
-        id: "rooting",
-        h2: "Do I need to jailbreak / root the Firestick?",
-        paragraphs: [
-          "No — and you shouldn't. Mzansi Stream installs cleanly on a stock Firestick via Downloader. Anyone telling you that you need to 'jailbreak' the Firestick to run IPTV is selling a script that breaks Amazon's TOS and risks your Amazon account being banned (which would also kill your Prime Video and Audible). The legitimate sideload path via Downloader keeps your warranty and your Amazon account intact.",
-        ],
-      },
+        "id": "rooting",
+        "h2": "Do I need to root or jailbreak a Fire TV Stick?",
+        "paragraphs": [
+          "No. Start with a supported player and do not alter device protections. Rooting is not a way to make a Fire OS APK run on Vega."
+        ]
+      }
     ],
-    faq: [
+    "faq": [
       {
-        q: "Can I install IPTV on Firestick in South Africa?",
-        a: "Yes. The Amazon Firestick 4K is the most popular IPTV device in South Africa in 2026. Mzansi Stream installs in under 10 minutes via TiviMate Premium or IPTV Smarters Pro, sideloaded through the Downloader app. No rooting or jailbreaking required.",
+        "q": "Can I use an IPTV player on a Fire TV Stick in South Africa?",
+        "a": "Check that the player supports your exact model, is available from a trusted source on your device, and accepts your authorised playlist format."
       },
       {
-        q: "Which is the best IPTV app for Firestick — TiviMate or IPTV Smarters?",
-        a: "TiviMate Premium has the cleanest UX, the best EPG and multi-playlist support — recommended for most users. IPTV Smarters Pro is the free alternative and works perfectly with the same Mzansi Stream M3U link.",
+        "q": "Can I run a Fire OS APK on Vega OS?",
+        "a": "No. An Android APK for Fire OS does not run on Vega. Look for a compatible app in the Amazon Appstore on your stick."
       },
       {
-        q: "Does IPTV work in 4K on Firestick?",
-        a: "Yes. The Firestick 4K and Firestick 4K Max stream Mzansi Stream's SuperSport, Premier League and movie channels in full 4K UHD on any modern Smart TV with HDMI 2.0+. Minimum recommended bandwidth is 25 Mbps.",
+        "q": "Does a 4K Fire TV Stick guarantee 4K playback?",
+        "a": "No. The programme, app, display and network all affect playback. Test an authorised programme on your own setup."
       },
       {
-        q: "Do I need to jailbreak my Firestick to install IPTV?",
-        a: "No. Mzansi Stream installs cleanly on a stock Firestick via the official Downloader app — no rooting, no jailbreak, no Amazon account risk. Anyone telling you otherwise is selling an unnecessary script.",
+        "q": "What details should I tell support?",
+        "a": "Send the viewing country, exact model and generation, operating system, app and error. Do not share passwords or playlist URLs in public."
       },
       {
-        q: "Will IPTV work on my Firestick with Vumatel / Openserve / Frogfoot?",
-        a: "Yes. Mzansi Stream peers at NAPAfrica with edges in Johannesburg and Cape Town, so Vumatel, Openserve and Frogfoot all stream 4K cleanly. MTN Fibre, Vodacom Fibre, Rain 5G, Octotel and MetroFibre also work well.",
-      },
-      {
-        q: "How do I update the M3U link on Firestick?",
-        a: "In TiviMate: Settings → Playlists → tap your playlist → Update URL. In IPTV Smarters Pro: Settings → Manage Playlists → Edit. Mzansi Stream rotates the M3U URL rarely — when we do, we send the new URL on WhatsApp.",
-      },
-      {
-        q: "Does the Firestick HD (not 4K) work with IPTV?",
-        a: "Yes. The Firestick HD (Lite or 2nd gen) works fine for SD and HD streams but caps at 1080p. If you want 4K SuperSport, choose the Firestick 4K or Firestick 4K Max.",
-      },
-      {
-        q: "How much does an IPTV subscription for Firestick cost in South Africa?",
-        a: "One month costs USD 15. The day pass costs USD 5 and a year costs USD 65 upfront. Confirm the current catalogue on the device during the free trial.",
-      },
+        "q": "How much does an IPTV subscription for Firestick cost in South Africa?",
+        "a": "One month costs USD 15. The day pass costs USD 5 and a year costs USD 65 upfront. Confirm the current catalogue on the device during the free trial."
+      }
     ],
-    related: [
+    "related": [
       {
-        label: "Best IPTV in South Africa 2026 — buyer's guide",
-        href: "/best-iptv-south-africa-2026",
+        "label": "Amazon: identify your Fire TV device",
+        "href": "https://developer.amazon.com/docs/device-specs/identify-fire-tv-devices"
       },
       {
-        label: "IPTV for Samsung Smart TV (Tizen) — full guide",
-        href: "/iptv-samsung-smart-tv",
+        "label": "Amazon: Fire TV device families and operating systems",
+        "href": "https://developer.amazon.com/en/apps-and-games/fire-tv/"
       },
       {
-        label: "Watch SuperSport without DStv",
-        href: "/iptv-supersport-without-dstv",
+        "label": "South Africa IPTV buyer's guide",
+        "href": "/best-iptv-south-africa-2026"
       },
-      { label: "DStv alternative — complete 2026 guide", href: "/dstv-alternative" },
-      { label: "IPTV in Johannesburg", href: "/cities/johannesburg" },
-      { label: "IPTV in Cape Town", href: "/cities/cape-town" },
+      {
+        "label": "IPTV for Samsung Smart TV (Tizen)",
+        "href": "/iptv-samsung-smart-tv"
+      },
+      {
+        "label": "Compare DStv alternatives",
+        "href": "/dstv-alternative"
+      },
+      {
+        "label": "IPTV in Johannesburg",
+        "href": "/cities/johannesburg"
+      },
+      {
+        "label": "IPTV in Cape Town",
+        "href": "/cities/cape-town"
+      }
     ],
-    hasHowTo: true,
-    datePublished: "2026-01-15",
-    dateModified: "2026-05-16",
-    preferredLocale: ZA,
+    "hasHowTo": false,
+    "datePublished": "2026-01-15",
+    "dateModified": "2026-12-07",
+    "preferredLocale": "en-za"
   },
 
   // ─── 3. IPTV SAMSUNG SMART TV ───────────────────────────────────────
