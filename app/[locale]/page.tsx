@@ -44,6 +44,7 @@ import { InternationalSection } from "../../components/client/InternationalSecti
 import { StickyBottomCta } from "../../components/client/StickyBottomCta";
 import { PopiaConsentBanner } from "../../components/client/PopiaConsentBanner";
 import { SkipLink } from "../../components/client/SkipLink";
+import { SA_LANGUAGE_PAGES } from "../../lib/seo/sa-languages";
 import { LocaleSync } from "../../components/client/LocaleSync";
 import { StickyHeader } from "../../components/ux/StickyHeader";
 import { HeroV2 } from "../../components/ux/HeroV2";
@@ -348,6 +349,25 @@ export default async function LocaleHome({ params }: Props) {
           </div>
         </main>
 
+        {locale === "en-za" && (
+          <nav className="section" aria-label="Country and language">
+            <h2>Choose your country or language</h2>
+            <ul className="footerNav">
+              {LOCALES.map((item) => (
+                <li key={item}>
+                  <a href={`/${item}`} hrefLang={LOCALE_META[item].hreflang} lang={LOCALE_META[item].hreflang}>
+                    {LOCALE_META[item].nativeName}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
+        {SA_LANGUAGE_PAGES.filter((page) => page.preferredLocale === locale).map((page) => (
+          <p key={page.slug} className="section" lang={page.preferredLocale}>
+            <a href={`/${page.preferredLocale}/language/${page.slug}`}>{page.hero.h1}</a>
+          </p>
+        ))}
         <FooterSection />
 
         <StickyBottomCta />
