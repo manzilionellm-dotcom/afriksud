@@ -38,6 +38,20 @@ export function fabLang(locale: Locale): FabLang {
   return "en";
 }
 
+const enquiryLabels: Record<FabLang, readonly [string, string, string]> = {
+  en: ["Viewing country", "Device model", "My question"],
+  af: ["Land waar ek kyk", "Toestelmodel", "My vraag"],
+  fr: ["Pays où je regarde", "Modèle de mon appareil", "Ma question"],
+  pt: ["País onde vejo televisão", "Modelo do aparelho", "A minha pergunta"],
+  zu: ["Izwe engikulo", "Imodeli yedivayisi yami", "Umbuzo wami"],
+  xh: ["Ilizwe endikulo", "Imodeli yesixhobo sam", "Umbuzo wam"],
+};
+
+export function enquiryText(locale: Locale, message: string, source: string): string {
+  const fields = enquiryLabels[fabLang(locale)].map(label => label + ": ___");
+  return [message, ...fields, source].join("\n");
+}
+
 /**
  * wa.me href with the neutral message, optionally suffixed with a
  * language-neutral context tag (brand + page URL) so the operator sees
@@ -50,6 +64,6 @@ export function waNeutralHref(locale: Locale, context?: string): string {
     return waMeLink(context ? `${enquiry} [${context}]` : enquiry);
   }
   const base = WA_NEUTRAL_MESSAGE[fabLang(locale)];
-  const text = context ? `${base} [${context}]` : base;
+  const text = context ? enquiryText(locale, base, context) : base;
   return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
 }

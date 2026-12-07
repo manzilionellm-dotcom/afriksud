@@ -5,14 +5,15 @@ import React from "react";
 import { MessageCircle, ArrowRight } from "lucide-react";
 import { useLang } from "../client/LanguageProvider";
 import { dict } from "../shared/dict";
+import { WA_NEUTRAL_MESSAGE, enquiryText, fabLang } from "../shared/wa-neutral";
 import { waMeLink } from "../shared/utils";
 import { tapHaptic } from "./haptic";
 
-const HERO_POSTER_SRC = "/og-image.jpg";
-
-export function HeroV2() {
+export function HeroV2({ pageUrl }: { pageUrl: string }) {
   const { lang } = useLang();
   const t = dict[lang];
+  const trialMessage = enquiryText(lang, t.trial.cta, pageUrl);
+  const advisorMessage = enquiryText(lang, WA_NEUTRAL_MESSAGE[fabLang(lang)], pageUrl);
   const headline = (t.hero.titleA || "").trim();
   const accent = (t.hero.titleB || "").trim();
 
@@ -22,18 +23,6 @@ export function HeroV2() {
       style={{ minHeight: "100dvh" }}
       aria-label={t.hero.pill}
     >
-      <div className="absolute inset-0 z-0">
-        {/* The poster is the first visible asset on desktop and mobile. */}
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={HERO_POSTER_SRC}
-          alt="Mzansi Stream television and device preview"
-          decoding="async"
-          fetchPriority="high"
-          className="h-full w-full object-cover"
-        />
-      </div>
-
       <div
         aria-hidden="true"
         className="absolute inset-0 z-[1]"
@@ -87,7 +76,7 @@ export function HeroV2() {
 
           <div className="mt-7 flex flex-col sm:flex-row gap-3 sm:gap-4">
             <a
-              href={waMeLink(t.whatsapp.trial, "Hero-Trial")}
+              href={waMeLink(trialMessage, "Hero-Trial")}
               target="_blank"
               rel="noopener noreferrer"
               data-track-placement="hero-trial"
@@ -98,7 +87,7 @@ export function HeroV2() {
               {t.trial.cta}
             </a>
             <a
-              href={waMeLink(t.whatsapp.generic, "Hero-Advisor")}
+              href={waMeLink(advisorMessage, "Hero-Advisor")}
               target="_blank"
               rel="noopener noreferrer"
               data-track-placement="hero-advisor"

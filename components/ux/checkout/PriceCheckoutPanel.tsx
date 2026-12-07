@@ -273,7 +273,7 @@ export function PriceCheckoutPanel({
     const mobile = isMobileUA(ua);
     const pagePath =
       typeof window !== "undefined"
-        ? window.location.pathname + window.location.search
+        ? SITE.domain + window.location.pathname
         : "/";
     const planLabel = t.planNames[currentPlan.key];
     const message = buildWhatsAppMessage({

@@ -1,6 +1,10 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { dict } from "../shared/dict";
+import { SITE } from "../shared/site";
+import { enquiryText } from "../shared/wa-neutral";
 import { useLang } from "./LanguageProvider";
 import { expatCountries } from "../shared/countries";
 import { waMeLink } from "../shared/utils";
@@ -31,6 +35,7 @@ const copy = {
 
 export function InternationalSection() {
   const { lang } = useLang();
+  const pageUrl = SITE.domain + (usePathname() || `/${lang}`);
   const c = copy[lang === "fr" || lang === "af" ? lang : "en"];
 
   return (
@@ -53,7 +58,7 @@ export function InternationalSection() {
       </div>
       <p className="diasporaLinks"><Link href="/en-za/sa-abroad">{c.all}</Link></p>
       <div className="stepsCtaWrap">
-        <a className="btnPrimary" href={waMeLink(c.message, "Intl-Trial")} target="_blank" rel="noreferrer" data-track-ref="Intl-Trial">
+        <a className="btnPrimary" href={waMeLink(enquiryText(lang, dict[lang].trial.cta, pageUrl), "Intl-Trial")} target="_blank" rel="noreferrer" data-track-ref="Intl-Trial">
           {c.trial}
         </a>
       </div>
