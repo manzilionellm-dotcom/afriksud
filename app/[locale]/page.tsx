@@ -170,7 +170,6 @@ export default async function LocaleHome({ params }: Props) {
         "@type": "Offer",
         "@id": `${SITE.domain}/${locale}/#offer-${p.key}`,
         name: t.planNames[p.key],
-        description: `Mzansi Stream ${t.planNames[p.key]} — live channels, 4K/UHD, EPG included.`,
         price: String(p.price),
         priceCurrency: SITE.currencyCode,
         priceValidUntil: p.priceValidUntil,
@@ -199,8 +198,7 @@ export default async function LocaleHome({ params }: Props) {
     url: SITE.domain,
     logo: `${SITE.domain}/og-image.jpg`,
     image: `${SITE.domain}/og-image.jpg`,
-    description:
-      "Mzansi Stream — live channels, 4K/UHD, sport, movies and series. Streaming for South Africa and the SA diaspora worldwide.",
+    description: homeMetaFor(locale as Locale).description,
     // À CONFIRMER — founding year is not evidenced in this repo. Do not emit foundingDate.
     areaServed: [
       { "@type": "Country", name: "South Africa" },
