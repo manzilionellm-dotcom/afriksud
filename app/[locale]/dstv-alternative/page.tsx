@@ -197,7 +197,7 @@ export default async function DstvAlternativePage({ params }: Props) {
         </main>
 
         <FooterSection />
-        <StickyBottomCta pageOffer={{ quoteHref, pricingLabel: "See prepaid prices" }} />
+        <StickyBottomCta quoteHref={quoteHref} />
         <PopiaConsentBanner />
       </LanguageProvider>
     </>

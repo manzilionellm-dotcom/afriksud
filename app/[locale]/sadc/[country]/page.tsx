@@ -364,7 +364,7 @@ export default async function SadcCountryPage({ params }: Props) {
         </main>
 
         <FooterSection />
-        <StickyBottomCta pageOffer={{ quoteHref, pricingLabel: `1 month · ${data.pricing[0].price}` }} />
+        <StickyBottomCta quoteHref={quoteHref} />
         <PopiaConsentBanner />
       </LanguageProvider>
     </>
