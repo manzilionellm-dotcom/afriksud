@@ -3,6 +3,11 @@
 // Shows up after the visitor scrolls past the hero. Mobile-first.
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
+import { dict } from "../shared/dict";
+import { SITE } from "../shared/site";
+import { waMeLink } from "../shared/utils";
+import { enquiryText } from "../shared/wa-neutral";
 import { useLang } from "./LanguageProvider";
 import { isOceaniaMarket } from "../../lib/oceania-offer";
 import type { Locale } from "../../lib/locales";
@@ -22,25 +27,9 @@ const TRIAL_LABEL: Record<Locale, string> = {
   fr: "Essai gratuit 24h",
 };
 
-const PLANS_LABEL: Record<Locale, string> = {
-  "en-za": "See plans from R99/mo",
-  "en-gb": "See plans from R99/mo",
-  "en-au": "See prepaid plans in USD",
-  "en-us": "See plans from R99/mo",
-  "en-ae": "See plans from R99/mo",
-  "en-nz": "See prepaid plans in USD",
-  "en-zw": "See plans from US$11/mo",
-  af: "Sien pryse vanaf R99/mnd",
-  zu: "Bona izinhlelo ku-R99/inyanga",
-  xh: "Jonga izicwangciso ku-R99",
-  "pt-mz": "Ver planos desde 700 MT/mês",
-  fr: "Voir les tarifs dès R99/mois",
-};
-
-type PageOffer = { quoteHref: string; pricingLabel: string };
-
-export function StickyBottomCta({ pageOffer }: { pageOffer?: PageOffer } = {}) {
+export function StickyBottomCta({ quoteHref }: { quoteHref?: string } = {}) {
   const { lang } = useLang();
+  const pathname = usePathname() || `/${lang}`;
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -52,23 +41,27 @@ export function StickyBottomCta({ pageOffer }: { pageOffer?: PageOffer } = {}) {
 
   if (!visible) return null;
 
+  const copy = dict[lang];
+  const contactHref = quoteHref ?? waMeLink(enquiryText(lang, copy.trial.cta, SITE.domain + pathname));
+  const pricingHref = quoteHref ? "#pricing" : `/${lang}#${isOceaniaMarket(lang) ? "plans" : "offers"}`;
+
   return (
     <div className="stickyBottomCta" role="region" aria-label="Quick actions">
       <a
-        href={pageOffer?.quoteHref ?? (isOceaniaMarket(lang) ? `/${lang}/free-trial` : "#trial")}
+        href={contactHref}
         className="stickyBottomCtaPrimary"
-        data-track-ref={pageOffer ? "Sticky-Bottom-Quote" : "Sticky-Bottom-Trial"}
+        data-track-ref={quoteHref ? "Sticky-Bottom-Quote" : "Sticky-Bottom-Trial"}
         data-track-placement="Sticky-Bottom-CTA"
       >
-        {pageOffer ? "WhatsApp" : TRIAL_LABEL[lang] ?? TRIAL_LABEL["en-za"]}
+        {quoteHref ? "WhatsApp" : TRIAL_LABEL[lang] ?? TRIAL_LABEL["en-za"]}
       </a>
       <a
-        href={pageOffer ? "#pricing" : isOceaniaMarket(lang) ? `/${lang}#plans` : "#offers"}
+        href={pricingHref}
         className="stickyBottomCtaSecondary"
         data-track-ref="Sticky-Bottom-Pricing"
         data-track-placement="Sticky-Bottom-CTA"
       >
-        {pageOffer?.pricingLabel ?? PLANS_LABEL[lang] ?? PLANS_LABEL["en-za"]}
+        {copy.hero.ctaPrices}
       </a>
     </div>
   );
