@@ -2902,8 +2902,8 @@ body {
   font-weight: 600;
 }
 .popiaBtnAccept {
-  background: var(--mz-accent-red);
-  border-color: var(--mz-accent-red);
+  background: var(--accent-hi);
+  border-color: var(--accent-hi);
   color: #fff;
 }
 .popiaBtnReject {

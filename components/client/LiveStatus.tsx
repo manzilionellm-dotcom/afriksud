@@ -126,7 +126,7 @@ export function LiveStatus({
           ) : null}
           {typeof status.activeSessions === "number" && labels.online ? <span>· {labels.online(status.activeSessions)}</span> : null}
           {time ? (
-            <time dateTime={status.time} style={{ opacity: 0.7 }}>
+            <time dateTime={status.time}>
               · {labels.checked ? `${labels.checked} ` : ""}
               {time.toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" })}
             </time>
