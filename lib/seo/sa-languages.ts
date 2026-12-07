@@ -1,15 +1,14 @@
-// lib/seo/sa-languages.ts
-// 4 dedicated SA-language landing pages. Slug stays English for URL
-// stability; the page body is rendered in the matching language.
+import type { Locale } from "../locales";
 
 export type SALanguagePage = {
   slug: string;
-  /** Locale code the page is intended to surface under. */
-  preferredLocale: string;
+  preferredLocale: Locale;
   title: string;
   metaDescription: string;
   hero: { h1: string; lead: string; cta: string };
-  featuredChannels: string[];
+  source: { name: string; url: string; checked: string };
+  radio?: { name: string; url: string };
+  plansLabel: string;
   body: { h2: string; paragraphs: string[] }[];
 };
 
@@ -17,143 +16,77 @@ export const SA_LANGUAGE_PAGES: SALanguagePage[] = [
   {
     slug: "iptv-afrikaans",
     preferredLocale: "af",
-    title: "IPTV Afrikaans 2026 — kykNET, kykNET & Kie, kykNET Lekker in 4K",
-    metaDescription:
-      "Kyk kykNET, kykNET & Kie en kykNET Lekker in 4K. Geen kontrak, vanaf R99/maand. Aktiveer op WhatsApp.",
+    title: "Afrikaanse TV in Suid-Afrika: waar kry ek ’n kykNET-program?",
+    metaDescription: "Vind ’n Afrikaanse reeks op kykNET se amptelike DStv-blad en kyk watter seisoen, episode en intekening jy nodig het.",
     hero: {
-      h1: "IPTV in Afrikaans — kykNET, kykNET & Kie, kykNET Lekker in 4K",
-      lead: "Lewendige kanale in 4K — kykNET, SuperSport, SABC, Mzansi Magic en wêreldwye inhoud; bevestig die lys op WhatsApp. Vanaf R99/maand, geen kontrak, geen dekodeerder.",
-      cta: "Begin gratis 24-uur proef",
+      h1: "Waar kry ek ’n Afrikaanse reeks op kykNET?",
+      lead: "Begin by kykNET se blad op DStv Suid-Afrika. Soek die reeks se naam en maak seker jy het die regte seisoen en episode.",
+      cta: "Vra oor my toestel op WhatsApp",
     },
-    featuredChannels: [
-      "kykNET",
-      "kykNET & Kie",
-      "kykNET Lekker",
-      "kykNET Musiek",
-      "kykNET Nou!",
-      "VIA",
-      "VIA Lekker",
-    ],
-    body: [
-      {
-        h2: "Volle kykNET-pakket",
-        paragraphs: [
-          "Die volle kykNET-familie is ingesluit — kykNET, kykNET & Kie, kykNET Lekker, kykNET Musiek en VIA. Alle gewilde dramas, sake-programme en realiteitsreekse in HD en 4K.",
-        ],
-      },
-      {
-        h2: "Werk op enige toestel",
-        paragraphs: [
-          "Smart TV, Firestick, Android TV, iPhone, Android, MAG Box of rekenaar. Ons stuur die M3U-skakel via WhatsApp en lei jou stap-vir-stap deur die installasie.",
-        ],
-      },
-    ],
+    source: { name: "kykNET op DStv Suid-Afrika", url: "https://www.dstv.com/en-za/kyknet/", checked: "Bron nagegaan op 7 Desember 2026" },
+    plansLabel: "Mzansi Stream se pryse in Amerikaanse dollar",
+    body: [{
+      h2: "Kan ek die episode op my TV kyk?",
+      paragraphs: ["Kyk of die program regstreeks uitgesaai word en of jy dit later kan kyk. Maak die program in DStv se eie diens oop om te sien watter pakket toegang gee. DStv se pakketprys in rand geld vir DStv.", "Skryf jou TV se modelnommer neer. As jy oor Mzansi Stream vra, stuur die model, jou kykland en die reeks se naam. Vra vir bevestiging voordat jy betaal."],
+    }],
   },
   {
     slug: "iptv-zulu",
     preferredLocale: "zu",
-    title: "I-IPTV ngesiZulu 2026 — Mzansi Magic, Moja Love, SuperSport ku-4K",
-    metaDescription:
-      "Buka i-Mzansi Magic, Mzansi Wethu, Moja Love ne-SuperSport ku-4K. Akukho nkontileka, kusukela ku-R99/inyanga.",
+    title: "SABC Izindaba – isiZulu | Ukhozi FM",
+    metaDescription: "SABC News · SABC Izindaba – isiZulu. SABC Radio · Ukhozi FM. Amanani e-IPTV eNingizimu Afrika.",
     hero: {
-      h1: "I-IPTV ngesiZulu — Mzansi Magic, Moja Love, SuperSport ku-4K",
-      lead: "Mzansi Magic, Mzansi Wethu, Moja Love, SuperSport PSL ne-SABC. Kusukela ku-R99/inyanga, akukho nkontileka, akukho dikhoda.",
-      cta: "Qala Ukulinga Kwamahhala Kwama-24h",
+      h1: "SABC Izindaba – isiZulu",
+      lead: "SABC News · SABC Izindaba – isiZulu. SABC Radio · Ukhozi FM.",
+      cta: "Xoxa ku-WhatsApp",
     },
-    featuredChannels: [
-      "Mzansi Magic",
-      "Mzansi Wethu",
-      "Moja Love",
-      "1 Magic",
-      "Honey",
-      "SABC 1",
-      "SABC 2",
-      "SuperSport PSL",
-    ],
-    body: [
-      {
-        h2: "Iziteshi zesintu wonke",
-        paragraphs: [
-          "Mzansi Magic, Mzansi Wethu, Moja Love, 1 Magic, Honey kanye ne-SABC 1, 2 no-3 zonke zifakiwe. Bukela imidlalo, izinkulumo zansuku zonke nezindaba ku-HD nakwi-4K.",
-        ],
-      },
-      {
-        h2: "I-PSL ne-SuperSport",
-        paragraphs: [
-          "Yonke imidlalo ye-DStv Premiership, i-Premier League ne-URC iku-SuperSport PSL ne-Variety 1-4 ku-4K, ngaphandle kwedikhoda ye-DStv.",
-        ],
-      },
-    ],
+    source: { name: "SABC News · On Air · SABC Izindaba – isiZulu", url: "https://elections.sabcnews.com/on-air/", checked: "eNingizimu Afrika · 2026-12-07" },
+    radio: { name: "SABC Radio · Ukhozi FM", url: "https://www.ukhozifm.co.za/ukhozifm/frequently-asked-questions/" },
+    plansLabel: "Bona izinhlelo · USD",
+    body: [{
+      h2: "Amanani e-IPTV eNingizimu Afrika",
+      paragraphs: ["Inyanga eyodwa ye-Mzansi Stream ibiza u-USD 15. Izinyanga eziyi-12 zibiza u-USD 65 uma ukhokha kusengaphambili."],
+    }],
   },
   {
     slug: "iptv-xhosa",
     preferredLocale: "xh",
-    title: "IPTV ngesiXhosa 2026 — Mzansi Magic, Moja Love, SuperSport ku-4K",
-    metaDescription:
-      "Bukela i-Mzansi Magic, Moja Love ne-SuperSport ku-4K. Akukho sivumelwano, ukusuka ku-R99/inyanga.",
+    title: "SABC Iindaba – isiXhosa | Umhlobo Wenene FM",
+    metaDescription: "SABC News · SABC Iindaba – isiXhosa. SABC Radio · Umhlobo Wenene FM. Amaxabiso e-IPTV eMzantsi Afrika.",
     hero: {
-      h1: "IPTV ngesiXhosa — Mzansi Magic, Moja Love, SuperSport ku-4K",
-      lead: "Mzansi Magic, Mzansi Wethu, Moja Love, SuperSport PSL ne-SABC. Ukusuka ku-R99/inyanga, akukho sivumelwano, akukho dekhoda.",
-      cta: "Qala uvavanyo lwasimahla lweyure ezingama-24",
+      h1: "SABC Iindaba – isiXhosa",
+      lead: "SABC News · SABC Iindaba – isiXhosa. SABC Radio · Umhlobo Wenene FM.",
+      cta: "Thetha ku-WhatsApp",
     },
-    featuredChannels: [
-      "Mzansi Magic",
-      "Mzansi Wethu",
-      "Moja Love",
-      "1 Magic",
-      "SABC 1",
-      "SABC 2",
-      "SABC 3",
-      "SuperSport PSL",
-    ],
-    body: [
-      {
-        h2: "Iitshaneli zomthonyama zonke",
-        paragraphs: [
-          "Mzansi Magic, Mzansi Wethu, Moja Love, 1 Magic kunye ne-SABC 1, 2 no-3 zonke zifakiwe. Bukela amabali, iindaba kunye nemiboniso bhanya-bhanya ku-HD nakwi-4K.",
-        ],
-      },
-    ],
+    source: { name: "SABC News · On Air · SABC Iindaba – isiXhosa", url: "https://elections.sabcnews.com/on-air/", checked: "eMzantsi Afrika · 2026-12-07" },
+    radio: { name: "SABC+ Radio · Umhlobo Wenene FM", url: "https://sabc-plus.com/radio/337/Umhlobo-Wenene-FM" },
+    plansLabel: "Jonga izicwangciso · USD",
+    body: [{
+      h2: "Amaxabiso e-IPTV eMzantsi Afrika",
+      paragraphs: ["Inyanga enye ye-Mzansi Stream ixabisa i-USD 15. Iinyanga ezili-12 zibiza i-USD 65 xa kuhlawulwa kwangaphambili."],
+    }],
   },
   {
     slug: "iptv-portuguese-mozambique",
     preferredLocale: "pt-mz",
-    title: "IPTV Português Moçambique 2026 — TVM, RTP África, SuperSport em 4K",
-    metaDescription:
-      "TVM, RTP África, SIC, TVI, STV e SuperSport em 4K. Sem fidelização, desde 700 MT/mês.",
+    title: "Programação TVM | Televisão de Moçambique",
+    metaDescription: "Televisão de Moçambique · Programação completa do dia. Notícias e Jornais · Desporto. Mzansi Stream · USD.",
     hero: {
-      h1: "IPTV Português Moçambique — TVM, RTP África, SuperSport em 4K",
-      lead: "Canais ao vivo em 4K — TVM, RTP África, SIC, TVI, STV e SuperSport; confirme a grelha no WhatsApp. Desde 700 MT/mês, sem fidelização, sem descodificador.",
-      cta: "Pedir o meu teste grátis de 24h",
+      h1: "Programação TVM",
+      lead: "Televisão de Moçambique · Programação completa do dia.",
+      cta: "Falar no WhatsApp",
     },
-    featuredChannels: [
-      "TVM",
-      "RTP África",
-      "SIC",
-      "TVI",
-      "STV",
-      "SuperSport Premier League",
-      "SuperSport PSL",
-    ],
-    body: [
-      {
-        h2: "Canais portugueses incluídos",
-        paragraphs: [
-          "Toda a oferta de canais portugueses está incluída — TVM, RTP África, SIC, TVI e STV — em HD e 4K. Filmes, séries e desporto da Liga Portuguesa em direto.",
-        ],
-      },
-      {
-        h2: "Pagamento em Moçambique",
-        paragraphs: [
-          "Pagamento via M-Pesa Moçambique, mKesh, USD, Visa ou Mastercard. Activação por WhatsApp.",
-        ],
-      },
-    ],
+    source: { name: "Televisão de Moçambique · Programação completa do dia", url: "https://online.tvm.co.mz/", checked: "Moçambique · 2026-12-07" },
+    plansLabel: "Ver planos · USD",
+    body: [{
+      h2: "Mzansi Stream · USD",
+      paragraphs: ["A Mzansi custa USD 15 por um mês ou USD 65 por doze meses pagos à partida."],
+    }],
   },
 ];
 
 export function getSALanguagePage(slug: string): SALanguagePage | undefined {
-  return SA_LANGUAGE_PAGES.find((p) => p.slug === slug);
+  return SA_LANGUAGE_PAGES.find((page) => page.slug === slug);
 }
 
-export const SA_LANGUAGE_SLUGS = SA_LANGUAGE_PAGES.map((p) => p.slug);
+export const SA_LANGUAGE_SLUGS = SA_LANGUAGE_PAGES.map((page) => page.slug);

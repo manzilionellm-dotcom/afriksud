@@ -13,6 +13,7 @@ import {
   getSALanguagePage,
 } from "../../../../lib/seo/sa-languages";
 import { LongformShell } from "../../../../components/client/LongformShell";
+import { enquiryText } from "../../../../components/shared/wa-neutral";
 import { waMeLink } from "../../../../components/shared/utils";
 import { JsonLd } from "../../../../lib/seo/jsonld";
 import { breadcrumbSchema } from "../../../../lib/seo/breadcrumb";
@@ -79,19 +80,17 @@ export default async function SALanguagePage({ params }: Props) {
           <h1>{data.hero.h1}</h1>
           <p className="longformLead">{data.hero.lead}</p>
           <div className="ctaRow">
-            <a href={waMeLink(data.hero.cta)} className="btnPrimary">
+            <a href={waMeLink(enquiryText(data.preferredLocale, data.hero.cta, localeUrl(locale as Locale, `/language/${slug}`)))} className="btnPrimary">
               {data.hero.cta} →
             </a>
           </div>
         </header>
 
         <section className="longformSection">
-          <h2>Featured channels</h2>
-          <ul className="longformList">
-            {data.featuredChannels.map((c) => (
-              <li key={c}>{c}</li>
-            ))}
-          </ul>
+          <p><a href={data.source.url}>{data.source.name}</a></p>
+          {data.radio && <p><a href={data.radio.url}>{data.radio.name}</a></p>}
+          <p><time dateTime="2026-12-07">{data.source.checked}</time></p>
+          <p><a href={`/${data.preferredLocale}#offers`}>{data.plansLabel}</a></p>
         </section>
 
         {data.body.map((s) => (
