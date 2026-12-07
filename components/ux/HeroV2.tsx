@@ -10,9 +10,12 @@ import { tapHaptic } from "./haptic";
 
 const HERO_POSTER_SRC = "/og-image.jpg";
 
-export function HeroV2() {
+export function HeroV2({ pageUrl }: { pageUrl: string }) {
   const { lang } = useLang();
   const t = dict[lang];
+  const details = lang.startsWith("en-")
+    ? "\nViewing country: ___\nDevice model: ___\nMy question: ___"
+    : "";
   const headline = (t.hero.titleA || "").trim();
   const accent = (t.hero.titleB || "").trim();
 
@@ -87,7 +90,7 @@ export function HeroV2() {
 
           <div className="mt-7 flex flex-col sm:flex-row gap-3 sm:gap-4">
             <a
-              href={waMeLink(t.whatsapp.trial, "Hero-Trial")}
+              href={waMeLink(t.whatsapp.trial + details, pageUrl)}
               target="_blank"
               rel="noopener noreferrer"
               data-track-placement="hero-trial"
@@ -98,7 +101,7 @@ export function HeroV2() {
               {t.trial.cta}
             </a>
             <a
-              href={waMeLink(t.whatsapp.generic, "Hero-Advisor")}
+              href={waMeLink(t.whatsapp.generic + details, pageUrl)}
               target="_blank"
               rel="noopener noreferrer"
               data-track-placement="hero-advisor"

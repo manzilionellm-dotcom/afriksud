@@ -28,6 +28,7 @@ import { OceaniaOffer } from "../../../../components/seo/OceaniaOffer";
 import { JsonLd } from "../../../../lib/seo/jsonld";
 import { LongformShell } from "../../../../components/client/LongformShell";
 import { DiasporaSoftSellCta } from "../../../../components/seo/DiasporaSoftSellCta";
+import { waMeLink } from "../../../../components/shared/utils";
 import { plans } from "../../../../components/shared/plans";
 
 type Props = { params: Promise<{ locale: string; country: string }> };
@@ -47,6 +48,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   const place = saAbroadPlace(data);
+  const trialHref = waMeLink(
+    `I am reading the guide for ${place}. Can I try Mzansi Stream on my device?\nViewing country: ___\nDevice model: ___\nProgramme or question: ___`,
+    localeUrl(locale as Locale, `/sa-abroad/${country}`),
+  );
   const title = `South African TV in ${place}: a viewing guide`;
   const description = `Find South African news and programme listings in ${place}. Check local times, device setup and prepaid Mzansi Stream prices before choosing a plan.`;
 
@@ -104,6 +109,10 @@ export default async function SaAbroadCountryPage({ params }: Props) {
   }
 
   const place = saAbroadPlace(data);
+  const trialHref = waMeLink(
+    `I am reading the guide for ${place}. Can I try Mzansi Stream on my device?\nViewing country: ___\nDevice model: ___\nProgramme or question: ___`,
+    localeUrl(locale as Locale, `/sa-abroad/${country}`),
+  );
   const canonical = `${SITE_URL}${saAbroadPath(data)}`;
   const faq = saAbroadFaq(data);
   const faqSchema = {
@@ -159,7 +168,7 @@ export default async function SaAbroadCountryPage({ params }: Props) {
             <h2>Read the schedule in local time</h2>
             <p>{data.timezone}. If a listing uses South African Standard Time, select the date and your city when converting it. Your phone may already display the local start time.</p>
           </section>
-          <DiasporaSoftSellCta variant="mid" slug={`sa-abroad-${country}`} place={place} />
+          <DiasporaSoftSellCta variant="mid" slug={`sa-abroad-${country}`} place={place} waHrefOverride={trialHref} />
           <section className="longformSection" id="pricing">
             <h2>What Mzansi Stream costs</h2>
             <p>The published prices are in US dollars. Each amount pays for the whole period shown.</p>

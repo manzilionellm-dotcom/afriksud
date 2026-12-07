@@ -305,7 +305,7 @@ export default async function LocaleHome({ params }: Props) {
         <StickyHeader />
 
         <main id="main-content">
-          <HeroV2 />
+          <HeroV2 pageUrl={localeUrl(locale as Locale)} />
           {locale === "en-za" ? <EnZaTrialCta variant="hero" /> : null}
           <div className="main">
             <TrialBanner />
