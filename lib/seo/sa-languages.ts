@@ -7,6 +7,7 @@ export type SALanguagePage = {
   metaDescription: string;
   hero: { h1: string; lead: string; cta: string };
   source: { name: string; url: string; checked: string };
+  radio?: { name: string; url: string };
   plansLabel: string;
   body: { h2: string; paragraphs: string[] }[];
 };
@@ -32,52 +33,54 @@ export const SA_LANGUAGE_PAGES: SALanguagePage[] = [
   {
     slug: "iptv-zulu",
     preferredLocale: "zu",
-    title: "Ngingazitholaphi izindaba zesiZulu eNingizimu Afrika?",
-    metaDescription: "Thola i-SABC Izindaba ngesiZulu. Hlola usuku lohlelo nokuthi lusakazwa bukhoma noma seluqoshiwe.",
+    title: "SABC Izindaba – isiZulu | Ukhozi FM",
+    metaDescription: "SABC News · SABC Izindaba – isiZulu. SABC Radio · Ukhozi FM. Amanani e-IPTV eNingizimu Afrika.",
     hero: {
-      h1: "Ngingazitholaphi izindaba zesiZulu?",
-      lead: "ENingizimu Afrika, bheka i-SABC Izindaba ekhasini le-SABC News elithi On Air. Khetha uhlelo lwesiZulu bese uhlola usuku lwalo.",
-      cta: "Buza nge-WhatsApp",
+      h1: "SABC Izindaba – isiZulu",
+      lead: "SABC News · SABC Izindaba – isiZulu. SABC Radio · Ukhozi FM.",
+      cta: "Xoxa ku-WhatsApp",
     },
-    source: { name: "SABC News · SABC Izindaba (isiZulu)", url: "https://elections.sabcnews.com/on-air/", checked: "Umthombo uhlolwe mhla ziyi-7 kuDisemba 2026" },
-    plansLabel: "Amanani e-Mzansi Stream ngamadola aseMelika",
+    source: { name: "SABC News · On Air · SABC Izindaba – isiZulu", url: "https://elections.sabcnews.com/on-air/", checked: "eNingizimu Afrika · 2026-12-07" },
+    radio: { name: "SABC Radio · Ukhozi FM", url: "https://www.ukhozifm.co.za/ukhozifm/frequently-asked-questions/" },
+    plansLabel: "Bona izinhlelo · USD",
     body: [{
-      h2: "Ngazi kanjani ukuthi izindaba zisakazwa bukhoma?",
-      paragraphs: ["Bheka usuku nehora ngaphambi kokuvula ividiyo. Isiqeshana sezindaba zokhetho singaba esiqoshiwe. Uma ufuna izindaba zanamuhla, hlola uhlelo losuku kumsakazi.", "Uma udinga usizo nge-TV yakho, thumela igama lohlelo, izwe okulo nemodeli ye-TV. Cela ukuqinisekiswa kokuthi ungabuka kanjani ngaphambi kokukhokha."],
+      h2: "Amanani e-IPTV eNingizimu Afrika",
+      paragraphs: ["Inyanga eyodwa ye-Mzansi Stream ibiza u-USD 15. Izinyanga eziyi-12 zibiza u-USD 65 uma ukhokha kusengaphambili."],
     }],
   },
   {
     slug: "iptv-xhosa",
     preferredLocale: "xh",
-    title: "Ndingazifumana phi iindaba zesiXhosa kumabonakude?",
-    metaDescription: "Khangela i-SABC Iindaba ngesiXhosa eMzantsi Afrika. Hlola ulwimi, umhla neenkcukacha zevidiyo phambi kokuyibukela.",
+    title: "SABC Iindaba – isiXhosa | Umhlobo Wenene FM",
+    metaDescription: "SABC News · SABC Iindaba – isiXhosa. SABC Radio · Umhlobo Wenene FM. Amaxabiso e-IPTV eMzantsi Afrika.",
     hero: {
-      h1: "Ndingazifumana phi iindaba zesiXhosa?",
-      lead: "EMzantsi Afrika, vula iphepha le-SABC News elithi On Air uze ukhangele i-SABC Iindaba – isiXhosa. Jonga umhla wevidiyo ukuze ufumane usasazo olufunayo.",
-      cta: "Buza kuWhatsApp",
+      h1: "SABC Iindaba – isiXhosa",
+      lead: "SABC News · SABC Iindaba – isiXhosa. SABC Radio · Umhlobo Wenene FM.",
+      cta: "Thetha ku-WhatsApp",
     },
-    source: { name: "SABC News · SABC Iindaba (isiXhosa)", url: "https://elections.sabcnews.com/on-air/", checked: "Umthombo uhlolwe nge-7 kaDisemba 2026" },
-    plansLabel: "Amaxabiso e-Mzansi Stream ngeedola zaseMelika",
+    source: { name: "SABC News · On Air · SABC Iindaba – isiXhosa", url: "https://elections.sabcnews.com/on-air/", checked: "eMzantsi Afrika · 2026-12-07" },
+    radio: { name: "SABC+ Radio · Umhlobo Wenene FM", url: "https://sabc-plus.com/radio/337/Umhlobo-Wenene-FM" },
+    plansLabel: "Jonga izicwangciso · USD",
     body: [{
-      h2: "Ndisikhetha njani isiqendu esifanelekileyo?",
-      paragraphs: ["Khangela igama elithi Iindaba nesihloko sendaba oyifunayo. Qala udlale isiqendu esifutshane uze umamele ukuba ulwimi luyahambelana na nolo ulufunayo. Ukuba ukhetha imibhalo engezantsi, jonga ukuba ikhona na kuloo vidiyo.", "Xa ucela uncedo, chaza ilizwe okulo, imodeli yesixhobo sakho negama lesiqendu. Cela iinkcukacha zokufikelela kuso ngaphambi kokuhlawula."],
+      h2: "Amaxabiso e-IPTV eMzantsi Afrika",
+      paragraphs: ["Inyanga enye ye-Mzansi Stream ixabisa i-USD 15. Iinyanga ezili-12 zibiza i-USD 65 xa kuhlawulwa kwangaphambili."],
     }],
   },
   {
     slug: "iptv-portuguese-mozambique",
     preferredLocale: "pt-mz",
-    title: "Onde consultar a programação da TVM em Moçambique?",
-    metaDescription: "Consulte a grelha da Televisão de Moçambique e confirme se o programa que procura está em directo ou já passou.",
+    title: "Programação TVM | Televisão de Moçambique",
+    metaDescription: "Televisão de Moçambique · Programação completa do dia. Notícias e Jornais · Desporto. Mzansi Stream · USD.",
     hero: {
-      h1: "Onde vejo a programação da TVM em Moçambique?",
-      lead: "Abra a grelha oficial da Televisão de Moçambique. Procure o nome do programa e confirme a hora e o estado da emissão antes de abrir o leitor.",
-      cta: "Perguntar pelo WhatsApp",
+      h1: "Programação TVM",
+      lead: "Televisão de Moçambique · Programação completa do dia.",
+      cta: "Falar no WhatsApp",
     },
-    source: { name: "TVM · Televisão de Moçambique", url: "https://online.tvm.co.mz/", checked: "Fonte consultada em 7 de Dezembro de 2026" },
-    plansLabel: "Consultar os preços da Mzansi Stream em dólares americanos",
+    source: { name: "Televisão de Moçambique · Programação completa do dia", url: "https://online.tvm.co.mz/", checked: "Moçambique · 2026-12-07" },
+    plansLabel: "Ver planos · USD",
     body: [{
-      h2: "O programa já começou ou posso vê-lo mais tarde?",
-      paragraphs: ["Na grelha do dia, a TVM distingue as emissões em curso das que já passaram e das que ainda vão começar. Uma entrada na grelha, por si só, não confirma que existe uma gravação disponível. Verifique se a TVM oferece uma repetição.", "Se estiver fora de Moçambique, confirme o acesso no país onde vai ver o programa. Para pedir ajuda, indique o modelo do televisor ou telemóvel, o programa e o país. Confirme a moeda e o valor total da oferta antes de pagar."],
+      h2: "Mzansi Stream · USD",
+      paragraphs: ["A Mzansi custa USD 15 por um mês ou USD 65 por doze meses pagos à partida."],
     }],
   },
 ];

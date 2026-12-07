@@ -88,6 +88,7 @@ export default async function SALanguagePage({ params }: Props) {
 
         <section className="longformSection">
           <p><a href={data.source.url}>{data.source.name}</a></p>
+          {data.radio && <p><a href={data.radio.url}>{data.radio.name}</a></p>}
           <p><time dateTime="2026-12-07">{data.source.checked}</time></p>
           <p><a href={`/${data.preferredLocale}#offers`}>{data.plansLabel}</a></p>
         </section>
