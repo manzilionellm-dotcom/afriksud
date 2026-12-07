@@ -57,7 +57,7 @@ const enZA: Copy = {
     install: "Install app",
   },
   hero: {
-    pill: "Premium 4K · No contract · 24h free trial",
+    pill: "No contract · 24h free trial",
     titleA: "Best IPTV South Africa.",
     titleB: "Direct to your screen.",
     lead: "Try live TV, films and series for 24 hours on your own screen. A day pass costs USD 5. One month costs USD 15. Twelve months cost USD 65 upfront. Ask about your programmes and device on WhatsApp.",
@@ -306,10 +306,10 @@ const af: Copy = {
     install: "Installeer app",
   },
   hero: {
-    pill: "Premium 4K · Geen kontrak · 24 uur gratis",
+    pill: "Geen kontrak · 24 uur gratis",
     titleA: "Beste IPTV Suid-Afrika.",
     titleB: "Direk op jou skerm.",
-    lead: "Lewendige kanale in 4K, sport, films en reekse. SuperSport, DStv Premiership, Premier League, kykNET — bevestig die lys op WhatsApp. Geen kontrak. Beeldgehalte hang van jou lyn af.",
+    lead: "Een maand kos USD 15, of betaal USD 65 vooruit vir twaalf maande. Probeer Mzansi Stream vir 24 uur op jou eie toestel, sonder ’n bankkaart.",
     ctaPrices: "Sien pryse",
     ctaAdvisor: "Praat met 'n raadgewer",
     trust: "Geen kontrak · WhatsApp-aktivering · Toets dit op jou eie lyn",
@@ -372,10 +372,10 @@ const fr: Copy = {
     install: "Installer l'app",
   },
   hero: {
-    pill: "4K Premium · Sans engagement · Essai 24h",
+    pill: "Sans engagement · Essai 24h",
     titleA: "Meilleure IPTV Afrique du Sud.",
     titleB: "Direct sur votre écran.",
-    lead: "Chaînes en direct en 4K, sport, films et séries. SuperSport, DStv Premiership, Premier League, kykNET — catalogue à confirmer sur WhatsApp. Sans engagement. La qualité dépend de votre ligne.",
+    lead: "Testez la lecture sur votre appareil pendant 24 heures. Le pass payant coûte 5 USD pour 24 heures, 15 USD pour un mois ou 65 USD pour un an. Demandez la disponibilité de votre programme avant de payer.",
     ctaPrices: "Voir les tarifs",
     ctaAdvisor: "Parler à un conseiller",
     trust: "Sans engagement · Activation WhatsApp · À tester sur votre ligne",
@@ -473,6 +473,8 @@ const zu: Copy = {
   },
   hero: {
     ...enZA.hero,
+    pill: "Ukulinga kwamahhala kwama-24h · Akudingeki ikhadi",
+    lead: "Izinyanga eziyi-12 zibiza u-USD 65 uma ukhokha kusengaphambili.",
     titleA: "I-IPTV Engcono e-South Africa 2026.",
     titleB: "USD 15 / 1 inyanga.",
     ctaPrices: "Bona izinhlelo",
@@ -500,6 +502,8 @@ const xh: Copy = {
   },
   hero: {
     ...enZA.hero,
+    pill: "Uvavanyo lwasimahla lweyure ezingama-24 · Akukho khadi",
+    lead: "Iinyanga ezili-12 zibiza i-USD 65 xa kuhlawulwa kwangaphambili.",
     titleA: "Eyona IPTV Ilungileyo eMzantsi Afrika 2026.",
     titleB: "USD 15 / 1 inyanga.",
     ctaPrices: "Jonga izicwangciso",
@@ -527,10 +531,10 @@ const ptMZ: Copy = {
   },
   hero: {
     ...enZA.hero,
-    pill: "4K Premium · Sem fidelização · Teste 24h",
+    pill: "Sem fidelização · Teste 24h",
     titleA: "Melhor IPTV Moçambique 2026.",
-    titleB: "DStv, SuperSport, canais em 4K.",
-    lead: "Canais ao vivo em 4K, desporto, filmes e séries. SuperSport, Premier League, TVM, RTP África — confirme a grelha no WhatsApp. Sem fidelização. A qualidade depende da sua ligação.",
+    titleB: "Experimente grátis por 24 horas.",
+    lead: "Sem cartão, sem compromisso. Fale connosco no WhatsApp e teste o serviço na sua Smart TV, Firestick, telemóvel ou tablet.",
     ctaPrices: "Ver planos",
     ctaAdvisor: "Falar com um consultor",
     trust: "Sem fidelização · Ativação no WhatsApp · Teste na sua própria ligação",
@@ -560,8 +564,8 @@ const enZW: Copy = {
   hero: {
     ...enZA.hero,
     titleA: "Best IPTV Zimbabwe 2026.",
-    titleB: "DStv-style channels and SuperSport in 4K.",
-    lead: "Live channels in 4K, sport, movies and series. SuperSport-style, Premier League, ZBC TV and DStv-style folders — line-up to confirm on WhatsApp. No contract, no decoder. Picture quality depends on your line.",
+    titleB: "Check your device and programme.",
+    lead: "Ask about the programme you want to watch in Zimbabwe. Include the model of the screen or streaming device you use. Try playback on the connection you use at home before paying.",
     trust: "No contract · Pay in USD, EcoCash or OneMoney · Test it on your own line",
   },
 };
@@ -574,7 +578,7 @@ const enGB: Copy = {
   hero: {
     ...enZA.hero,
     lead:
-      "Live channels in 4K, sport, movies and series. SuperSport-style folders, DStv Premiership, Premier League, kykNET — line-up to confirm on WhatsApp. No contract. Trial it on your UK Wi-Fi before you pay.",
+      "If you watch from the UK, send the programme or fixture, date and device model. Confirm UK availability and try playback on your home Wi-Fi before paying.",
     trust:
       "South African TV for the UK diaspora · WhatsApp +44 7307 410512 · No contract",
   },

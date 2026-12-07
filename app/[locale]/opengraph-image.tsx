@@ -9,7 +9,7 @@ import { dict } from "../../components/shared/dict";
 import { isOceaniaMarket } from "../../lib/oceania-offer";
 import { homeMetaFor } from "../../lib/seo/home-meta";
 
-export const alt = "Mzansi Stream — live TV in 4K, activated on WhatsApp";
+export const alt = "Mzansi Stream";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
