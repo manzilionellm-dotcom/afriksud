@@ -9,8 +9,6 @@ import { WA_NEUTRAL_MESSAGE, enquiryText, fabLang } from "../shared/wa-neutral";
 import { waMeLink } from "../shared/utils";
 import { tapHaptic } from "./haptic";
 
-const HERO_POSTER_SRC = "/og-image.jpg";
-
 export function HeroV2({ pageUrl }: { pageUrl: string }) {
   const { lang } = useLang();
   const t = dict[lang];
@@ -25,18 +23,6 @@ export function HeroV2({ pageUrl }: { pageUrl: string }) {
       style={{ minHeight: "100dvh" }}
       aria-label={t.hero.pill}
     >
-      <div className="absolute inset-0 z-0">
-        {/* The poster is the first visible asset on desktop and mobile. */}
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={HERO_POSTER_SRC}
-          alt="Mzansi Stream television and device preview"
-          decoding="async"
-          fetchPriority="high"
-          className="h-full w-full object-cover"
-        />
-      </div>
-
       <div
         aria-hidden="true"
         className="absolute inset-0 z-[1]"

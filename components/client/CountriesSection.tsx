@@ -5,7 +5,8 @@
 import React, { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { SITE } from "../shared/site";
-import { enquiryText } from "../shared/wa-neutral";
+import { dict } from "../shared/dict";
+import { enquiryText, fabLang, WA_NEUTRAL_MESSAGE } from "../shared/wa-neutral";
 import { useLang } from "./LanguageProvider";
 import { countries } from "../shared/countries";
 import type { Country, Locale } from "../shared/types";
@@ -32,6 +33,9 @@ export function CountriesSection() {
   const { lang } = useLang();
   const pageUrl = SITE.domain + (usePathname() || `/${lang}`);
   const tx = TITLES_BY_LANG[toLangGroup(lang)];
+  const language = fabLang(lang);
+  const question = WA_NEUTRAL_MESSAGE[language];
+  const languageRequest = ["en", "fr", "af"].includes(language) ? tx.notFoundMsg : question;
   const [selected, setSelected] = useState<Country | null>(null);
   const [ua, setUA] = useState("");
 
@@ -71,7 +75,7 @@ export function CountriesSection() {
         <div className="stepsCtaWrap" style={{ marginTop: 28 }}>
           <a
             className="btnSecondary"
-            href={generateWhatsAppLink(enquiryText(lang, tx.notFoundMsg, pageUrl), ua, "Countries-NotFound")}
+            href={generateWhatsAppLink(enquiryText(lang, languageRequest, pageUrl), ua, "Countries-NotFound")}
             target="_blank"
             rel="noreferrer"
           >
@@ -165,7 +169,7 @@ export function CountriesSection() {
               <a
                 className="trialCta"
                 style={{ flex: 1, minWidth: 140, textAlign: "center", fontSize: 14, padding: "13px 18px" }}
-                href={generateWhatsAppLink(enquiryText(lang, selected.wa, pageUrl), ua, `Country-${selected.slug}`)}
+                href={generateWhatsAppLink(enquiryText(lang, `${question} (${selected.name})`, pageUrl), ua, `Country-${selected.slug}`)}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -174,7 +178,7 @@ export function CountriesSection() {
               <a
                 className="btnSecondary"
                 style={{ flex: 1, minWidth: 130, textAlign: "center", fontSize: 13, padding: "13px 14px" }}
-                href={generateWhatsAppLink(enquiryText(lang, `${tx.trialMsg} ${selected.name} channels.`, pageUrl), ua, `Trial-${selected.slug}`)}
+                href={generateWhatsAppLink(enquiryText(lang, `${dict[lang].trial.cta} (${selected.name})`, pageUrl), ua, `Trial-${selected.slug}`)}
                 target="_blank"
                 rel="noreferrer"
               >

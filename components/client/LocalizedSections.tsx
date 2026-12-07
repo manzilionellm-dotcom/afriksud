@@ -14,7 +14,7 @@ import { DSTV_PRICE_SOURCE } from "../../lib/seo/dstv-sa-prices";
 import { isOceaniaMarket } from "../../lib/oceania-offer";
 import { usePathname } from "next/navigation";
 import { LiveStatus } from "./LiveStatus";
-import { WA_ARIA_LABEL, enquiryText, fabLang, waNeutralHref } from "../shared/wa-neutral";
+import { WA_ARIA_LABEL, WA_NEUTRAL_MESSAGE, enquiryText, fabLang, waNeutralHref } from "../shared/wa-neutral";
 
 function useUA() {
   const [ua, setUA] = useState("");
@@ -94,7 +94,7 @@ export function TrialBanner() {
       </div>
       <a
         className="trialCta"
-        href={generateWhatsAppLink(enquiryText(lang, t.whatsapp.trial, pageUrl), ua, "Trial-Banner")}
+        href={generateWhatsAppLink(enquiryText(lang, t.trial.cta, pageUrl), ua, "Trial-Banner")}
         target="_blank"
         rel="noreferrer"
       >
@@ -310,7 +310,7 @@ export function DeviceSection() {
       <div className="stepsCtaWrap" style={{ marginTop: 28 }}>
         <a
           className="btnSecondary"
-          href={generateWhatsAppLink(enquiryText(lang, t.whatsapp.generic, pageUrl), ua, "Device-Section")}
+          href={generateWhatsAppLink(enquiryText(lang, WA_NEUTRAL_MESSAGE[fabLang(lang)], pageUrl), ua, "Device-Section")}
           target="_blank"
           rel="noreferrer"
         >
@@ -340,7 +340,7 @@ export function SACities() {
             <p className="cityText">{city.text}</p>
             <a
               className="btnPlan"
-              href={generateWhatsAppLink(enquiryText(lang, `Hi! I want Mzansi Stream in ${city.name}.`, pageUrl), ua, `City-${city.name}`)}
+              href={generateWhatsAppLink(enquiryText(lang, `${WA_NEUTRAL_MESSAGE[fabLang(lang)]} (${city.name})`, pageUrl), ua, `City-${city.name}`)}
               target="_blank"
               rel="noreferrer"
             >
@@ -376,7 +376,7 @@ export function QuickSetup() {
       <div className="stepsCtaWrap">
         <a
           className="btnPrimary"
-          href={generateWhatsAppLink(enquiryText(lang, t.whatsapp.generic, pageUrl), ua, "Setup-CTA")}
+          href={generateWhatsAppLink(enquiryText(lang, WA_NEUTRAL_MESSAGE[fabLang(lang)], pageUrl), ua, "Setup-CTA")}
           target="_blank"
           rel="noreferrer"
         >
