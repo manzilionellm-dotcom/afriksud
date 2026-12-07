@@ -229,11 +229,11 @@ export function CompareSection() {
   return (
     <section className="section">
       <div className="sectionHead">
-        <h2>{t.compare.title}</h2>
+        <h2 id="compare-heading">{t.compare.title}</h2>
         {lang === "en-za" && <p>{compareHook()}</p>}
         <p>{t.compare.sub}</p>
       </div>
-      <div className="compareWrap">
+      <div className="compareWrap" role="region" aria-labelledby="compare-heading" tabIndex={0}>
         <table className="compareTable">
           <thead>
             <tr>{t.compare.headers.map(h => <th key={h}>{h}</th>)}</tr>
