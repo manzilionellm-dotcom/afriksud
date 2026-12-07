@@ -1,12 +1,12 @@
 // app/[locale]/dstv-alternative/page.tsx
-// SEO pillar page targeting "dstv alternative" (KD 48, ~6.6k/mo ZA).
 
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 
-import { LOCALES, LOCALE_META, type Locale } from "../../../lib/locales";
-import { hreflangForProgrammatic, localeUrl, SITE_URL } from "../../../lib/url";
+import { DEFAULT_LOCALE, LOCALES, LOCALE_META, type Locale } from "../../../lib/locales";
+import { localeUrl, SITE_URL } from "../../../lib/url";
+import { dstvComparisonLanguages, dstvComparisonLocale } from "../../../lib/seo/dstv-alternative";
 import { robotsForProgrammatic } from "../../../lib/seo/indexability";
 import { pillarMetaLocalized } from "../../../lib/seo/pillar-meta-i18n";
 import { DSTV_SA_PRICES, DSTV_PRICE_SOURCE } from "../../../lib/seo/dstv-sa-prices";
@@ -35,17 +35,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description:
       "Compare DStv packages with Mzansi prepaid prices. Check the shows you want, your next payment and your device before trying another service.",
   });
+  const articleLocale = dstvComparisonLocale(locale as Locale);
+  const canonical = localeUrl(articleLocale, "/dstv-alternative");
   return {
     title: pmeta.title,
     description: pmeta.description,
     alternates: {
-      canonical: localeUrl(locale as Locale, "/dstv-alternative"),
-      languages: hreflangForProgrammatic(locale as Locale, "/dstv-alternative"),
+      canonical,
+      languages: locale === DEFAULT_LOCALE ? dstvComparisonLanguages : undefined,
     },
     openGraph: {
       type: "article",
-      url: localeUrl(locale as Locale, "/dstv-alternative"),
-      locale: LOCALE_META[locale as Locale].ogLocale,
+      url: canonical,
+      locale: LOCALE_META[articleLocale].ogLocale,
       title: pmeta.title,
       description: pmeta.description,
       images: [{ url: `${SITE_URL}/og-image.jpg`, width: 1200, height: 630 }],
@@ -71,6 +73,8 @@ export default async function DstvAlternativePage({ params }: Props) {
     localeUrl(locale as Locale, "/dstv-alternative"),
   );
 
+  const articleLocale = dstvComparisonLocale(locale as Locale);
+  const canonical = localeUrl(articleLocale, "/dstv-alternative");
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -86,8 +90,8 @@ export default async function DstvAlternativePage({ params }: Props) {
       name: SITE.brand,
       logo: { "@type": "ImageObject", url: `${SITE_URL}/og-image.jpg` },
     },
-    mainEntityOfPage: localeUrl(locale as Locale, "/dstv-alternative"),
-    inLanguage: LOCALE_META[locale as Locale].hreflang,
+    mainEntityOfPage: canonical,
+    inLanguage: LOCALE_META[articleLocale].hreflang,
   };
 
   const faqSchema = {
@@ -109,7 +113,7 @@ export default async function DstvAlternativePage({ params }: Props) {
         "@type": "ListItem",
         position: 2,
         name: "DStv Alternative",
-        item: localeUrl(locale as Locale, "/dstv-alternative"),
+        item: canonical,
       },
     ],
   };

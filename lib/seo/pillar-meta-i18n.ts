@@ -31,7 +31,7 @@ export const PILLAR_META_I18N: Record<string, LocaleOverlay> = {
     },
     fr: {
       title: "DStv trop cher ? Comparer les options en Afrique du Sud",
-      description: "Comparez les bouquets DStv au coût du prépayé Mzansi. Un mois coûte 199 rands et douze mois coûtent 1 199 rands payés en une fois.",
+      description: "Comparez les bouquets DStv au coût du prépayé Mzansi. Le pass payant coûte 5 USD pour 24 heures, 15 USD pour un mois ou 65 USD pour un an.",
     },
     "pt-mz": {
       title: "Alternativas à DStv na África do Sul",
