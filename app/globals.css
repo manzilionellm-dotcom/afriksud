@@ -2833,7 +2833,7 @@ input[type="radio"] {
   font-size: 0.95rem;
 }
 .stickyBottomCtaPrimary {
-  background: var(--mz-accent-red);
+  background: var(--accent-hi);
   color: #fff;
 }
 .stickyBottomCtaSecondary {
