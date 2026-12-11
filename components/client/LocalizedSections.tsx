@@ -3,6 +3,7 @@
 // All localized page sections (Hero, Trial, Trust, Offers, VOD, Compare, Reviews, SACities, QuickSetup, FAQ, Footer, TopBar)
 
 import React, { useEffect, useState } from "react";
+import Link from "next/link";
 import { useLang } from "./LanguageProvider";
 import { dict } from "../shared/dict";
 import { plans, monthlyEquivalent } from "../shared/plans";
@@ -457,6 +458,7 @@ export function FooterSection() {
           <a href={`${basePath}/cities`}>SA cities</a>
           <a href={`${basePath}/sadc`}>SADC countries</a>
           <a href={`${basePath}/sa-abroad`}>SA abroad</a>
+          <Link href="/en-za/football">Football guides (English)</Link>
           <a href={`${basePath}/communities`}>Communities</a>
           <a href={`${basePath}/vs`}>Compare</a>
         </div>

@@ -21,11 +21,14 @@ export function LongformShell({
   locale,
   children,
   waOverride = null,
+  editorial = false,
 }: {
   locale: Locale;
   children: React.ReactNode;
   /** Page-scoped WA href for chrome that bleeds onto this URL. */
   waOverride?: WaPrefillOverride | null;
+  /** Source-led guides use the article contact link without a trial checkout overlay. */
+  editorial?: boolean;
 }) {
   return (
     <LanguageProvider initialLocale={locale}>
@@ -38,9 +41,9 @@ export function LongformShell({
           {children}
         </main>
         <FooterSection />
-        <StickyBottomCta />
+        {!editorial && <StickyBottomCta />}
         <PopiaConsentBanner />
-        <PriceCheckoutMount />
+        {!editorial && <PriceCheckoutMount />}
       </WaPrefillProvider>
     </LanguageProvider>
   );

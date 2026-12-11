@@ -87,7 +87,7 @@ export default function robots(): MetadataRoute.Robots {
       ...BLOCK_ALL.map((userAgent) => ({ userAgent, disallow: "/" })),
       { userAgent: "*", allow: "/", disallow: ["/api/", "/_next/", "/ops"], crawlDelay: 5 },
     ],
-    sitemap: `${SITE_URL}/sitemap.xml`,
+    sitemap: [`${SITE_URL}/sitemap.xml`, `${SITE_URL}/football-sitemap.xml`],
     host: SITE_URL,
   };
 }

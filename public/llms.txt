@@ -10,6 +10,8 @@
 - [Cities](https://iptvmzansi.com/en-za/cities)
 - [Southern Africa](https://iptvmzansi.com/en-za/sadc)
 - [Blog](https://iptvmzansi.com/en-za/blog)
+- [Football for South Africans at home and abroad](https://iptvmzansi.com/en-za/football): official broadcaster sources by country, DStv help, competitions and kickoff planning.
+- [Football guide sitemap](https://iptvmzansi.com/football-sitemap.xml)
 
 ## Optional
 

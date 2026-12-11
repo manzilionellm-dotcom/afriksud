@@ -69,6 +69,10 @@ export default async function BlogIndex({ params }: Props) {
         </header>
 
         <section className="longformSection">
+          <h2>{fr ? "Football et diaspora (guides en anglais)" : "Football at home and abroad"}</h2>
+          <p><Link href="/en-za/football">{fr ? "Diffuseurs par pays, aide DStv et horaires des matchs" : "Find official broadcasters by country, DStv help and local kickoff times"}</Link></p>
+        </section>
+        <section className="longformSection">
           <ul className="blogIndex">
             {guideList.map((guide) => (
               <li key={guide.slug} className="blogIndexItem">
