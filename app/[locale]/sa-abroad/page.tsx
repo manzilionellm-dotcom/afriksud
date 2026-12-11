@@ -73,6 +73,11 @@ export default async function SaAbroadHub({ params }: Props) {
             <p className="longformLead">Choose where you watch. The Australian and New Zealand guides list prepaid passes in US dollars. Other destination guides cover local start times, device setup and South African rand prices.</p>
           </header>
           <section className="longformSection">
+            <h2>Follow football in your country</h2>
+            <p>Compare the official Premier League and Champions League broadcasters where you live, plan your local kickoff and find DStv support guidance.</p>
+            <p><Link href="/en-za/football">Explore the football guides for South Africans abroad</Link></p>
+          </section>
+          <section className="longformSection">
             <h2>Destination guides</h2>
             <ul className="longformList">
               {guides.map((g) => <li key={g.href}><Link href={g.href}>{g.name}</Link></li>)}

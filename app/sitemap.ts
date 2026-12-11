@@ -1,4 +1,5 @@
 import viewingGuideUrls from "../lib/viewing-guide-paths.json";
+import { footballSitemapEntries } from "../lib/seo/football-guides";
 // app/sitemap.ts
 
 import type { MetadataRoute } from "next";
@@ -201,5 +202,5 @@ function existingSitemap(): MetadataRoute.Sitemap {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [...existingSitemap(), ...viewingGuideUrls.map(url => ({ url }))];
+  return [...existingSitemap(), ...viewingGuideUrls.map(url => ({ url })), ...footballSitemapEntries()];
 }
