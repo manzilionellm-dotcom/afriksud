@@ -69,8 +69,8 @@ const faqs = [
     a: "No DStv box required for an IPTV trial path. You need a compatible device + internet. Honesty: this is not an official DStv product.",
   },
   {
-    q: "Firestick setup?",
-    a: "Firestick / Android TV → 7 MOTION TV. Phone → IPTV Smarters Pro. Samsung/LG → Smart IPTV. We guide on WhatsApp.",
+    q: "How do I choose a player for my Fire TV?",
+    a: "Open Settings, then My Fire TV and About. Send the model and software version. Check the player in your regional app store and ask about separate fees before starting the trial.",
   },
   {
     q: "Is there a public playlist?",
@@ -81,16 +81,16 @@ const faqs = [
     a: "One SA entertainment/news category, one sports window that matters (rugby/football), and buffering at your real watch time.",
   },
   {
-    q: "Which language is this page?",
-    a: "English, written for South Africa and for South Africans abroad.",
+    q: "When should I request access?",
+    a: "Choose an evening when you can use your usual connection. Confirm the start and end times in your local time zone before activation. A paid day pass is separate from the free trial.",
   },
   {
     q: "Where are the prices?",
     a: "South African plans are USD 5 for the day pass, USD 15 for one month or USD 65 for one year. The 24-hour trial is free.",
   },
   {
-    q: "Do you show star ratings?",
-    a: "This page does not show star ratings.",
+    q: "What if the picture freezes?",
+    a: "Try another programme, then replay the first one on the same connection. Note the time in SAST, device model and error message. Send those details without passwords or playlist links.",
   },
 ] as const;
 
