@@ -6,6 +6,7 @@ export interface DstvGuide {
   locale: string;
   language: string;
   published: string;
+  modified?: string;
   title: string;
   description: string;
   h1: string;

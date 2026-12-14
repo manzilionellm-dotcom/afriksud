@@ -4,9 +4,8 @@
 // Hero H1/CTA strings for af / zu / xh / pt-mz / en-zw / fr are the
 // owner-approved native-language wording defined in the SEO playbook —
 // these were drafted by hand to avoid machine-translated nguni copy.
-// English diaspora variants (en-gb / en-au / en-us / en-ae / en-nz)
-// share the en-ZA base; per-market hero copy lands in follow-up PRs as
-// the diaspora landing pages are built out.
+// UK, US and UAE homepages layer local guidance on the English copy.
+// Oceania uses a separate offer component.
 
 import type { Copy, Locale } from "./types";
 import { deviceList, monthlyEquivalent, plans } from "./plans";
@@ -658,8 +657,62 @@ const enGB: Copy = {
   },
 };
 const enAU: Copy = { ...enZA };
-const enUS: Copy = { ...enZA };
-const enAE: Copy = { ...enZA };
+const enUS: Copy = {
+  ...enZA,
+  hero: {
+    ...enZA.hero,
+    titleA: "South African TV",
+    titleB: "in the United States",
+    lead: "Check the US broadcaster for your match, or the exact episode and audio track for a series. Tell us your state, device and viewing time before you choose a prepaid plan in US dollars.",
+    trust: "Check US availability · Test on your home Wi-Fi · No automatic renewal",
+  },
+  trust: {
+    title: "Planning a watch party in the US?",
+    items: [
+      { icon: "🕒", title: "Convert the kickoff", desc: "On December 14, 2026, 8 pm in Johannesburg is 1 pm in New York and 10 am in Los Angeles." },
+      { icon: "📺", title: "Check the listing", desc: "Look up the US broadcast by event and date. The channels shown on a South African schedule may differ." },
+      { icon: "📶", title: "Try both rooms", desc: "Use the trial on the TV you will watch. A fast phone test beside the router may miss a Wi-Fi issue in the living room." },
+    ],
+  },
+  faq: {
+    title: "Watching from the United States",
+    items: [
+      { q: "Does the time difference change during the year?", a: "Yes. South Africa stays on UTC+2. On July 14, 2026, an 8 pm Johannesburg start was 2 pm in New York and 11 am in Los Angeles. Convert the actual date for your city." },
+      { q: "How do I check a South African series in the US?", a: "Search the US catalogue for the season and episode. Check whether it is available live or on demand and open the audio menu to verify the language." },
+      { q: "What do I pay for 24 hours?", a: "You can request a free device trial. The separate prepaid day pass costs USD 5. A month costs USD 15, and twelve months cost USD 65 upfront." },
+      { q: "Can my family watch two games at once?", a: "The standard plan covers one connection. If two people want to watch at the same time, request the total for two simultaneous streams before paying." },
+      { q: "How much data will a two-hour game use?", a: "Check the device’s data counter before and after ten minutes of streaming. If it rises by 250 MB, twelve similar intervals would use about 3 GB. Picture quality and ad breaks can change that estimate." },
+    ],
+  },
+};
+const enAE: Copy = {
+  ...enZA,
+  hero: {
+    ...enZA.hero,
+    titleA: "South African TV",
+    titleB: "in the UAE",
+    lead: "Watching from Dubai or Abu Dhabi? Confirm the UAE listing and the local start time. Try your TV on the network you will use and check the total in US dollars before you pay.",
+    trust: "UAE programme checks · Plans priced in USD · No automatic renewal",
+  },
+  trust: {
+    title: "Before a late start in the Emirates",
+    items: [
+      { icon: "🕒", title: "Add two hours", desc: "A 20:00 start in Johannesburg is 22:00 in Dubai and Abu Dhabi throughout the year." },
+      { icon: "📅", title: "Check the date", desc: "A 23:00 start in South Africa on 14 December is 01:00 on 15 December in the UAE. Set the reminder for the next day." },
+      { icon: "📱", title: "Test where you watch", desc: "A hotel may require each device to sign in separately. Confirm access on the TV as well as your phone." },
+    ],
+  },
+  faq: {
+    title: "Watching from the Emirates",
+    items: [
+      { q: "Will the programme be available to replay in the morning?", a: "Check the UAE provider’s listing for the full replay and its expiry time before relying on catch-up. A highlights clip may be the only recording available." },
+      { q: "Is the price in dirhams?", a: "The listed amounts are in USD. A paid day pass costs USD 5, one month costs USD 15 and the upfront annual total is USD 65. Ask your bank about its AED conversion rate and fees." },
+      { q: "Is the free device trial the same as the day pass?", a: "They are separate. Request the free trial before buying a pass and ask for the start and end times in Gulf Standard Time." },
+      { q: "Can I use a phone and a TV at the same time?", a: "One standard connection allows one active stream. Ask for the two-screen price if you want to keep a second programme playing on your phone." },
+      { q: "How do I budget mobile data for a late match?", a: "On a metered connection, measure ten minutes at the quality you intend to use. For example, 150 MB in ten minutes gives about 1.35 GB for 90 minutes. Allow extra for a longer broadcast." },
+    ],
+  },
+};
 const enNZ: Copy = { ...enZA };
 
 export const dict: Record<Locale, Copy> = {

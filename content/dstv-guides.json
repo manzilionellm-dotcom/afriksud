@@ -2,9 +2,9 @@
   {
     "slug": "dstv-price-south-africa",
     "title": "DStv Prices in South Africa – Stream vs Satellite",
-    "description": "Compare DStv Stream and satellite prices in rand with Mzansi Stream’s one-month and annual payments. See what you pay today and over 12 months.",
+    "description": "Compare DStv Stream and decoder prices in rand with Mzansi Stream plans in USD. Work out the first payment, the annual total and your data costs.",
     "h1": "What DStv costs in South Africa, on stream and satellite",
-    "intro": "A South African household with an internet connection can buy one month of DStv Stream Starter for R99. A single month of Mzansi Stream is R199. Mzansi’s lower monthly equivalent comes from paying R1,199 for a year in advance. If you are deciding what you can spend this payday, those are three different choices.",
+    "intro": "The DStv price list checked on 26 November 2026 showed Stream Starter at R99 per month. Mzansi Stream lists USD 15 for one month or USD 65 upfront for twelve months. Convert both quotes to rand at your payment provider’s actual rate before comparing them.",
     "sections": [
       {
         "h2": "How much does each DStv package cost?",
@@ -52,8 +52,8 @@
         "h2": "What would you pay today and over twelve months?",
         "h3": "Compare the first payment with the annual total",
         "paragraphs": [
-          "At an unchanged R99 monthly price, twelve monthly payments for DStv Stream Starter come to R1,188. The Mzansi annual payment is R1,199, a difference of R11 over the year. You spend R99 today for one month of Starter, R199 for one month of Mzansi, or R1,199 today for the Mzansi annual plan. The annual Mzansi price divided by twelve is R99.92. These totals compare subscription cost. The services carry different programmes.",
-          "If your budget is R200 this month, both monthly options fit. If you are considering prepaying for a year, use the advertised 24-hour Mzansi trial on the television and connection you plan to use. Check the programmes that matter to you before deciding whether the larger payment makes sense."
+          "At R99 per month, twelve payments for DStv Stream Starter add up to R1,188. Twelve separate Mzansi payments of USD 15 total USD 180. The USD 65 annual plan works out to about USD 5.42 per month, but you pay the full amount at the start.",
+          "For a rand estimate, multiply the USD amount by your bank’s rand-per-dollar rate and add any conversion fee. Monthly payments can use different rates over the year. Check which programmes are available and how many screens can play at once before comparing prices."
         ],
         "table": {
           "headers": [
@@ -69,13 +69,13 @@
             ],
             [
               "Mzansi Stream monthly",
-              "R199",
-              "R2,388 if renewed monthly"
+              "USD 15",
+              "USD 180 if renewed monthly"
             ],
             [
               "Mzansi Stream annual",
-              "R1,199",
-              "R1,199 prepaid"
+              "USD 65",
+              "USD 65 prepaid"
             ]
           ]
         }
@@ -110,7 +110,8 @@
     ],
     "locale": "en-za",
     "language": "en-ZA",
-    "published": "2026-11-26"
+    "published": "2026-11-26",
+    "modified": "2026-12-14"
   },
   {
     "slug": "dstv-open-time-2026",

@@ -25,7 +25,7 @@ export function DstvGuideArticle({ guide, locale }: { guide: DstvGuide; locale: 
     description: guide.description,
     mainEntityOfPage: SITE_URL + guidePath(guide),
     datePublished: guide.published,
-    dateModified: guide.published,
+    dateModified: guide.modified ?? guide.published,
     inLanguage: guide.language,
     author: { "@type": "Organization", name: "Mzansi Stream", url: SITE_URL },
     publisher: { "@type": "Organization", name: "Mzansi Stream", url: SITE_URL },
@@ -41,6 +41,12 @@ export function DstvGuideArticle({ guide, locale }: { guide: DstvGuide; locale: 
       <article className="section" lang={guide.language}>
         <header className="longformHeader">
           <p className="longformEyebrow"><Link href={`/${locale}/blog`}>Guides</Link>{" · Mzansi Stream · "}<time dateTime={guide.published}>{new Intl.DateTimeFormat(fr ? "fr-FR" : "en-GB", { dateStyle: "long", timeZone: "UTC" }).format(new Date(guide.published))}</time></p>
+          {guide.modified && (
+            <p className="longformEyebrow">
+              {fr ? "Mis à jour le " : "Updated "}
+              <time dateTime={guide.modified}>{new Intl.DateTimeFormat(fr ? "fr-FR" : "en-GB", { dateStyle: "long", timeZone: "UTC" }).format(new Date(guide.modified))}</time>
+            </p>
+          )}
           <h1>{guide.h1}</h1>
           <p className="longformLead">{guide.intro}</p>
         </header>

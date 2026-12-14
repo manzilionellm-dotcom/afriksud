@@ -23,6 +23,7 @@ import { InternalLinkHub } from "../../../../components/seo/InternalLinkHub";
 import { JsonLd } from "../../../../lib/seo/jsonld";
 import { ORG_ID, WEBSITE_ID } from "../../../../lib/seo/entity";
 import { SITE } from "../../../../components/shared/site";
+import { plans } from "../../../../components/shared/plans";
 
 type Props = { params: Promise<{ locale: string; city: string }> };
 
@@ -141,7 +142,7 @@ export default async function CityPage({ params }: Props) {
     },
     url: canonical,
     image: `${SITE_URL}/og-image.jpg`,
-    priceRange: "USD 15-R1199",
+    priceRange: `${plans[0].price}-${plans[plans.length - 1].price} USD`,
     currenciesAccepted: "USD",
     paymentAccepted: "EFT, Ozow, SnapScan, Zapper, Yoco, Capitec Pay, Visa, Mastercard, PayPal, Bitcoin",
     telephone: `+${SITE.whatsappPhone}`,
