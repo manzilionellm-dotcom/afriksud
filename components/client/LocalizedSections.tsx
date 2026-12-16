@@ -299,6 +299,14 @@ export function DeviceSection() {
       <div className="sectionHead">
         <h2>{t.devices.title}</h2>
         <p>{t.devices.sub}</p>
+        {lang === "en-za" && (
+          <p>
+            Rugby on the TV while someone watches a film on a phone takes two simultaneous streams.{" "}
+            <Link className="underline underline-offset-4" href="/en-za/device-workshop/two-screens-at-once" prefetch={false}>
+              Check both screens before asking for a quote
+            </Link>
+          </p>
+        )}
       </div>
       <div className="deviceGrid">
         {t.devices.list.map(d => (

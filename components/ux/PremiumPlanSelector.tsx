@@ -12,9 +12,28 @@ import { openCheckout } from "./checkout/bus";
 import { track } from "../../lib/analytics/track";
 import type { PlanKey } from "../shared/types";
 
+const screenLimits = {
+  en: {
+    install: "Install on up to 3 devices",
+    play: "Watch on 1 screen at a time",
+    quote: "These limits apply to all three standard plans. Ask for a quote before ordering if you need two screens at once.",
+  },
+  fr: {
+    install: "Jusqu’à 3 appareils installés",
+    play: "1 écran à la fois",
+    quote: "Ces limites valent pour les trois formules standard. Pour deux écrans en même temps, demandez un devis avant de commander.",
+  },
+  af: {
+    install: "Installeer op tot 3 toestelle",
+    play: "Kyk op 1 skerm op ’n slag",
+    quote: "Hierdie perke geld vir al drie standaardplanne. Vra voor jy bestel vir ’n kwotasie as jy op twee skerms tegelyk wil kyk.",
+  },
+};
+
 export function PremiumPlanSelector() {
   const { lang } = useLang();
   const t = dict[lang];
+  const limits = screenLimits[lang === "fr" || lang === "af" ? lang : "en"];
   const recommendedKey: PlanKey =
     plans.find((p) => p.highlight)?.key ?? "p1";
   const [planKey, setPlanKey] = useState<PlanKey>(recommendedKey);
@@ -176,6 +195,14 @@ export function PremiumPlanSelector() {
               </li>
             ))}
           </ul>
+
+          <div className="relative mt-6 rounded-xl border border-white/15 p-4 text-sm text-white/85" lang={lang === "fr" ? "fr" : lang === "af" ? "af" : "en"}>
+            <p className="grid gap-1 font-semibold sm:grid-cols-2 sm:gap-3">
+              <span>{limits.install}</span>
+              <span>{limits.play}</span>
+            </p>
+            <p className="mt-2">{limits.quote}</p>
+          </div>
 
           <div className="relative mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
             <button
