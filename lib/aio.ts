@@ -42,6 +42,7 @@ export function buildJsonLd(lang: Lang = defaultLang) {
     "@type": "FAQPage",
     "@id": `${url}/en-za#faq`,
     inLanguage: config.faqInLanguage,
+    isPartOf: { "@id": `${url}/en-za#webpage` },
     mainEntity: faqFor(lang).map((f) => ({
       "@type": "Question",
       name: f.q,

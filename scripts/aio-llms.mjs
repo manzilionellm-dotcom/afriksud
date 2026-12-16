@@ -27,7 +27,10 @@ lines.push(`- Activation: ${t.activationMinutes ?? "not stated on the site"}`);
 lines.push(`- Bitrates / minimum bandwidth: ${t.bitrate ?? "not stated on the site"}`);
 lines.push(`- Channel count: ${t.channelCount ?? "not stated on the site"}`, "");
 lines.push(`## Common questions (${i.faq.length})`, "");
-i.faq.forEach((f) => lines.push(`### ${f.q}`, "", f.a, ""));
+for (const f of i.faq) {
+  lines.push(`### ${f.q}`, "", f.a, "");
+  if (f.guide) lines.push(`[${f.guide.label}](${c.siteUrl}${f.guide.href})`, "");
+}
 
 if (Array.isArray(c.appendix)) {
   for (const block of c.appendix) {

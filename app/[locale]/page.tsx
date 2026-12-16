@@ -144,17 +144,14 @@ export default async function LocaleHome({ params }: Props) {
 
   const t = dict[locale as Locale];
 
-  const seller = {
-    "@type": "Organization",
-    name: SITE.brand,
-    url: SITE.domain,
-  };
+  const homeUrl = localeUrl(locale as Locale);
+  const seller = { "@id": ORG_ID };
 
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": `${SITE.domain}/${locale}/#service`,
-    name: "Mzansi Stream — IPTV subscription",
+    "@id": `${homeUrl}#service`,
+    name: brandedTitle(locale as Locale),
     serviceType: "IPTV streaming subscription",
     brand: { "@id": BRAND_ID },
     provider: { "@id": ORG_ID },
@@ -168,7 +165,7 @@ export default async function LocaleHome({ params }: Props) {
       name: "Mzansi Stream plans",
       itemListElement: plans.map((p) => ({
         "@type": "Offer",
-        "@id": `${SITE.domain}/${locale}/#offer-${p.key}`,
+        "@id": `${homeUrl}#offer-${p.key}`,
         name: t.planNames[p.key],
         price: String(p.price),
         priceCurrency: SITE.currencyCode,
@@ -183,6 +180,9 @@ export default async function LocaleHome({ params }: Props) {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
+    "@id": `${homeUrl}#faq`,
+    inLanguage: LOCALE_META[locale as Locale].hreflang,
+    isPartOf: { "@id": `${homeUrl}#webpage` },
     mainEntity: t.faq.items.map((f) => ({
       "@type": "Question",
       name: f.q,
@@ -262,7 +262,9 @@ export default async function LocaleHome({ params }: Props) {
     description: homeMetaFor(locale as Locale).description,
     inLanguage: LOCALE_META[locale as Locale].hreflang,
     isPartOf: { "@id": WEBSITE_ID },
-    about: { "@id": ORG_ID },
+    publisher: { "@id": ORG_ID },
+    mainEntity: { "@id": serviceSchema["@id"] },
+    hasPart: { "@id": `${homeUrl}#faq` },
     primaryImageOfPage: `${SITE.domain}/og-image.jpg`,
     speakable: {
       "@type": "SpeakableSpecification",
