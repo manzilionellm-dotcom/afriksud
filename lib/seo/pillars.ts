@@ -1070,7 +1070,7 @@ export const PILLARS: Pillar[] = [
     metaTitle: "SuperSport without DStv – find a match in your country",
     metaDescription: "Check the broadcaster for a specific fixture, compare DStv Stream with satellite and see where South Africans abroad can watch live or on replay.",
     lead: "Start with the match, date and country where you will watch. The company showing a tournament in South Africa may differ from the company showing it overseas. A listing for a channel or a highlight clip does not establish access to the entire live match.",
-    trustLine: "South Africa · Checked 26 November 2026",
+    trustLine: "South Africa · Football sources checked 8 December 2026",
     cta: {
       primary: {
         label: "Try Mzansi on my device free for 24 hours",
@@ -1099,6 +1099,15 @@ export const PILLARS: Pillar[] = [
             title: "Check the coverage",
             text: "Confirm the offer includes the full match live or on replay, and check the package or individual pass required before you pay."
           }
+        ]
+      },
+      {
+        id: "champions-league-south-africa",
+        h2: "Which channel has the UEFA or CAF Champions League in South Africa?",
+        paragraphs: [
+          "For the 2026/27 UEFA Champions League, UEFA lists SuperSport as its broadcast partner in South Africa. Check the exact fixture in the South African SuperSport TV guide for the channel, local kick-off and whether the listing is live, a replay or highlights. A season partner listing does not tell you which subscription tier includes a particular match.",
+          "For the 2026/27 CAF Champions League, use CAF's competition schedule first, then confirm the same fixture in an authorised broadcaster's South African programme guide. A match appearing in CAF's calendar confirms the fixture, not a local broadcast. Do not assume that a broadcaster of last season's final is showing this season's group match.",
+          "For example, CAF listed Orlando Pirates versus RS Berkane on 5 December 2026 at 13:00 GMT. That was 15:00 SAST in Johannesburg. This past fixture illustrates the time conversion only, not TV availability. Check for late schedule changes and whether an official listing actually says full match or highlights."
         ]
       },
       {
@@ -1138,6 +1147,10 @@ export const PILLARS: Pillar[] = [
       }
     ],
     related: [
+      { label: "UEFA Champions League: official broadcast partners by country", href: "https://www.uefa.com/uefachampionsleague/news/0253-0d82037aaedd-f371c464f919-1000--where-to-watch-the-uefa-champions-league/" },
+      { label: "CAF Champions League: 2026/27 calendar", href: "https://www.cafonline.com/news/caf-announces-match-calendar-for-totalenergies-caf-champions-league-2026-27-and-totalenergies-caf-confederation-cup-2026-27-seasons/" },
+      { label: "CAF source for the Orlando Pirates example", href: "https://www.cafonline.com/caf-champions-league/news/mc-alger-host-zamalek-as-orlando-pirates-face-rs-berkane-in-blockbuster-totalenergies-caf-champions-league-weekend/" },
+      { label: "SuperSport TV guide: select South Africa", href: "https://supersport.com/tv-guide" },
       {
         label: "DStv South African prices and reception types",
         href: "https://www.dstv.com/en-za/news/149536/how-to-change-upgrade-dstv-package/"
@@ -1161,7 +1174,7 @@ export const PILLARS: Pillar[] = [
     ],
     hasHowTo: true,
     datePublished: "2026-01-22",
-    dateModified: "2026-11-26",
+    dateModified: "2026-12-08",
     preferredLocale: "en-za"
   },
 
