@@ -89,7 +89,7 @@ const enZA: Copy = {
   planPerks: {
     p1: ["SA + sport folders to trial", "4K/UHD quality", "EPG guide included", "WhatsApp support", "No contract"],
     pday: ["One upfront payment", "On-demand titles", "Programme guide", "WhatsApp setup help"],
-    p12: ["Twelve months prepaid", "One simultaneous connection", "Programme guide", "WhatsApp support"],
+    p12: ["Twelve months prepaid", "Programme guide", "WhatsApp support"],
   },
   channels: {
     title: "Browse the channel line-up",
@@ -98,7 +98,7 @@ const enZA: Copy = {
   },
   devices: {
     title: "Works on every device you own",
-    sub: "Install on up to 3 devices. We walk you through it on WhatsApp, no matter what you use.",
+    sub: "Install on up to 3 devices. The standard plan lets you watch on one screen at a time.",
     list: deviceList,
   },
   vod: {

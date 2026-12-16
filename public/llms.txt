@@ -2,7 +2,11 @@
 
 > Mzansi Stream offers prepaid internet TV for South African viewers. Check the programmes available in your country and the picture on your device during the free 24-hour trial. You can request the trial and contact support on WhatsApp.
 
+The standard day, month and year plans allow installation on up to three devices and one active stream at a time. Ask for a quote before ordering if two screens need to play at once.
+
 ## Guides
+
+- [Using two screens at once](https://iptvmzansi.com/en-za/device-workshop/two-screens-at-once)
 
 - [Home](https://iptvmzansi.com/en-za)
 - [Devices](https://iptvmzansi.com/en-za/devices)

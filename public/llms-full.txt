@@ -70,7 +70,7 @@ Check the programme in the country where you will use the service. Availability 
 
 ### Can several people watch at once and what if a stream fails?
 
-The standard plan includes one connection. If you need more than one screen at the same time, the site says to message WhatsApp for a tailored plan. If a stream fails, you message WhatsApp; the site treats outages as a support job and publishes no fix time.
+You can install the app on up to three devices. Each standard plan includes one active stream. For rugby on the TV and a film on a phone at the same time, request a two-screen quote on WhatsApp. If playback fails, send support the device model and error message.
 
 [Check a two-screen setup](https://iptvmzansi.com/en-za/device-workshop/two-screens-at-once)
 
