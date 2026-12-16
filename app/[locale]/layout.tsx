@@ -1,3 +1,4 @@
+import RequestGuideScript from "next/script";
 // app/[locale]/layout.tsx
 // ROOT layout for every locale page. It owns `<html lang>` / `dir`,
 // resolved from the `[locale]` URL param (no `headers()` — the previous
@@ -205,7 +206,7 @@ export default async function LocaleLayout({ children, params }: Props) {
         <AnalyticsProvider />
         {children}
         <WhatsAppFabLink locale={locale as Locale} />
-      </body>
+      <RequestGuideScript src="/request-guide-s36.js" strategy="afterInteractive" /></body>
     </html>
   );
 }
