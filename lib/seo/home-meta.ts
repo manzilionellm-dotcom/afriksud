@@ -71,7 +71,7 @@ export const HOME_META: Record<Locale, HomeMeta> = {
   },
   fr: {
     title: "IPTV Afrique du Sud | Tarifs et essai gratuit",
-    description: "Mzansi Stream coûte 199 rands pour un mois ou 1 199 rands pour un an payé d’avance. Consultez les guides DStv et demandez un essai gratuit de 24 h.",
+    description: "Comparez les offres DStv et Mzansi Stream en Afrique du Sud. Mzansi coûte 15 USD pour un mois ou 65 USD pour un an payé d’avance. Essai gratuit de 24 h.",
   },
 };
 

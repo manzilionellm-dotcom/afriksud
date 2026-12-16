@@ -61,7 +61,15 @@
       "faq": [
         {
           "q": "How much does Mzansi Stream cost?",
-          "a": "The prepaid day pass costs USD 5, one month costs USD 15 and one year costs USD 65. The 24-hour trial can be requested separately before payment."
+          "a": "A prepaid Mzansi Stream pass costs USD 5 for 24 hours, USD 15 for one month or USD 65 for a full year paid upfront. You can request a separate free 24-hour trial to check a programme and your device before you pay."
+        },
+        {
+          "q": "How do I compare a dollar price with a DStv bill in rand?",
+          "a": "Multiply the USD 15 monthly price by the number of rand your bank charges per dollar, then add any conversion fee. Compare that total with one month on your DStv bill. Include extra data or equipment costs only if you would pay them to switch.",
+          "guide": {
+            "href": "/en-za/tv-buying-guides/rand-versus-dollar-quote",
+            "label": "Compare rand and dollar quotes step by step"
+          }
         },
         {
           "q": "How does the free 24 hour trial work?",
@@ -69,15 +77,27 @@
         },
         {
           "q": "Is IPTV legal in South Africa?",
-          "a": "The site's guide is not legal advice and makes no legality claim; it says redistributing copyrighted channels without permission is a copyright question. This site does not publish a licence schedule and does not state that Mzansi Stream holds broadcast or redistribution licences. The full written guide is the page Is IPTV legal in South Africa."
+          "a": "An internet TV app alone cannot tell you whether a provider has permission to distribute a channel. Ask who holds the rights to each programme in your viewing country. Mzansi Stream does not publish a licence schedule. Check with the broadcaster if you need confirmation.",
+          "guide": {
+            "href": "/en-za/is-iptv-legal-south-africa",
+            "label": "Read the South African IPTV rights guide"
+          }
         },
         {
           "q": "Which devices does Mzansi Stream work on?",
-          "a": "The homepage lists Smart TVs from Samsung, LG and Sony, plus Firestick and Fire TV, Android TV, iPhone, iPad, Android phones, an Android TV box, MAG Box, and PC or Mac. An M3U link is sent on WhatsApp for TiviMate, IPTV Smarters Pro, GSE Smart IPTV or any standard M3U player. Install help is offered for the device you name."
+          "a": "The homepage lists Smart TVs from Samsung, LG and Sony, plus Firestick and Fire TV, Android TV, iPhone, iPad, Android phones, an Android TV box, MAG Box, and PC or Mac. An M3U link is sent on WhatsApp for TiviMate, IPTV Smarters Pro, GSE Smart IPTV or any standard M3U player. Install help is offered for the device you name.",
+          "guide": {
+            "href": "/en-za/device-workshop/app-store-compatibility",
+            "label": "Check app compatibility for your TV model"
+          }
         },
         {
           "q": "Can I watch SuperSport without a DStv decoder?",
-          "a": "Start with the competition, match date and country where you will watch. The local broadcaster can vary by event. Use the SuperSport viewing guide to find the official broadcaster, then check its live schedule and package. Mzansi’s trial lets you test the service on your own device."
+          "a": "Start with the competition, match date and country where you will watch. The local broadcaster can vary by event. Use the SuperSport viewing guide to find the official broadcaster, then check its live schedule and package. Mzansi’s trial lets you test the service on your own device.",
+          "guide": {
+            "href": "/en-za/iptv-supersport-without-dstv",
+            "label": "Find official viewing options for your match"
+          }
         },
         {
           "q": "How fast is activation and is the programme guide included?",
@@ -93,7 +113,11 @@
         },
         {
           "q": "Can several people watch at once and what if a stream fails?",
-          "a": "The standard plan includes one connection. If you need more than one screen at the same time, the site says to message WhatsApp for a tailored plan. If a stream fails, you message WhatsApp; the site treats outages as a support job and publishes no fix time."
+          "a": "The standard plan includes one connection. If you need more than one screen at the same time, the site says to message WhatsApp for a tailored plan. If a stream fails, you message WhatsApp; the site treats outages as a support job and publishes no fix time.",
+          "guide": {
+            "href": "/en-za/device-workshop/two-screens-at-once",
+            "label": "Check a two-screen setup"
+          }
         },
         {
           "q": "Are Springboks rugby and Proteas cricket included?",
