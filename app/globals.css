@@ -2999,6 +2999,14 @@ section.deferred,
   content-visibility: auto;
   contain-intrinsic-size: 0 600px;
 }
+/* The mobile link lists grow beyond the 600px placeholder. Lay them out
+   before scrolling so adjacent sections never overlap their tap targets. */
+@media (max-width: 768px) {
+  .main > .section:has(a) {
+    content-visibility: visible;
+    contain-intrinsic-size: none;
+  }
+}
 /* Don't defer the hero / above-the-fold band — it must paint immediately. */
 .hero,
 .heroV2,

@@ -84,7 +84,7 @@ export function MzansiLogo({
             letterSpacing="2.5"
             fill="#f5f5f5"
           >
-            MZANSI
+            {"MZANSI "}
           </text>
           <line
             x1="50"
