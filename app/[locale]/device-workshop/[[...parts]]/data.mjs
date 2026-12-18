@@ -6,6 +6,7 @@ export default {
   "lang": "en-ZA",
   "home": "/en-za",
   "title": "South African TV device workshop",
+  "summary": "Find setup instructions for the TV, stick or box you use at home in South Africa. Check the device requirements before choosing a service.",
   "intro": "Check the equipment you have before choosing a TV service. Start with the question that matters in your home, then open the instructions for the device you use. For a local comparison, SABC+ publishes its own device and viewing guidance.",
   "sources": [
     [
