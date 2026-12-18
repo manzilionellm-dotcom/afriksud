@@ -1070,7 +1070,7 @@ export const PILLARS: Pillar[] = [
     metaTitle: "SuperSport without DStv – find a match in your country",
     metaDescription: "Check the broadcaster for a specific fixture, compare DStv Stream with satellite and see where South Africans abroad can watch live or on replay.",
     lead: "Start with the match, date and country where you will watch. The company showing a tournament in South Africa may differ from the company showing it overseas. A listing for a channel or a highlight clip does not establish access to the entire live match.",
-    trustLine: "South Africa · Checked 26 November 2026",
+    trustLine: "South Africa · Fixture and channel checks",
     cta: {
       primary: {
         label: "Try Mzansi on my device free for 24 hours",
@@ -1099,6 +1099,14 @@ export const PILLARS: Pillar[] = [
             title: "Check the coverage",
             text: "Confirm the offer includes the full match live or on replay, and check the package or individual pass required before you pay."
           }
+        ]
+      },
+      {
+        id: "champions-league-south-africa",
+        h2: "Which channel carries a UEFA or CAF Champions League game in South Africa?",
+        paragraphs: [
+          "Find the clubs and kick-off in the competition schedule. For a UEFA game, look up South Africa in UEFA’s broadcast partner list. For a CAF game, use CAF’s own competition page and check the South African broadcaster’s listings for that round.",
+          "If you use SuperSport, select South Africa in its TV guide and search for both clubs. Look for a live listing and compare the channel with your package. A 19:00 UTC kick-off is 21:00 in Johannesburg. If the guide already shows South African time, use that time directly."
         ]
       },
       {
@@ -1138,6 +1146,10 @@ export const PILLARS: Pillar[] = [
       }
     ],
     related: [
+      { label: "UEFA Champions League fixtures", href: "https://www.uefa.com/uefachampionsleague/fixtures-results/" },
+      { label: "UEFA broadcast partners by country", href: "https://www.uefa.com/uefachampionsleague/news/0253-0d82037aaedd-f371c464f919-1000--where-to-watch-the-uefa-champions-league/" },
+      { label: "CAF Champions League fixtures and results", href: "https://www.cafonline.com/caf-champions-league/" },
+      { label: "SuperSport TV guide for local listings", href: "https://supersport.com/tv-guide" },
       {
         label: "DStv South African prices and reception types",
         href: "https://www.dstv.com/en-za/news/149536/how-to-change-upgrade-dstv-package/"
@@ -1161,7 +1173,7 @@ export const PILLARS: Pillar[] = [
     ],
     hasHowTo: true,
     datePublished: "2026-01-22",
-    dateModified: "2026-11-26",
+    dateModified: "2026-12-18",
     preferredLocale: "en-za"
   },
 

@@ -47,5 +47,5 @@ export default async function DevicePage({ params }: Props) {
   if (!(LOCALES as readonly string[]).includes(locale)) notFound();
   const data = getDevice(device);
   if (!data) notFound();
-  return <PillarTemplate pillar={data} locale={locale as Locale} />;
+  return <PillarTemplate pillar={data} locale={locale as Locale} path={`/devices/${device}`} />;
 }

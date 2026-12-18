@@ -15,16 +15,14 @@ const ZA = "en-za" as const;
 export const DEVICES: Pillar[] = [
   {
     slug: "hisense-vidaa",
-    eyebrow: "Hisense VIDAA · Install guide",
-    h1: "IPTV on Hisense Smart TV (VIDAA OS) — South Africa 2026",
-    metaTitle:
-      "IPTV Hisense VIDAA Smart TV 2026 — Install in 10 Min",
+    eyebrow: "Hisense VIDAA · Device guide",
+    h1: "Can my Hisense VIDAA TV run an IPTV app in South Africa?",
+    metaTitle: "Hisense VIDAA IPTV apps in South Africa | Model check",
     metaDescription:
-      "Install IPTV on a Hisense Smart TV (VIDAA OS) in South Africa — IPTV Smarters Pro, M3U link, 4K SuperSport. Works on every Hisense U6, U7, U8 and ULED.",
+      "Find your Hisense model, check the VIDAA store for a compatible player and see what to do if the app is missing before you pay.",
     lead:
-      "Hisense Smart TVs running VIDAA OS are the second most-popular Smart TV brand in South Africa after Samsung — and IPTV installs cleanly on every Hisense 2022+ model from the VIDAA App Store. This guide walks through the complete Mzansi Stream install on a Hisense U6, U7, U8 or ULED using IPTV Smarters Pro.",
-    trustLine:
-      "Hisense VIDAA 2022+ · IPTV Smarters Pro · 4K UHD SuperSport · Native install",
+      "Search for the player in the app store on your own Hisense TV. Check the publisher and the sign-in options before buying an app or a viewing plan. A model family such as U6, U7 or U8 alone cannot tell you which apps are available on your set.",
+    trustLine: "Hisense VIDAA · Model, software and app checks",
     cta: {
       primary: {
         label: "Get the Hisense M3U link →",
@@ -37,77 +35,50 @@ export const DEVICES: Pillar[] = [
     sections: [
       {
         id: "compatibility",
-        h2: "Which Hisense TVs support IPTV?",
+        h2: "How do I check my Hisense model and software?",
         paragraphs: [
-          "Every Hisense Smart TV running VIDAA OS (2022 onwards, U6, U7, U8 series and the ULED line-up) installs IPTV directly from the VIDAA Smart App Store. Older Hisense Smart TVs (2018-2021) typically run a legacy VIDAA build that may not stock IPTV Smarters Pro — for those, install Smart IPTV or add a Firestick.",
-        ],
-        bullets: [
-          "Hisense U6K / U6N / U6Q (2022+) — fully supported, 4K HDR.",
-          "Hisense U7K / U7N / U7Q — fully supported, 4K HDR.",
-          "Hisense U8K / U8N / U8Q — fully supported, 4K Mini-LED.",
-          "Hisense A6 / A7 series — supported.",
-          "Hisense ULED X / ULED — fully supported.",
-          "Hisense Laser TV (Trichroma) — supported with HDMI fallback.",
+          "Read the full model code on the TV label or its box. Open the TV settings and note the operating system and software version. If the set uses Google TV or Android TV, search its own app store instead of following the VIDAA steps.",
+          "For a TV bought overseas, check which country is selected in the store. A player listed on a South African friend's TV may be missing on yours.",
         ],
       },
       {
         id: "install",
-        h2: "Install IPTV on Hisense VIDAA — step-by-step",
+        h2: "How do I install and test a player on VIDAA?",
         steps: [
           {
-            title: "Open the VIDAA Smart App Store",
-            text: "Press the Home button → scroll to Apps → open the VIDAA App Store.",
+            title: "Check the store listing",
+            text: "Open Apps on the TV and search for the player by name. Compare the publisher with the developer's official website. Check for any separate app fee.",
           },
           {
-            title: "Search for IPTV Smarters Pro",
-            text: "Type 'IPTV Smarters' in the search bar. Install the free app. If it doesn't appear, use Smart IPTV as a fallback.",
+            title: "Match the sign-in method",
+            text: "Compare the login options shown by the app with the details your provider supplies. If they differ, ask which player works with your account before purchasing.",
           },
           {
-            title: "Open IPTV Smarters Pro",
-            text: "Choose 'Login with Xtream Codes API'. Enter the URL, username and password Mzansi Stream sent on WhatsApp.",
-          },
-          {
-            title: "Wait for the channel list",
-            text: "VIDAA can take a while to load the channel list the first time. Later launches are usually faster.",
-          },
-          {
-            title: "Set the EPG",
-            text: "EPG auto-detects via Xtream Codes. If it doesn't, paste the XMLTV URL we sent into Settings → EPG.",
-          },
-          {
-            title: "Test SuperSport in 4K",
-            text: "Find SuperSport PSL or Premier League — 4K UHD should play with HDR if your stream is HDR-encoded.",
+            title: "Test playback on the TV",
+            text: "Install the player from the store and sign in privately. Play a programme you are authorised to watch. Test sound, subtitles and the remote, then close and reopen the app to check that it remembers your settings.",
           },
         ],
       },
       {
         id: "vidaa-quirks",
-        h2: "VIDAA-specific quirks and fixes",
-        bullets: [
-          "VIDAA voice search sometimes hijacks the remote mid-stream — disable in Settings → System → Voice if you don't use it.",
-          "Hisense U6 series defaults to 50Hz HDMI output — switch to 60Hz in Picture → Advanced for smoother sport.",
-          "Auto-DLNA service can cause mid-stream stutter — disable in Network → DLNA.",
-          "VIDAA U8 supports HDR10+ and Dolby Vision; IPTV Smarters Pro plays both natively.",
-          "First-launch app store load is slow on older VIDAA builds — be patient.",
+        h2: "What if the player is missing from the VIDAA store?",
+        paragraphs: [
+          "Check the support menu for a firmware update, then search again. If the app is still missing, compare another player listed on your TV with your provider's sign-in requirements. An external HDMI device is another option if you have a spare port and the device supports the app.",
         ],
       },
     ],
     faq: [
       {
-        q: "Can I install IPTV on a Hisense Smart TV?",
-        a: "Yes. Every Hisense Smart TV running VIDAA OS (2022+) installs IPTV directly from the VIDAA App Store via IPTV Smarters Pro. No Firestick required.",
+        q: "Can I install IPTV Smarters Pro on every Hisense TV?",
+        a: "Check the app store on your exact TV in the country where you use it. If the app is absent, confirm a compatible alternative before paying.",
       },
       {
-        q: "Does Hisense U6 support 4K IPTV?",
-        a: "Yes. The Hisense U6 series streams Mzansi Stream's 4K SuperSport, Premier League and movie channels in 4K UHD with HDR10.",
+        q: "Does a 4K Hisense TV guarantee 4K playback?",
+        a: "The programme, player and service all need to support the resolution. Check the playback information in the app during a test on your own connection.",
       },
       {
-        q: "What if IPTV Smarters Pro isn't in my Hisense store?",
-        a: "Install Smart IPTV instead (works on older VIDAA from 2018+) or add a Firestick 4K to a free HDMI port.",
-      },
-      {
-        q: "Does Hisense ULED support Dolby Vision IPTV?",
-        a: "Yes — Hisense ULED and U8 models play Dolby Vision streams via IPTV Smarters Pro natively.",
+        q: "What can I share with support?",
+        a: "Send the model code, software version, country, player name and any error text. Leave out passwords, account links and the TV serial number.",
       },
       {
         q: "How much does IPTV cost for a Hisense TV?",
@@ -123,7 +94,7 @@ export const DEVICES: Pillar[] = [
     ],
     hasHowTo: true,
     datePublished: "2026-02-15",
-    dateModified: "2026-05-16",
+    dateModified: "2026-12-18",
     preferredLocale: ZA,
   },
 

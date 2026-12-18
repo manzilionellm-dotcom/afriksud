@@ -21,11 +21,13 @@ import { ORG_ID, WEBSITE_ID } from "../../lib/seo/entity";
 export function PillarTemplate({
   pillar,
   locale,
+  path = `/${pillar.slug}`,
 }: {
   pillar: Pillar;
   locale: Locale;
+  path?: string;
 }) {
-  const canonical = localeUrl(locale, `/${pillar.slug}`);
+  const canonical = localeUrl(locale, path);
   const primaryHref = generateWhatsAppLink(
     pillar.cta.primary.message,
     "",
