@@ -154,6 +154,7 @@ export function websiteSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    dateModified: "2026-12-18",
     "@id": WEBSITE_ID,
     url: SITE_URL,
     name: BRAND_NAME,
