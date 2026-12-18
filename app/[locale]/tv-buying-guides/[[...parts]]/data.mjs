@@ -6,6 +6,7 @@ export default {
   "lang": "en-ZA",
   "home": "/en-za",
   "title": "Buying television services in South Africa",
+  "summary": "Compare South African TV options by programme, device and total cost. Ask for written confirmation of availability where you will watch.",
   "intro": "Check which programmes you need, how you receive them and what you would pay before choosing a streaming or broadcast option. Use the broadcaster’s own information and ask for a written answer for the country where your screen will be used.",
   "sources": [
     [

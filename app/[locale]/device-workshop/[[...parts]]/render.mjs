@@ -83,7 +83,7 @@ export function renderGuide(site,requestUrl) {
     const urls = [[site.lang,canonical],[site.parallel.lang,other],['x-default',site.lang==='en'?canonical:other]];
     languageTags=urls.map(([lang,url])=>'<link rel="alternate" hreflang="'+escape(lang)+'" href="'+escape(url)+'">').join('');
   }
-  const shortDescription=description.length<=240?description:description.slice(0,237).replace(/\s+\S*$/,'')+'…';
+  const shortDescription=!article && site.summary ? site.summary : description.length<=240?description:description.slice(0,237).replace(/\s+\S*$/,'')+'…';
   const pageTitle=heading+' | '+site.brand;
   const breadcrumb=crumbs.slice(0,-1).map(c=>anchor(c.url,c.name)).join(' / ');
   const refs='<ul>'+site.sources.map(([name,url])=>'<li>'+anchor(url,name)+'</li>').join('')+'</ul>';
