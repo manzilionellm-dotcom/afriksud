@@ -205,7 +205,7 @@ export default async function LocaleLayout({ children, params }: Props) {
       <body className="min-h-full flex flex-col">
         <AnalyticsProvider />
         {children}
-        {locale === "en-za" && (<div style={{textAlign:"center",padding:"18px 16px 30px",fontSize:"15px",lineHeight:1.55}}><a href="/device-help/index.html" lang="en-ZA" style={{textDecoration:"underline",textUnderlineOffset:"4px"}}>Help with TV and mobile apps</a></div>)}
+        {locale === "en-za" && (<div style={{textAlign:"center",padding:"18px 16px 30px",fontSize:"15px",lineHeight:1.55}}><a href="https://iptvmzansi.com/device-help/index.html" lang="en-ZA" style={{textDecoration:"underline",textUnderlineOffset:"4px"}}>Help with TV and mobile apps</a></div>)}
         <WhatsAppFabLink locale={locale as Locale} />
       <RequestGuideScript src="/request-guide-s36.js" strategy="afterInteractive" /></body>
     </html>

@@ -2,8 +2,9 @@
 import { mkdirSync, writeFileSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import assert from 'node:assert/strict';
+import { assistance, open, buildReviews, reviewBody } from './review.mjs';
 const {locale,host,base,brand,accent,copy,guide,home} = JSON.parse(readFileSync(new URL('./desk.json',import.meta.url),'utf8'));
-const [title,subtitle,search,none,context,actions,result,more,same,docs,support,safe,back,copyRef,copied,step,question,print,shareText,all] = copy;
+const [title,subtitle,search,none,context,actions,result,more,same,docs,support,safe,back,copyRef,copied,,question,print,shareText,all] = copy;
 const origin='https://'+host;
 const root='/'+base;
 const hub=root+'/index.html';
@@ -20,15 +21,25 @@ const client = readFileSync(new URL('./desk.js',import.meta.url),'utf8');
 mkdirSync(directory,{recursive:true});
 writeFileSync(join(directory,'desk.css'),style.replaceAll('THEME',accent));
 writeFileSync(join(directory,'desk.js'),client);
-const contact = '<aside class="contact"><div><strong>'+esc(support)+'</strong><p>'+esc(safe)+'</p></div>'+link(wa,'WhatsApp ↗','class="wa" target="_blank" rel="noopener noreferrer"')+'</aside>';
+const contact = '<aside class="contact"><div><strong>'+esc(support)+'</strong><p>'+esc(safe)+'</p></div>'+
+  link(wa,assistance+' · +44 7307 410512','class="wa" target="_blank" rel="noopener noreferrer"')+'</aside>';
+const rawPath = (part,t,c) => {
+  const group = guide[part-1];
+  return root+'/'+part+'-'+slug(group.tasks[t][0])+'-'+slug(group.cases[c][0])+'.html';
+};
+const reviewed = buildReviews(guide,rawPath);
+const qualified = new Set([origin+hub]);
+const descriptions = new Set();
 const header='<header><div class="wrap"><a class="brand" href="'+home+'"><span class="mark" aria-hidden="true">▶</span>'+esc(brand)+'</a>'+link(hub,title)+'</div></header>';
 function page(path,name,description,body,crumbs){
   const canonical=origin+path;
   assert(!urls.has(canonical) && !titles.has(name),'Duplicate URL or title: '+name);
+  assert(!descriptions.has(description), 'Duplicate meta description: '+name);
+  descriptions.add(description);
   urls.add(canonical); titles.add(name);
   const schema=JSON.stringify({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:crumbs.map(([name,url],i)=>({'@type':'ListItem',position:i+1,name,item:origin+url}))}).replace(/</g,'\\u003c');
   const html='<!doctype html><html lang="'+locale+'"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(name)+' · '+esc(brand)+'</title><meta name="description" content="'+esc(description)+'"><link rel="canonical" href="'+canonical+'"><link rel="stylesheet" href="'+root+'/desk.css"><script defer src="'+root+'/desk.js"></script><script type="application/ld+json">'+schema+'</script></head><body>'+header+'<main class="wrap">'+body+contact+'</main><footer class="wrap">'+link(home,brand)+link(hub,back)+'</footer></body></html>';
-  assert(html.includes('href="'+wa+'"') && !/undefined|\[object Object\]|TO_FILL_BY_OWNER/.test(html));
+  assert(html.includes('href="'+wa+'"') && html.includes('KIM') && html.includes('+44 7307 410512') && !/undefined|\[object Object\]|TO_FILL_BY_OWNER/.test(html));
   writeFileSync(join(directory,path.slice(root.length+1)),html);
 }
 assert.equal(guide.length,10);
@@ -40,15 +51,29 @@ for (const [k,topic] of guide.entries()){
   assert(tasks.every(x=>x.length===4 && x.every(y=>typeof y==='string' && y.trim())));
   assert(cases.every(x=>x.length===3 && x.every(y=>typeof y==='string' && y.trim())));
   const part=k+1;
-  const path=(t,c)=>root+'/'+part+'-'+slug(tasks[t][0])+'-'+slug(cases[c][0])+'.html';
+  const path=(t,c)=>reviewed.get(part+'-'+(t+1))?.path ?? rawPath(part,t,c);
   const groupLinks=[];
   for(const [t,[q,answer,action,check]] of tasks.entries()){
+    const article=reviewed.get(part+'-'+(t+1));
+    if (article) {
+      const current=article.path;
+      const links=article.related.map(number=>{
+        assert(tasks[number-1] && number!==t+1);
+        return link(path(number-1,article.keep-1),tasks[number-1][0]);
+      }).join('');
+      groupLinks.push('<details data-task><summary>'+esc(article.question)+'</summary><p>'+esc(article.answer)+
+        '</p><div class="tiles">'+link(current,open,'data-case')+'</div></details>');
+      qualified.add(origin+current);
+      const body=reviewBody(article,{esc,link,hub,name,brand,home,title,result,docs,locale,links});
+      page(current,article.title,article.description,body,[[brand,home],[title,hub],[article.question,current]]);
+      continue;
+    }
     const picks=cases.map(([label],c)=>link(path(t,c),label,'data-case')).join('');
     groupLinks.push('<details data-task><summary>'+esc(q)+'</summary><p>'+esc(answer)+'</p><div class="tiles">'+picks+'</div></details>');
     for(const [c,[situation,setup,advice]] of cases.entries()){
       const code=String(part).padStart(2,'0')+'-'+(t+1)+'-'+(c+1);
       const full=q+' · '+situation;
-      const checklist=[setup,action,advice].map((item,i)=>'<label><input type="checkbox" aria-label="'+esc(step)+' '+(i+1)+'"><span>'+esc(item)+'</span></label>').join('');
+      const checklist=[setup,action,advice].map(item=>'<label><input type="checkbox"><span>'+esc(item)+'</span></label>').join('');
       const alt=cases.map(([label],i)=>i===c?'':link(path(t,i),label)).join('');
       const others=[1,2,-1].map(offset=>{const n=(t+offset+10)%10;return link(path(n,c),tasks[n][0])}).join('');
       const links=sources.map(([label,url])=>link(url,label+' ↗','rel="noreferrer"')).join('');
@@ -65,11 +90,15 @@ for (const [k,topic] of guide.entries()){
   }
   sections.push('<section class="group" id="t'+part+'"><h2><span>'+String(part).padStart(2,'0')+'</span>'+esc(name)+'</h2>'+groupLinks.join('')+'</section>');
 }
-assert.equal(urls.size,1000);
+// Older guides stay readable at their original paths until individually reviewed.
+assert.equal(urls.size,guide.reduce((n,g)=>n+g.tasks.length*g.cases.length,0)-
+  [...reviewed.values()].reduce((n,a)=>n+guide[a.topic-1].cases.length-1,0));
 const nav=guide.map(({name},i)=>link('#t'+(i+1),name)).join('');
 page(hub,title,subtitle,'<div class="intro"><h1>'+esc(title)+'</h1><p class="lead">'+esc(subtitle)+'</p></div>'+
   '<div class="finder" hidden><label for="find">'+esc(search)+'</label><input id="find" type="search" autocomplete="off" placeholder="'+esc(question)+'"><p role="status" data-none="'+esc(none)+'" data-all="'+esc(all)+'"></p></div>'+
   '<div class="tags">'+nav+'</div>'+sections.join(''),[[brand,home],[title,hub]]);
 const baseUrl=origin+root+'/';
-writeFileSync(join(directory,'map.xml'),'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+Array.from(urls,url=>'<url><loc>'+esc(url)+'</loc></url>').join('')+'</urlset>');
-console.log(baseUrl,urls.size-1,'guides, 1 directory, direct contact verified');
+writeFileSync(join(directory,'map.xml'),'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+Array.from(qualified,url=>'<url><loc>'+esc(url)+'</loc></url>').join('')+'</urlset>');
+for (const url of qualified) assert(urls.has(url));
+assert.equal(qualified.size,reviewed.size+1);
+console.log(baseUrl,urls.size-1,'guides,',reviewed.size,'reviewed, 1 directory');
