@@ -1,0 +1,1298 @@
+{
+ "locale": "en-ZA",
+ "host": "iptvmzansi.com",
+ "base": "device-help",
+ "brand": "Mzansi Stream",
+ "accent": "#14604e",
+ "copy": [
+  "Help with TV and mobile apps",
+  "Choose your question, then the setup you use at home. Try one change at a time so you can see what works.",
+  "Search by device or problem",
+  "No match. Try a shorter word or a device name.",
+  "Your setup",
+  "What to try",
+  "Check the result",
+  "Other questions for this setup",
+  "Choose another setup",
+  "Official guides",
+  "Still stuck?",
+  "Mention your model and what happened. Keep passwords, sign-in codes and private links to yourself.",
+  "All questions",
+  "Copy question and link",
+  "Copied",
+  "Step",
+  "Try “remote”, “Cast” or “sound”",
+  "Print",
+  "I need help with",
+  "guides"
+ ],
+ "guide": [
+  {
+   "name": "Fire TV Stick and remote",
+   "tasks": [
+    [
+     "How do I connect a new Fire TV Stick?",
+     "Use a spare HDMI input and the power supply specified for your model.",
+     "With the TV off, insert the stick, connect its power and note the HDMI number. Turn on the TV and select that input.",
+     "Look for the setup screen before entering any account details."
+    ],
+    [
+     "Why does my TV say “No signal”?",
+     "That message usually comes from the TV before an app has even opened.",
+     "Use the TV remote to match the input to the socket. Reseat the stick with power off, then try another available port.",
+     "If another device works in that socket, check the stick’s power supply next."
+    ],
+    [
+     "How do I pair the remote for the first time?",
+     "Most supplied remotes connect automatically once the stick starts.",
+     "Fit fresh batteries with the markings aligned. Stand near the stick and hold Home for about ten seconds if it has not paired.",
+     "Try moving the highlight with the arrow keys. Volume alone does not confirm pairing."
+    ],
+    [
+     "Can my phone stand in for the Fire TV remote?",
+     "The official Fire TV app can help when the phone and Fire TV are already on the same local network.",
+     "Open the app, select your Fire TV and follow the code prompt on your own screen.",
+     "If the stick is still waiting for Wi-Fi setup, use a compatible physical remote first."
+    ],
+    [
+     "Why do the arrows work but not the volume keys?",
+     "Navigation controls Fire TV. Volume may depend on separate TV or receiver controls.",
+     "Check which device actually plays the sound. If your remote supports volume, open Equipment Control and review the assigned device.",
+     "Try one volume step at a low level. Keep the original remote nearby."
+    ],
+    [
+     "How can I identify my Fire TV model?",
+     "The product family alone is not enough to pick accessories or apps.",
+     "Open Settings and look under My Fire TV or Device & Software, then About. Note the model and software version.",
+     "Compare the exact name with the accessory maker’s compatibility list. Keep the serial number private."
+    ],
+    [
+     "Why does the stick restart before I can open anything?",
+     "A weak or intermittent power supply can look like an app problem.",
+     "Use the recommended adapter and cable, firmly seated, with ventilation around the stick. Avoid interrupting an update.",
+     "If it loops again before the home screen appears, note the last logo and contact device support."
+    ],
+    [
+     "How do I add a second remote without losing the first?",
+     "Pair the new remote before removing any working controller.",
+     "Use the working remote to open Controllers & Bluetooth Devices, then Amazon Fire TV Remotes. Choose the option to add a remote and follow the prompt.",
+     "Confirm both remotes move the highlight before putting either away."
+    ],
+    [
+     "How do I get back to the Fire TV home screen?",
+     "Home on the stick remote and Home on the TV remote can lead to different menus.",
+     "Select the stick’s input with the TV remote, then press Home once on the Fire TV remote.",
+     "If the TV’s own menu comes back, check which remote you picked up."
+    ],
+    [
+     "What should I check before resetting my Fire TV?",
+     "A factory reset removes local setup and downloaded apps. It is a last resort.",
+     "Try an ordinary restart first. Confirm you can access your Amazon account, Wi-Fi details and any app sign-ins before considering a reset.",
+     "If only one app fails, troubleshoot that app and leave the device settings alone."
+    ]
+   ],
+   "sources": [
+    [
+     "Amazon · Fire TV setup",
+     "https://digprjsurvey.amazon.com/csad/help/node/G7HTKNXBW4GPXSH6"
+    ],
+    [
+     "Amazon · Pair a remote",
+     "https://digprjsurvey.amazon.com/csad/help/node/G56RUV6X2KGHMSWS"
+    ]
+   ],
+   "cases": [
+    [
+     "DStv decoder on HDMI 1",
+     "Note which input is free before connecting the Stick.",
+     "Keep the decoder remote separate from the TV remote that selects the source."
+    ],
+    [
+     "Weekend at a holiday cottage",
+     "Take the Stick's own power supply and paired remote along.",
+     "Ask the host which HDMI port you may use during your stay."
+    ],
+    [
+     "TV connected to an inverter",
+     "Check that both the television and the Stick's adaptor have power.",
+     "One may be running on backup while the other is off."
+    ],
+    [
+     "Wall-mounted lounge TV",
+     "Use the supplied HDMI extender if the Stick cannot sit comfortably behind the screen.",
+     "Keep cables clear of the adjustable wall bracket."
+    ],
+    [
+     "Remote stored in a drawer",
+     "Check that the batteries are fresh and face the markings in the compartment.",
+     "Use a matching pair when replacing them."
+    ],
+    [
+     "Bedroom and lounge Sticks",
+     "Match each remote to its room before starting.",
+     "Leave the second screen off while checking which Stick responds to the remote."
+    ],
+    [
+     "Older TV with a source button",
+     "Use the television's own controls to display its input choices.",
+     "Look for the HDMI label that matches the connected Stick."
+    ],
+    [
+     "Parents following along remotely",
+     "Ask them to describe the icon on the button before pressing it.",
+     "Wait for the new screen before giving another instruction."
+    ],
+    [
+     "TV switched off at the wall",
+     "Restore power to the Stick as well as the television.",
+     "Allow a full start-up before checking whether the remote responds."
+    ],
+    [
+     "TV in a shared student flat",
+     "Photograph the existing input arrangement without including any personal details.",
+     "Agree with your flatmates where the Fire TV remote will be kept."
+    ]
+   ]
+  },
+  {
+   "name": "Apps from the Amazon Appstore",
+   "tasks": [
+    [
+     "Where do I find an app on Fire TV?",
+     "Search on the stick itself to see the apps offered for that device.",
+     "Open Find or the search control on the home screen. Type the full name and read the developer line on the result.",
+     "If you only find videos, check the app publisher’s list of supported TV platforms."
+    ],
+    [
+     "What does Get or Download do?",
+     "It installs the app listed in the store. A subscription inside the app is a separate decision.",
+     "Read any price and account prompts before confirming. Wait for the download to finish.",
+     "When Open appears, launch the app once. Stop if it shows an unexpected payment request."
+    ],
+    [
+     "Why is an app available on Android but missing on Fire TV?",
+     "A phone release does not guarantee a Fire TV release. Even Fire TV models can have different software.",
+     "Check the publisher’s supported devices against the model under About and search its exact title in the Amazon Appstore.",
+     "If unsupported, use an officially supported device or casting method, where available."
+    ],
+    [
+     "How do I update a single Fire TV app?",
+     "The store listing is the simplest place to look for an update.",
+     "Find the installed app in the Appstore. Choose Update if offered, then leave the stick powered until it finishes.",
+     "If the button says Open, launch it and check the version inside the app before reinstalling anything."
+    ],
+    [
+     "How do I clear temporary files without signing out?",
+     "Clearing cache targets temporary files. Clearing data can erase local settings and your sign-in.",
+     "Go to Settings, Applications, Manage Installed Applications. Select the affected app and choose Clear Cache only.",
+     "Reopen the same screen in the app. If it still stalls, try an ordinary device restart."
+    ],
+    [
+     "Why does my app close as soon as it starts?",
+     "A failed launch can be limited to a single app or affect the whole device.",
+     "Try another installed app. If only one closes, force stop that app from Manage Installed Applications, reopen it and look for updates.",
+     "Record whether the crash happens before or after the sign-in screen."
+    ],
+    [
+     "How can I make room for an app?",
+     "Removing an unused download can free space without disturbing your other apps.",
+     "Check available storage first. Remove saved videos within their own app or uninstall one unused app whose login you still have.",
+     "Check the free space again before restarting the download."
+    ],
+    [
+     "How do I find an app I already installed?",
+     "The home row shows a selection, while the app library shows more.",
+     "Open the apps list and look for the icon. Highlight it and use the remote’s menu to move it if that option is available.",
+     "Launch it from the library. If it is missing there too, check Manage Installed Applications."
+    ],
+    [
+     "How do I remove an app I no longer use?",
+     "Uninstalling deletes local app data and does not usually cancel a paid subscription.",
+     "Check the billing account separately. Select the app under Manage Installed Applications and choose Uninstall if available.",
+     "Confirm it is gone from the library and check the subscription status with the billing provider."
+    ],
+    [
+     "Why is the app download stuck in the queue?",
+     "Another installation, low storage or a broken network connection can hold it up.",
+     "Check whether another update is moving. Verify free space and open a different store listing before retrying once.",
+     "If several downloads stay stuck, note the store error and check Amazon’s support guidance."
+    ]
+   ],
+   "sources": [
+    [
+     "Amazon · Get Fire TV apps",
+     "https://digprjsurvey.amazon.com/csad/help/node/GRDR6KJPL2FT6YHS"
+    ],
+    [
+     "Amazon · App cache",
+     "https://digprjsurvey.amazon.com/csad/help/node/GJZBJS5B8VBCGQ48"
+    ]
+   ],
+   "cases": [
+    [
+     "Fire TV from an overseas retailer",
+     "Check whether the publisher lists South Africa for this app on Fire TV.",
+     "Confirm the model as well as the country."
+    ],
+    [
+     "Prepaid LTE at home",
+     "Check how much anytime data is available before opening the store.",
+     "A separate night-time allocation may not apply during the day."
+    ],
+    [
+     "A shared lounge profile",
+     "Check the name shown on the Amazon account before proceeding.",
+     "Ask the account holder to review anything involving a purchase or personal data."
+    ],
+    [
+     "Moving to a replacement Stick",
+     "Look up the app in the account previously used on the old Stick.",
+     "Check which preferences need setting up again on this device."
+    ],
+    [
+     "Only a few megabytes free",
+     "Record the remaining space and check which installed apps take up the most room.",
+     "Avoid removing downloaded programmes somebody still needs."
+    ],
+    [
+     "Remote with a branded shortcut",
+     "Open the app's store entry from the Fire TV interface.",
+     "The printed button on the remote cannot confirm availability or installation status."
+    ],
+    [
+     "App installed for a sports event",
+     "Check whether the app is still needed for a replay or future match.",
+     "Review any recurring charge separately with the provider."
+    ],
+    [
+     "A child uses the Stick",
+     "Ask the adult who manages the device to review age restrictions.",
+     "Keep any purchase approval separate from the child's viewing controls."
+    ],
+    [
+     "App returns under a new brand",
+     "Find the publisher's announcement of the name change.",
+     "Check the developer information before trusting a different listing with familiar artwork."
+    ],
+    [
+     "Fibre being installed today",
+     "Wait for the installer to confirm internet access on your Wi-Fi.",
+     "Check any large transfers are using fibre rather than your phone's hotspot."
+    ]
+   ]
+  },
+  {
+   "name": "Installing apps on an Android phone",
+   "tasks": [
+    [
+     "How do I install an app from Google Play?",
+     "Use the Play Store on the phone that will run the app.",
+     "Search by name, confirm the publisher matches the official website, then choose Install. Review any purchase prompt separately.",
+     "When installation ends, open the app from its store page to verify the correct icon."
+    ],
+    [
+     "Why is the Install button missing?",
+     "Google Play may be showing an incompatible device, a restricted profile or an existing installation.",
+     "Read the message beside the app name and check the selected Google account and device.",
+     "If the publisher excludes this phone, use a supported alternative instead of forcing an installation."
+    ],
+    [
+     "What can I do when Google Play says Pending?",
+     "A queue can pause while another app updates or while waiting for the preferred network.",
+     "Check Manage apps & device, available storage and the download preference. Let the active update finish.",
+     "Retry just one app and watch whether its progress changes before restarting the phone."
+    ],
+    [
+     "How do I check whether an app is genuine?",
+     "Similar names and icons are common. The developer’s identity is more useful.",
+     "Follow the Play Store link from the developer’s own website. Compare the publisher name, support contact and privacy notice.",
+     "If the details disagree, close the listing without installing or signing in."
+    ],
+    [
+     "Do I need to give the app every permission?",
+     "Grant access for a feature you intend to use, when you use it.",
+     "Open the app’s permissions in Android settings. Leave unrelated permissions off and test the feature you need.",
+     "If an ordinary player demands SMS or contact access without a clear reason, stop and check with the publisher."
+    ],
+    [
+     "How can I update an app without losing my settings?",
+     "Use the existing store listing to update in place. Avoid uninstalling first.",
+     "Close the app, check the account and choose Update if offered. Keep the phone powered while it finishes.",
+     "Reopen the app and check a saved preference. If missing, verify that you are in the same profile."
+    ],
+    [
+     "Why can’t I find the icon after installation?",
+     "Android may add the app to the app drawer without putting a shortcut on the home screen.",
+     "Search all apps and open the Play Store listing. If Open works, add the shortcut from the launcher.",
+     "If it appears only in a work profile, check the profile rules before moving any data."
+    ],
+    [
+     "How do I free space without deleting my photos?",
+     "Start with replaceable files and review each item before removing it.",
+     "Check storage in Settings. Remove expired offline videos from their own app and clear only temporary cache where useful.",
+     "Reopen storage to confirm space increased. Avoid clearing app data unless you have a backup."
+    ],
+    [
+     "Should I install a file sent in a chat?",
+     "A message or a download code does not establish who built the file.",
+     "Leave unknown-source installation off. Look for an official Play listing linked by the developer and keep Play Protect enabled.",
+     "If you cannot verify a supported release, do not install the file or send your login details."
+    ],
+    [
+     "How do I check my Android version before installing?",
+     "The phone model and Android release help explain compatibility messages.",
+     "Open About phone in Settings and find Android version. Compare it with the minimum version on the app’s support page.",
+     "Check for a supported system update if needed. A newer Android version alone cannot guarantee app support."
+    ]
+   ],
+   "sources": [
+    [
+     "Google Play · Troubleshoot downloads",
+     "https://support.google.com/googleplay/answer/14122894?hl=en"
+    ]
+   ],
+   "cases": [
+    [
+     "Prepaid Android handset",
+     "Use your network's app to check the available data balance.",
+     "Compare it with the download size before using mobile data."
+    ],
+    [
+     "Phone bought second-hand",
+     "Check that Play Store displays your own Google account.",
+     "If it still belongs to the seller, ask them to resolve the account transfer."
+    ],
+    [
+     "School-managed tablet",
+     "Look for a school profile or a message about administrator approval.",
+     "Ask the school's IT team which apps are allowed."
+    ],
+    [
+     "Dual SIM for work and home",
+     "Check which line the phone uses for mobile data.",
+     "Select the authorised connection before downloading anything for work."
+    ],
+    [
+     "Handset with an SD card",
+     "Read the internal storage figure separately from the space on the card.",
+     "An empty memory card may not help with installing an app."
+    ],
+    [
+     "Public Wi-Fi at the library",
+     "Check the library's connection instructions and any session time limit.",
+     "Wait for a private network before entering sensitive account details."
+    ],
+    [
+     "Android phone without Play Store",
+     "Check the manufacturer's documentation for supported stores on this model.",
+     "Use only a distribution channel the app publisher officially endorses."
+    ],
+    [
+     "Family Link account",
+     "Ask the supervising adult to check for a pending approval.",
+     "Compare the child's age settings with the rating on the app listing."
+    ],
+    [
+     "Handset restored from backup",
+     "Look for other downloads still running after the restore.",
+     "Wait for that queue to settle before deciding that an app is missing."
+    ],
+    [
+     "Mobile bundle with app-specific data",
+     "Check whether the allowance covers Play Store downloads or only use within selected apps.",
+     "Use Wi-Fi if the terms are unclear."
+    ]
+   ]
+  },
+  {
+   "name": "Android TV and Google TV apps",
+   "tasks": [
+    [
+     "How do I install a TV app with the remote?",
+     "Search in the TV’s Apps section using the exact app name.",
+     "Select the store result rather than a programme with a similar name. Confirm the developer and choose Install if offered.",
+     "Open the TV app and check that you can reach its controls using only the directional pad."
+    ],
+    [
+     "Can I send an app from my phone to the TV?",
+     "Some Play listings offer installation on another compatible device signed into the same Google account.",
+     "Open the listing and inspect the device selector beside Install. Select only your TV if it appears.",
+     "Check the TV’s app list afterwards. Installing on the phone alone does not put the app on the TV."
+    ],
+    [
+     "Why is the TV missing from the device list?",
+     "The TV must support Google Play and the selected app must have a compatible release.",
+     "Check the signed-in account on both devices, then search directly from the TV’s Apps section.",
+     "If the TV runs a different platform, use that platform’s own store."
+    ],
+    [
+     "How do I open an app that is not on the first row?",
+     "The row of favourites is shorter than the full library.",
+     "Open Apps and expand the installed list. Select the icon, then look for Move or a similar option if you want a shortcut.",
+     "Return home and check that the shortcut opens the app in the expected profile."
+    ],
+    [
+     "Why can’t I select a button with the TV remote?",
+     "An app designed for a touch screen may not handle TV focus correctly.",
+     "Test the arrow keys in the TV menus, then look for a TV-specific release in the store.",
+     "If the menus work and the app still traps focus, report the exact screen to the developer."
+    ],
+    [
+     "How do I update apps on Google TV?",
+     "App updates and TV system updates are separate.",
+     "Open the Play Store on the TV, check the profile’s app management section and review pending updates. Install the one you need.",
+     "Reopen the app. If the store lists no update, check the publisher’s release information for your TV model."
+    ],
+    [
+     "How do I enter a TV sign-in code safely?",
+     "Pair only from a sign-in screen you opened on your own TV.",
+     "Use the service’s official address on your phone. Confirm the device name and account before authorising it. Never send the code in chat.",
+     "The TV should refresh. If it does not, generate a fresh code on the TV instead of sharing the old one."
+    ],
+    [
+     "How do I fix a TV app that opens to a blank screen?",
+     "First find out whether the failure affects the app or the entire TV interface.",
+     "Open Settings, Apps, select the app and try Force stop, then open it again. Clear cache only if necessary.",
+     "If even the home screen is blank, check the TV input and power before changing app data."
+    ],
+    [
+     "Why is an app missing in a child’s profile?",
+     "Profile controls can restrict the visible app list even when the TV already has the app.",
+     "Have the parent or account owner review the allowed apps and age rating from their own profile.",
+     "Return to the child’s profile and check access there. Leave restrictions in place if eligibility is unclear."
+    ],
+    [
+     "How do I check TV storage before installing a second player?",
+     "Small streaming boxes can run short of internal storage even when the TV itself has space.",
+     "Check storage on the device whose store you are using. Review large downloads before uninstalling any apps.",
+     "Confirm the available space changed on that same device, then try one installation at a time."
+    ]
+   ],
+   "sources": [
+    [
+     "Google TV · Install apps",
+     "https://support.google.com/googletv/answer/10050570?hl=en"
+    ],
+    [
+     "Google TV · Troubleshooting",
+     "https://support.google.com/googletv/answer/10070482?hl=en"
+    ]
+   ],
+   "cases": [
+    [
+     "Smart TV with an external media box",
+     "Read the operating system name on the screen you are using.",
+     "Choose the box's input if it runs Android TV."
+    ],
+    [
+     "Different TVs at home",
+     "Check the model number of the lounge set and the bedroom set separately.",
+     "Do not assume the same apps are offered on both."
+    ],
+    [
+     "Google TV in a rental unit",
+     "Ask whether the owner provides a guest profile.",
+     "Leave the property's saved accounts and paid apps unchanged when you finish."
+    ],
+    [
+     "Apps missing from a child's screen",
+     "Check the app list from the supervising adult's profile with their help.",
+     "Review the child's permitted apps before changing the TV."
+    ],
+    [
+     "TV connected to fixed wireless",
+     "Check the router's data balance and current signal.",
+     "Allow other app updates to finish before judging how quickly the TV responds."
+    ],
+    [
+     "Very small media box",
+     "Read the internal storage details on the box itself.",
+     "Check which preinstalled apps can actually be managed before trying to free space."
+    ],
+    [
+     "TV with a bilingual household",
+     "Use the app's published name when searching across interface languages.",
+     "Match the publisher and icon before selecting an unfamiliar translation."
+    ],
+    [
+     "Remote with a faulty OK button",
+     "Check whether the centre button selects another item on the home screen.",
+     "Use a supported replacement remote if selections do not register."
+    ],
+    [
+     "Apps installed by the retailer",
+     "Confirm whose Google account the TV is using.",
+     "Ask the retailer about any app that depends on their account to receive updates."
+    ],
+    [
+     "New television on home fibre",
+     "Let the television complete its initial software checks.",
+     "Confirm that the app list has finished loading before comparing it with your old TV."
+    ]
+   ]
+  },
+  {
+   "name": "Google Cast from Android",
+   "tasks": [
+    [
+     "How do I put a video on the TV from Android?",
+     "Use a Cast-enabled app and a receiver that supports Google Cast.",
+     "Connect both devices to the same home network, open the player, tap the Cast icon and choose the TV by name.",
+     "Start a short video. The TV should play it while the phone shows playback controls."
+    ],
+    [
+     "Why has the Cast icon disappeared?",
+     "An app may hide the icon when it cannot discover a compatible receiver.",
+     "Wake the TV, check the phone is on Wi-Fi and open another Cast-enabled app on that phone.",
+     "If the icon appears only in the second app, check the first app’s support for this type of content."
+    ],
+    [
+     "Why is the wrong television in my Cast list?",
+     "Nearby devices on a shared network can appear under similar names.",
+     "Check the receiver name in your TV settings. Ask the owner before renaming a shared device, and choose a label tied to the room.",
+     "Test with a neutral clip and stop immediately if the picture appears elsewhere."
+    ],
+    [
+     "Can I cast to a Fire TV Stick directly?",
+     "A Fire TV Stick is not automatically a Google Cast receiver. Support depends on the device and app.",
+     "Check the app’s supported destinations. Look for its TV app in the Amazon Appstore if you cannot see a Cast receiver.",
+     "Use a compatible receiver or the native TV app if the publisher supports one."
+    ],
+    [
+     "Can I use my phone while the video keeps playing?",
+     "With in-app casting, a receiver can often continue while the phone acts as a remote. Mirroring behaves differently.",
+     "Start from the player’s Cast button and leave the app for a moment without stopping playback.",
+     "If the TV shows your phone’s home screen, you are sharing the display. Switch to in-app casting when available."
+    ],
+    [
+     "How do I stop a Cast session properly?",
+     "Closing the app alone may leave a session playing on the receiver.",
+     "Return to the app that started playback, tap the active Cast icon and select Stop casting or Disconnect.",
+     "Look at the TV before leaving. If the video continues, stop it with the TV controls as well."
+    ],
+    [
+     "Why does casting fail just after I pick the TV?",
+     "Finding the TV and loading a particular video are separate steps.",
+     "Try a short, freely available clip in the same app. Then try another supported app on the same network.",
+     "If only a single title fails, check its device restrictions or report the title and error to the provider."
+    ],
+    [
+     "When should I use screen mirroring instead of the Cast button?",
+     "Mirroring is useful for your own material when you need to show the phone interface. It can expose notifications.",
+     "Close private apps and turn on Do Not Disturb. On supported Android devices, use the screen-casting option for your receiver.",
+     "Check with a photo first. Stop sharing before opening messages or entering account details."
+    ],
+    [
+     "Why can’t I change the TV volume from my phone?",
+     "The selected receiver may leave volume control to the TV or soundbar.",
+     "Start at a low level. Check the in-app volume control while the Cast icon is active, then try the TV remote.",
+     "If the remote works, use that output control. Avoid turning every device up at once."
+    ],
+    [
+     "How can I tell whether my phone or the TV is blocking Cast?",
+     "Compare devices while keeping the receiver and the network unchanged.",
+     "Use a second trusted phone with the same supported app if available. Compare the receiver lists without sharing any accounts.",
+     "If both lists are empty, check receiver settings and network isolation. If only one is empty, check that phone’s permissions."
+    ]
+   ],
+   "sources": [
+    [
+     "Google Cast · Troubleshooting",
+     "https://support.google.com/googlecast/answer/6123923"
+    ],
+    [
+     "Google · Android screen casting",
+     "https://support.google.com/chromecast/answer/6050397?hl=en"
+    ]
+   ],
+   "cases": [
+    [
+     "Guest cottage on separate Wi-Fi",
+     "Ask the owner which network serves the cottage TV.",
+     "The main house and cottage may have separate networks even on one fibre line."
+    ],
+    [
+     "Mesh Wi-Fi in a double-storey home",
+     "Check that both devices use the household network instead of a guest network.",
+     "Test near the TV before moving between floors."
+    ],
+    [
+     "Chromecast connected through an AV receiver",
+     "Check the receiver's selected input and the television's HDMI source.",
+     "Keep the receiver awake while you inspect the casting controls."
+    ],
+    [
+     "Android phone on a work network",
+     "Check whether your employer permits casting to the meeting room display.",
+     "Use the approved presentation network if one is provided."
+    ],
+    [
+     "Family member already casting",
+     "Ask them to end their session before starting your test.",
+     "Check the receiver's name so that you leave the other rooms undisturbed."
+    ],
+    [
+     "Phone and TV on a portable router",
+     "Check the router's list of connected devices if you manage it.",
+     "Confirm that both devices stay connected during the test."
+    ],
+    [
+     "Streaming box labelled Lounge",
+     "Check the name on the box itself against the Android device picker.",
+     "An equally named speaker may also appear in the list."
+    ],
+    [
+     "Phone using a battery saver",
+     "Keep the sending app open while checking the controls.",
+     "Compare its response before and after the phone screen goes to sleep."
+    ],
+    [
+     "School presentation on a projector",
+     "Ask which Cast receiver feeds the projector.",
+     "Use a test slide without pupil names before sharing anything on the big screen."
+    ],
+    [
+     "Router restarted after an outage",
+     "Wait for the receiver and phone to rejoin the same Wi-Fi.",
+     "Refresh the device list after both show a working connection."
+    ]
+   ]
+  },
+  {
+   "name": "AirPlay and iPhone",
+   "tasks": [
+    [
+     "How do I send an iPhone video to my TV?",
+     "Both the app and the receiving device need to support the selected playback method.",
+     "Join the same trusted Wi-Fi, open a video, look in the playback or Share controls for AirPlay and select your TV.",
+     "If only sound arrives, check that you selected a display instead of an audio speaker."
+    ],
+    [
+     "Where is Screen Mirroring on my iPhone?",
+     "The control for mirroring is in Control Centre, separate from the video player.",
+     "On a Face ID iPhone, swipe down from the top right. On older Home button models, swipe up from the bottom. Choose Screen Mirroring.",
+     "Pick your own display and check it shows the phone screen. Stop before opening private apps."
+    ],
+    [
+     "Why does AirPlay ask me for a code?",
+     "The receiver may require confirmation to keep other people from sharing to it.",
+     "Use only the code displayed on the intended TV and enter it on your own iPhone when prompted.",
+     "If no code appears on your TV, cancel and confirm the receiver name. Do not send an access code to support."
+    ],
+    [
+     "Why does the TV not appear in AirPlay?",
+     "A smart TV may support a different sharing system or have AirPlay turned off.",
+     "Confirm the model supports AirPlay, wake the receiver and check that both devices use the same local network.",
+     "If the TV appears in Screen Mirroring but not the player, check the app’s own support page."
+    ],
+    [
+     "Why does the TV show a black picture when I mirror a video?",
+     "Some apps allow their menus to be mirrored but restrict protected video output.",
+     "Stop mirroring and try a photo you took yourself. Then check for an official AirPlay control inside the video app.",
+     "If your photo works, use a supported playback route for the programme. Leave content protection intact."
+    ],
+    [
+     "Can I share a photo without showing my whole iPhone?",
+     "Sharing from Photos limits what you display compared with mirroring your entire screen.",
+     "Open just the photo you want, choose Share and look for AirPlay. Select your own TV and keep the photo open.",
+     "Stop sharing before browsing the rest of the library, then verify the TV is clear."
+    ],
+    [
+     "How do I disconnect AirPlay when I leave the room?",
+     "The stop control depends on whether you shared a video or mirrored the screen.",
+     "For video, return to the AirPlay picker and choose the iPhone. For mirroring, open Screen Mirroring and tap Stop Mirroring.",
+     "Make sure the TV no longer follows the phone before opening another app."
+    ],
+    [
+     "Why is my iPhone still playing sound through a speaker?",
+     "An earlier audio destination may still be selected.",
+     "Open the playback card in Control Centre and inspect the output list. Choose the intended screen or return audio to the iPhone.",
+     "Play a brief spoken clip at low volume and listen for the sound in the right room."
+    ],
+    [
+     "Can I use my iPhone with a TV that only supports Google Cast?",
+     "Some iPhone apps include their own Cast button. The AirPlay picker will not discover a Cast-only receiver.",
+     "Use a supported app and allow local network access for that trusted app if requested. Keep both devices on the same Wi-Fi.",
+     "If the Cast button is still missing, check the app’s listed destinations before buying an adapter."
+    ],
+    [
+     "Why does my iPhone connect to a TV automatically?",
+     "Automatic AirPlay suggestions can reconnect to a familiar device.",
+     "Open Settings, General and the AirPlay options. Review the automatic setting and choose to be asked first if available.",
+     "End the current session and play a new clip. Check which display is selected before pressing Play."
+    ]
+   ],
+   "sources": [
+    [
+     "Apple · AirPlay and mirroring",
+     "https://support.apple.com/en-gb/102661"
+    ],
+    [
+     "Apple · AirPlay troubleshooting",
+     "https://support.apple.com/en-gb/102587"
+    ]
+   ],
+   "cases": [
+    [
+     "Apple TV in the TV cabinet",
+     "Check the television's input label against the Apple TV cable.",
+     "Wake the box before looking for a code or a picture."
+    ],
+    [
+     "Smart TV with AirPlay built in",
+     "Check the exact model in the manufacturer's South African support information.",
+     "Confirm wireless sharing is enabled for your intended device."
+    ],
+    [
+     "Family photos on the lounge TV",
+     "Choose an album you are comfortable showing everyone.",
+     "Keep message previews and other private information off the shared display."
+    ],
+    [
+     "iPhone using hotel Wi-Fi",
+     "Ask whether the hotel has a room-specific AirPlay procedure.",
+     "Match any instructions to your room before selecting a nearby television."
+    ],
+    [
+     "Two lounge displays in the list",
+     "Confirm the room and device name on the intended TV.",
+     "Do not enter a code displayed in another room."
+    ],
+    [
+     "Home with a separate garden flat",
+     "Check where the iPhone last joined Wi-Fi.",
+     "The flat may have its own router even if the broadband account is shared."
+    ],
+    [
+     "Older iPhone with a physical Home button",
+     "Open Control Centre by swiping up from the bottom edge.",
+     "Check which display or speaker is currently selected."
+    ],
+    [
+     "Family member lending an iPhone",
+     "Let the owner operate Control Centre and confirm the destination.",
+     "Use an agreed test clip instead of browsing their photo library."
+    ],
+    [
+     "Apple TV sharing a screen with a console",
+     "Confirm the console has not taken over the TV's input.",
+     "Check the Apple TV picture before changing anything on the iPhone."
+    ],
+    [
+     "Video lesson for a study group",
+     "Start with a short clip that everyone is allowed to see.",
+     "Check whether the app supports AirPlay before sharing the lesson."
+    ]
+   ]
+  },
+  {
+   "name": "Wi-Fi and home networks",
+   "tasks": [
+    [
+     "How do I know whether my phone and TV share a network?",
+     "Matching Wi-Fi names are a first clue. Some networks also separate connected devices.",
+     "Check the network name on both screens. If one device is on a guest network, switch both to the same trusted private network with permission.",
+     "Try discovering the TV from a supported app. Internet access alone does not prove local access."
+    ],
+    [
+     "Why can’t my TV find a Wi-Fi network my phone can see?",
+     "Older receivers may support fewer Wi-Fi bands or security modes than a recent phone.",
+     "Check the TV specifications and refresh the network list near the router. Look for a compatible network offered by the owner.",
+     "If other networks appear, ask the owner about supported bands. Keep encryption enabled."
+    ],
+    [
+     "Is a wired connection worth testing?",
+     "Ethernet can separate a wireless coverage problem from a playback problem.",
+     "If your TV or approved adapter has Ethernet, connect it to your own router and confirm the TV reports a wired connection.",
+     "Replay the same clip at the same quality. Improvement points toward the wireless link rather than the app."
+    ],
+    [
+     "How can I check for a weak signal behind the TV?",
+     "A large screen and closed cabinets can obstruct a wireless connection.",
+     "Check the receiver’s own network status. If practical, move the router into the open or use the supplied stick extender.",
+     "Compare the signal and repeat the same playback test before changing any other setting."
+    ],
+    [
+     "Why does streaming get worse in the evening?",
+     "Busy home networks and busy services can both produce evening stalls.",
+     "Try the same clip at two times. With permission, pause one large download and repeat the evening test.",
+     "If several unrelated services slow down together, give your internet provider the times and connection type."
+    ],
+    [
+     "Can I use a phone hotspot for a short test?",
+     "A hotspot can help isolate home Wi-Fi trouble but uses mobile data and may not support device discovery.",
+     "Check the data allowance, set a password and connect the TV for one short test in its own app.",
+     "Disconnect afterwards and restore the usual network. A working hotspot does not establish that casting will work."
+    ],
+    [
+     "Why does Wi-Fi say connected but nothing loads?",
+     "The TV may be connected locally without reaching the internet.",
+     "Open a second TV app and try a web page on a phone using the same Wi-Fi, with mobile data off briefly.",
+     "If both fail, check the provider’s service status. If only the TV fails, review its date and network settings."
+    ],
+    [
+     "How do I reconnect after a Wi-Fi password change?",
+     "A saved connection can keep using the old password.",
+     "Confirm the new details privately with the network owner. Forget only that network on the TV and reconnect using the new password.",
+     "Launch a TV app and reconnect the phone separately. Never include the password in a support message."
+    ],
+    [
+     "Why does casting fail on guest Wi-Fi when streaming works?",
+     "Guest isolation can allow internet access while preventing devices from seeing one another.",
+     "Ask the network owner whether a private connection for your devices is available. Use the TV’s own app if supported.",
+     "Keep guest protections in place. If ordinary playback works, report a discovery issue rather than a speed problem."
+    ],
+    [
+     "Should I restart the router or the streaming device first?",
+     "Start with the device that has the problem. A router restart interrupts everyone.",
+     "Restart the receiver normally and retest. Check another device before arranging a router restart with the owner.",
+     "If several devices still fail, record the router lights and problem time for the provider. Leave the reset pin alone."
+    ]
+   ],
+   "sources": [
+    [
+     "Google · Wi-Fi connection help",
+     "https://support.google.com/chromecast/answer/7566322"
+    ],
+    [
+     "Google · Home network security",
+     "https://support.google.com/googlehome/answer/9216542"
+    ]
+   ],
+   "cases": [
+    [
+     "Fibre with a separate ONT",
+     "Note the light labels on the fibre terminal and router separately.",
+     "Share those readings with the provider without unplugging the fibre."
+    ],
+    [
+     "Fixed LTE connection",
+     "Check the router's mobile signal and the TV's Wi-Fi strength separately.",
+     "Compare the readings before moving the router to another window."
+    ],
+    [
+     "Backup power for the router",
+     "Check whether the fibre terminal also has backup power.",
+     "A visible Wi-Fi name does not prove that the outside connection is working."
+    ],
+    [
+     "Garden cottage using the main router",
+     "Test beside the main router and again inside the cottage.",
+     "Note any drop across the outside wall or courtyard."
+    ],
+    [
+     "Fibre package with a usage policy",
+     "Read the current usage figures and the provider's fair-use terms.",
+     "Ask whether any restriction is active before changing equipment."
+    ],
+    [
+     "Wireless network in a block of flats",
+     "Confirm the full network name with the person who set it up.",
+     "Nearby flats may have routers with similar default names."
+    ],
+    [
+     "Household with a mesh system",
+     "Check whether the closest mesh point is online.",
+     "Compare a connection near that point with one near the main router."
+    ],
+    [
+     "Prepaid mobile router",
+     "Check the expiry date of your anytime bundle as well as its balance.",
+     "Confirm which SIM is in the router before buying data."
+    ],
+    [
+     "Home office sharing the line",
+     "Arrange a short test outside work calls and online classes.",
+     "Record which applications are active at the time of the check."
+    ],
+    [
+     "New internet service provider",
+     "Use the support instructions for the new router model.",
+     "Check whether the television is still looking for the old wireless network."
+    ]
+   ]
+  },
+  {
+   "name": "Playback and buffering",
+   "tasks": [
+    [
+     "How do I tell whether the app or the connection is freezing?",
+     "A short comparison tells you more than a single speed test.",
+     "Repeat the same section, then play another video in the same app and a video in a different app. Keep the device and network unchanged.",
+     "Only one failing title points to the source. Several failing apps warrant a network check."
+    ],
+    [
+     "Why does a video stop at exactly the same second?",
+     "A repeatable fault at one point can follow the video rather than the TV.",
+     "With an on-demand title, seek just past that point if available. Try the same section on another supported device after stopping the first.",
+     "Send the title, timestamp and app version to its publisher if the fault follows the video."
+    ],
+    [
+     "How can I test buffering without permanently lowering quality?",
+     "A temporary quality change is a diagnostic test, not a required setting.",
+     "Note the original choice, compare a short section at a lower setting if offered, then restore the original quality.",
+     "If only the lower setting works, compare the original again nearer the router or on a wired connection."
+    ],
+    [
+     "Why does the picture stop while I can still hear sound?",
+     "The video path may have stalled while the audio continues.",
+     "Pause and resume once. Check whether the player’s controls respond, then compare another title at the same quality.",
+     "If controls freeze too, reopen the app. If only the image freezes, note the title and display mode."
+    ],
+    [
+     "Why do live programmes fall behind after a pause?",
+     "Some players resume from the paused position and keep a delay from live playback.",
+     "Look for Live or Jump to live before restarting the app. Moving to the live point skips the missed section.",
+     "Compare the player’s progress marker with its live edge. A delay from other broadcasts can still be normal."
+    ],
+    [
+     "What should I record before reporting repeated buffering?",
+     "A short record of the failure lets support repeat your test.",
+     "Note the app, model, time zone, start time, visible error and whether another programme worked immediately afterwards.",
+     "Check any screenshot for names, codes and private playback addresses. Send only the details needed to identify the failure."
+    ],
+    [
+     "Why does the video stop after the TV wakes up?",
+     "A player may try to resume before the network has reconnected.",
+     "Return to the TV home screen, check its network status and reopen the same title from the app rather than the recent-items tile.",
+     "If a fresh launch works after every wake, check the device and app for updates before changing the router."
+    ],
+    [
+     "How do I troubleshoot a slow streaming box without a reset?",
+     "A sluggish menu as well as a stuttering video suggests a device issue worth testing first.",
+     "Close the player, check free storage and ensure air can circulate. Restart normally after any update completes.",
+     "Test the menus before opening a single app. If the box feels unusually hot, power it down and seek manufacturer advice."
+    ],
+    [
+     "Why does playback fail when another screen starts?",
+     "An account limit and a busy connection can look similar.",
+     "Stop the first session properly, wait for the service to release it, then try the second screen by itself. Read any exact error message.",
+     "Check the plan’s simultaneous-use rules before repeating the test. Do not share credentials to troubleshoot."
+    ],
+    [
+     "How do I check whether a playback update helped?",
+     "A repeatable comparison needs the same device, programme and network.",
+     "Write down the old version and error. Use the official store update and replay a short section that previously stalled.",
+     "If the symptom changes, keep the old and new error descriptions. Avoid changing other settings during the comparison."
+    ]
+   ],
+   "sources": [
+    [
+     "Google TV · Fix playback issues",
+     "https://support.google.com/googletv/answer/10070482?hl=en"
+    ],
+    [
+     "Amazon · Fire TV app problems",
+     "https://digprjsurvey.amazon.com/csad/help/node/GYANE8DXAEUXTTFX"
+    ]
+   ],
+   "cases": [
+    [
+     "Live rugby on the lounge TV",
+     "Record the match clock and the actual time of the interruption.",
+     "Compare with a recorded interview or highlights clip on the same screen."
+    ],
+    [
+     "Catch-up episode",
+     "Write down the episode number and time shown on the player.",
+     "Check whether the same section stalls after starting from a little earlier."
+    ],
+    [
+     "TV on fixed LTE",
+     "Note the router's signal and the remaining bundle balance at the time of the pause.",
+     "Repeat a short test when reception is steady."
+    ],
+    [
+     "Children gaming on the same connection",
+     "Ask whether a console is downloading a large update.",
+     "Run the same video again after the download finishes."
+    ],
+    [
+     "Playback after a power interruption",
+     "Wait for the fibre terminal and router to reconnect fully.",
+     "Compare resuming the interrupted programme with starting another title."
+    ],
+    [
+     "Film watched through an external box",
+     "Check whether the box's own menu also stops responding.",
+     "Use its remote and the television remote separately to identify which device is stuck."
+    ],
+    [
+     "Steady picture until the evening",
+     "Note the time of the first pause and your usual viewing quality.",
+     "Repeat the check earlier in the day without changing screens."
+    ],
+    [
+     "TV on a wired connection",
+     "Check that the television reports Ethernet as active.",
+     "Compare playback with another device connected to the same router at the same time."
+    ],
+    [
+     "Phone screen mirrored to the TV",
+     "Watch the handset during the pause and note whether its own picture moves.",
+     "Compare with a short clip stored locally on the phone."
+    ],
+    [
+     "Mobile viewing on a small bundle",
+     "Choose a brief scene you can replay without using much data.",
+     "Record the original quality setting so you can restore it later."
+    ]
+   ]
+  },
+  {
+   "name": "Sound and lip sync",
+   "tasks": [
+    [
+     "Why is there a picture but no sound?",
+     "Audio may be muted at the player, display or external speaker.",
+     "Set a low volume, unmute the active output and play a familiar spoken clip. Check whether headphones are still connected.",
+     "If another app has sound, look at the first app’s selected audio track."
+    ],
+    [
+     "How can I tell whether sound arrives early or late?",
+     "Use a close-up of speech or a visible clap. Music alone is hard to judge.",
+     "Watch the same moment twice. Note whether the sound occurs before the movement or after it.",
+     "Compare another title. Change a global delay only if the pattern repeats across sources."
+    ],
+    [
+     "How can I check whether a soundbar is adding delay?",
+     "Temporarily taking the soundbar out of the audio path isolates one possible cause.",
+     "Note the current output, select the TV speakers if available and play the same scene at low volume.",
+     "If timing improves, restore the soundbar and check its sync or processing options one at a time."
+    ],
+    [
+     "Why does my Bluetooth audio lag behind the picture?",
+     "Wireless audio and sound processing can add delay that is not present through the TV speakers.",
+     "Play a spoken scene on the built-in speakers, then compare the paired headphones with other settings unchanged.",
+     "If only Bluetooth lags, check the headset’s supported low-latency options or use a wired output where available."
+    ],
+    [
+     "What should I do before changing an audio delay slider?",
+     "A delay setting may apply to all apps on that device.",
+     "Take a note of the original value. On a device with a sync tool, use the test pattern and adjust one small step at a time.",
+     "Check speech in a second app. Restore the original value if another source sounds worse."
+    ],
+    [
+     "Why do voices sound faint compared with music?",
+     "The audio mix or speaker configuration can affect dialogue clarity.",
+     "Open the player’s audio menu and compare a stereo track if available. Keep volume low when switching.",
+     "If dialogue improves, check that the TV output matches the speakers you use. Restore the previous option if it makes no difference."
+    ],
+    [
+     "Why do I hear the same words twice?",
+     "Two active audio paths can create an echo even at the correct volume.",
+     "Pause nearby devices, then check whether the TV and an external speaker are both playing. Choose a single output for comparison.",
+     "If the echo disappears, keep the preferred output and review the other device’s automatic playback setting."
+    ],
+    [
+     "How do I choose the spoken language without changing subtitles?",
+     "Audio tracks and subtitles usually have separate controls in the video player.",
+     "Open the audio or language menu during playback. Choose a track that lists the language you want, then leave the caption setting unchanged.",
+     "Check a second scene. If the track is absent, ask the provider what is available for that title."
+    ],
+    [
+     "Why does the sound drop out after switching HDMI inputs?",
+     "The TV and external audio device may need to recognise each other again.",
+     "Return to the intended input, wait for the picture and reselect the correct audio output. Check cable seating with equipment powered off.",
+     "If internal speakers work, isolate the external connection before changing any player settings."
+    ],
+    [
+     "How do I report a sound issue that comes and goes?",
+     "A useful report separates silence, delay and distortion.",
+     "Note the output type, title, time in the programme and what happens when you pause. Compare the same moment with a different output if possible.",
+     "Tell support whether the fault follows the title or the audio device. Keep account information out of the report."
+    ]
+   ],
+   "sources": [
+    [
+     "Amazon · Audio sync",
+     "https://digprjsurvey.amazon.com/csad/help/node/GRZKUFGWX49Z6SWC"
+    ],
+    [
+     "Google · Sound issues",
+     "https://support.google.com/googletv/answer/16995384"
+    ]
+   ],
+   "cases": [
+    [
+     "TV with a separate soundbar",
+     "Check whether the soundbar uses HDMI, optical cable or Bluetooth.",
+     "Use the same short scene when comparing it with the television speakers."
+    ],
+    [
+     "Decoder and streaming box",
+     "Keep the TV's sound output unchanged when switching between the two inputs.",
+     "Note which source shows the difference in speech or timing."
+    ],
+    [
+     "Live sport with radio commentary",
+     "Mute the separate radio feed while checking the television.",
+     "Different broadcast paths can introduce a timing difference even when the TV works correctly."
+    ],
+    [
+     "Afrikaans or English audio option",
+     "Check which soundtrack is selected for the current programme.",
+     "Choose the original track for a comparison if the alternatives use dubbed voices."
+    ],
+    [
+     "Home cinema receiver",
+     "Note the receiver's current listening mode and input.",
+     "Change just one control at a time so you can put the original setup back."
+    ],
+    [
+     "Wireless headphones at night",
+     "Reduce the level before switching between headphones and speakers.",
+     "Use a quiet spoken scene to check whether the delay changes."
+    ],
+    [
+     "Newsreader in the studio",
+     "Choose a close-up where the presenter's mouth is clearly visible.",
+     "Compare that segment with a recorded bulletin on another channel or app."
+    ],
+    [
+     "Two people controlling volume",
+     "Agree which remote will be used during the check.",
+     "Read the volume indicator on the device that is actually producing the sound."
+    ],
+    [
+     "TV restarting after backup power",
+     "Allow the connected speakers to finish starting before testing.",
+     "Check whether the television has returned to its built-in speakers."
+    ],
+    [
+     "Video with loud background music",
+     "Compare a quiet conversation with the busier scene.",
+     "Check whether any available speech enhancement changes clarity without making the overall volume uncomfortable."
+    ]
+   ]
+  },
+  {
+   "name": "Captions and accessibility",
+   "tasks": [
+    [
+     "How do I turn on captions for one programme?",
+     "Look for CC, a speech bubble or a subtitle menu while the video is playing.",
+     "Open playback controls, select the available caption language and resume during a section with dialogue.",
+     "If nothing appears, try another title marked as captioned before changing system settings."
+    ],
+    [
+     "How do I make subtitles easier to read?",
+     "Size and background contrast often matter more than brightness.",
+     "Check the player’s caption style first, then the device accessibility settings if the app follows system preferences. Try a larger font and a dark background.",
+     "Check a bright scene from your usual seat. Some apps draw their own subtitles."
+    ],
+    [
+     "Why do two sets of subtitles appear?",
+     "Both the player and a device caption feature may be displaying text, or one set may be embedded in the video.",
+     "Turn off the player’s captions briefly. Look for an active device caption feature before changing it.",
+     "If text remains in the video itself, it may be part of the picture. Restore any accessibility settings used by others."
+    ],
+    [
+     "What is the difference between subtitles and closed captions?",
+     "Subtitles often show translated dialogue. Closed captions may also describe sounds and identify speakers.",
+     "Look for a CC or SDH track in the desired language and compare it with the regular subtitle track.",
+     "Choose the version that conveys the information you need. Available tracks depend on the title."
+    ],
+    [
+     "How do I find audio description for a film?",
+     "Audio description is an additional spoken track explaining visual details.",
+     "Open the player’s audio track list and look for the language followed by Audio Description or AD. Start a scene with little dialogue.",
+     "Listen for narration of the action. If absent, check the title’s accessibility information."
+    ],
+    [
+     "Why does the TV read menu items out loud?",
+     "A screen reader speaks menus, while audio description narrates the programme itself.",
+     "Pause the video and move between menu items. If the focus is spoken, review the device’s screen reader setting with the person who uses it.",
+     "Keep required accessibility features enabled. For film narration only, check the selected audio track."
+    ],
+    [
+     "Why are captions out of time with the speech?",
+     "A timing issue may affect a single caption track or follow a playback delay.",
+     "Pause and resume, then reselect the subtitle track. Compare another language or another captioned title if available.",
+     "Note the first moment the text drifts. Avoid changing the TV’s audio delay for a caption-only issue."
+    ],
+    [
+     "Can I change the menu language and keep my audio choices?",
+     "The device language, app profile and playback tracks can be separate settings.",
+     "Record the current choices and change only the app’s display language if available. Reopen the title and check the audio menu.",
+     "If the spoken language changes as well, choose the track again and check profile preferences."
+    ],
+    [
+     "Why are the bottom lines of subtitles cut off?",
+     "A zoomed player or TV picture mode can crop the edges of the video.",
+     "Check whether the playback controls also lose their edges. Try the original aspect ratio or a screen-fit option before adjusting text size.",
+     "Check both a wide and a standard picture. Restore the previous mode if the crop is in the video itself."
+    ],
+    [
+     "How can I make navigation easier with just the remote?",
+     "Visible focus and predictable shortcuts reduce the number of button presses needed.",
+     "Use the arrow keys to reach Play, Pause and Captions. Check accessibility options for text scaling or focus support if available.",
+     "If a control cannot be reached, record the last item that received focus and tell the app developer."
+    ]
+   ],
+   "sources": [
+    [
+     "Google · Android TV accessibility",
+     "https://support.google.com/androidtv/answer/6123320?hl=en"
+    ],
+    [
+     "Google TV · Accessibility settings",
+     "https://support.google.com/googletv/answer/10070337?hl=en-GB"
+    ]
+   ],
+   "cases": [
+    [
+     "isiZulu or isiXhosa dialogue",
+     "Check the language list for this specific episode and the description of each track.",
+     "Spoken language and available captions can differ."
+    ],
+    [
+     "Afrikaans subtitles on an English film",
+     "Check the subtitle list separately from the audio choices.",
+     "Read a short exchange before deciding whether the selected translation suits you."
+    ],
+    [
+     "Viewer who is hard of hearing",
+     "Ask whether the viewer needs sound cues such as a ringing phone.",
+     "Check for a caption track marked CC or SDH."
+    ],
+    [
+     "Live sport with a scoreboard",
+     "Check whether text covers the score or match clock during play.",
+     "Try an alternative position if the app offers one."
+    ],
+    [
+     "Family member using a screen reader",
+     "Ask before changing the spoken menu feedback.",
+     "Confirm that the viewer can still navigate back to the home screen independently."
+    ],
+    [
+     "Classroom video with technical terms",
+     "Pause at an important term and compare it with the printed material.",
+     "Automatic captions can misinterpret names, numbers and subject vocabulary."
+    ],
+    [
+     "Watching from the back of the lounge",
+     "Test whether the viewer can follow two lines of dialogue from their regular seat.",
+     "Check readability against a bright outdoor scene."
+    ],
+    [
+     "Documentary with multiple speakers",
+     "Look for a track that identifies who is speaking.",
+     "Check a section with an off-screen speaker as well as a close-up."
+    ],
+    [
+     "Show moved to a different device",
+     "Compare the available accessibility controls on each device.",
+     "A setting saved on the tablet may need to be selected again on TV."
+    ],
+    [
+     "Streaming service with separate profiles",
+     "Confirm whose profile is open before changing a preference.",
+     "Switch back to the viewer's own profile and check the same episode again."
+    ]
+   ]
+  }
+ ],
+ "home": "/en-za"
+}
