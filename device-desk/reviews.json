@@ -1,0 +1,56 @@
+{
+  "checked": "Sources checked on",
+  "assistance": "Message KIM on WhatsApp",
+  "open": "Read the guide",
+  "related": "Related questions",
+  "articles": [
+    {
+      "topic": 10,
+      "task": 6,
+      "keep": 5,
+      "title": "Why your Samsung TV reads menus aloud",
+      "description": "Find out whether Voice Guide or audio description is speaking on your Samsung TV. Check the setting safely when someone in the family uses a screen reader.",
+      "question": "Why does my Samsung TV read the menus out loud?",
+      "answer": "If the TV announces a channel, the volume or each menu item you highlight, Samsung’s Voice Guide is probably on. A voice that describes what someone does between lines of dialogue is usually part of the programme’s audio description track.",
+      "heading": "Check Voice Guide on a shared Samsung TV",
+      "steps": [
+        "Pause the programme. Press Home and move between two ordinary menu items. Listen for their names as you move the highlight.",
+        "Ask everyone who uses the TV whether they rely on spoken menus. If someone does, leave Voice Guide on and check the programme’s audio options instead.",
+        "On models with this menu, open Home, then Menu, Settings and All Settings. Select General & Privacy, then Accessibility.",
+        "Open Voice Guide Settings. Check Voice Guide and switch it off only if nobody needs it. If your menus differ, check the manual for your TV model."
+      ],
+      "test": "Return to Home and move the highlight again. Ask the person who uses the screen reader to check that they can still find and open their usual app. Don’t judge the result inside Accessibility Shortcuts, which Samsung says can still speak when Voice Guide is off.",
+      "sections": [
+        [
+          "A voice starts when you hold the volume button",
+          "Holding the volume button on a Samsung Smart Remote for at least two seconds opens Accessibility Shortcuts. If that’s the only menu you hear, close it and try a short press to change the volume."
+        ],
+        [
+          "The voice describes the programme",
+          "Check the audio tracks for that episode in the viewer’s own profile. If available, compare the ordinary track with the one marked Audio Description in the same language. On a supported broadcast, look under Accessibility for Audio Description. Keep any subtitles the viewer needs."
+        ],
+        [
+          "Only the streaming box speaks",
+          "Compare the TV’s Home screen with the menu you reach using the box’s remote. If only the box speaks, check its accessibility settings with the person who uses it. If the TV still announces ordinary menus with Voice Guide off, tell Samsung support the model number and which screen or button triggers the voice."
+        ]
+      ],
+      "sources": [
+        [
+          "Samsung South Africa – Voice Guide and the remote shortcut",
+          "https://www.samsung.com/za/support/tv-audio-video/how-to-disable-the-voice-guide-function-on-your-samsung-tv/"
+        ],
+        [
+          "Samsung South Africa – Voice Guide and audio description",
+          "https://www.samsung.com/za/business/sustainability/accessibility/tv-audio/"
+        ]
+      ],
+      "related": [
+        5,
+        8,
+        10
+      ],
+      "date": "2026-12-26",
+      "path": "/device-help/10-why-does-the-tv-read-menu-items-out-loud-family-member-using-a-screen-reader.html"
+    }
+  ]
+}

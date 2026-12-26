@@ -18,10 +18,12 @@ const nextConfig = {
     minimumCacheTTL: 60 * 60 * 24 * 30,
   },
   async redirects() {
+    const { default: guideRedirects } = await import("./device-desk/redirects.json", { with: { type: "json" } });
     // Legacy flat routes that shipped with fake aggregateRating, a stale
     // Vercel preview SITE_URL, and duplicate content with the canonical
     // /[locale]/* tree. 301 to the canonical English equivalents.
     return [
+      ...guideRedirects,
       // Exact legacy URLs from the 2 December 2026 GSC export. Their
       // locale-prefixed equivalents are published and listed in the sitemap.
       { source: "/communities/portuguese", destination: "/en-za/communities/portuguese", statusCode: 301 },

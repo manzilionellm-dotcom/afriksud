@@ -57,3 +57,13 @@ details[open] summary{color:var(--accent)}
 footer.wrap{padding:25px 0 42px;font-size:.87rem}
 @media(max-width:600px){.tiles{grid-template-columns:1fr}.contact{display:block}.wa{display:block;margin-top:18px}.mark{display:none}.brand{max-width:50%}header a:last-child{max-width:48%}h1{letter-spacing:-.035em}.tools button{font-size:.8rem}.intro{margin-top:30px}}
 @media print{header,.tools,nav,footer,.other,.contact,section:not(.card){display:none!important}.card{box-shadow:none}.wrap{width:100%}body{font-size:12pt}.test{break-inside:avoid}}
+
+.wa{white-space:normal;overflow-wrap:anywhere;flex-shrink:0;max-width:min(100%,17rem)}
+.crumbs{display:block;color:var(--muted);line-height:2}
+.review ol{padding-inline-start:1.55rem}
+.review li{padding-inline-start:.35rem;margin-block:.9rem}
+.review li::marker{font-weight:750;color:var(--accent)}
+.review .refs p{font-size:.9rem;color:var(--muted)}
+main{overflow-wrap:anywhere}
+@media(max-width:600px){.wa{max-width:100%}}
+@media print{.review section{display:block!important}}
