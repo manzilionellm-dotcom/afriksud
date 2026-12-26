@@ -1,3 +1,5 @@
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
 import viewingGuideUrls from "../lib/viewing-guide-paths.json";
 import { footballSitemapEntries } from "../lib/seo/football-guides";
 // app/sitemap.ts
@@ -201,6 +203,23 @@ function existingSitemap(): MetadataRoute.Sitemap {
   return entries;
 }
 
-export default function sitemap(): MetadataRoute.Sitemap {
+function mainPages(): MetadataRoute.Sitemap {
   return [...existingSitemap(), ...viewingGuideUrls.map(url => ({ url })), ...footballSitemapEntries()];
+}
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const pages = mainPages();
+  // Reuse the canonical URLs emitted by device-desk/render.mjs before next build.
+  const source = join(process.cwd(), "public", "device-help", "map.xml");
+  if (process.env.NODE_ENV !== "production" && !existsSync(source)) return pages;
+  const xml = readFileSync(source, "utf8");
+  const seen = new Set(pages.map(page => page.url));
+  for (const match of Array.from(xml.matchAll(/<loc>([^<]+)<\/loc>/g))) {
+    const url = match[1];
+    if (!seen.has(url)) {
+      pages.push({ url });
+      seen.add(url);
+    }
+  }
+  return pages;
 }
