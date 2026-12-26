@@ -1,0 +1,103 @@
+{
+  "site": "iptvmzansi.com",
+  "date": "2026-12-26",
+  "stage": "local build before merge",
+  "base": "e0b989d3603944b320bfea5f204ec22eb2347a1d",
+  "baseline_deployment": "dpl_nuGDQNEUYbuSomz8barP9okpyAg6",
+  "review_commit": "65d74d6a88113dd36199c8e48b11d148fa6ebd4d",
+  "pr": "https://github.com/manzilionellm-dotcom/afriksud/pull/78",
+  "baseline": {
+    "guides": 1000,
+    "verified_200": 1000,
+    "identical_to_production_build": 1000,
+    "different_answer_action_test_sets": 100,
+    "questions_per_set": 1,
+    "contexts_per_question": 10
+  },
+  "change": {
+    "new_urls": 0,
+    "expanded_existing": 1,
+    "permanent_redirects": 9,
+    "unreviewed_guides_still_available": 990,
+    "reviewed_paths": [
+      "/device-help/10-why-does-the-tv-read-menu-items-out-loud-family-member-using-a-screen-reader.html"
+    ],
+    "sitemap_section": [
+      "/device-help/10-why-does-the-tv-read-menu-items-out-loud-family-member-using-a-screen-reader.html",
+      "/device-help/index.html"
+    ]
+  },
+  "qa": {
+    "issued_utc": "2026-12-26T11:52:19.920683+00:00",
+    "html_checked": 992,
+    "contact_links_with_visible_support": 992,
+    "results": "pass",
+    "next_build": "pass",
+    "canonical_and_internal_links": "pass",
+    "sitemap_and_robots": "pass",
+    "local_responses": {
+      "/device-help/10-why-does-the-tv-read-menu-items-out-loud-family-member-using-a-screen-reader.html": 200,
+      "/device-help/index.html": 200,
+      "/device-help/desk.css": 200,
+      "/device-help/desk.js": 200,
+      "/device-help/10-why-does-the-tv-read-menu-items-out-loud-isizulu-or-isixhosa-dialogue.html": 308,
+      "/device-help/10-why-does-the-tv-read-menu-items-out-loud-afrikaans-subtitles-on-an-english-film.html": 308,
+      "/device-help/10-why-does-the-tv-read-menu-items-out-loud-viewer-who-is-hard-of-hearing.html": 308,
+      "/device-help/10-why-does-the-tv-read-menu-items-out-loud-live-sport-with-a-scoreboard.html": 308,
+      "/device-help/10-why-does-the-tv-read-menu-items-out-loud-classroom-video-with-technical-terms.html": 308,
+      "/device-help/10-why-does-the-tv-read-menu-items-out-loud-watching-from-the-back-of-the-lounge.html": 308,
+      "/device-help/10-why-does-the-tv-read-menu-items-out-loud-documentary-with-multiple-speakers.html": 308,
+      "/device-help/10-why-does-the-tv-read-menu-items-out-loud-show-moved-to-a-different-device.html": 308,
+      "/device-help/10-why-does-the-tv-read-menu-items-out-loud-streaming-service-with-separate-profiles.html": 308
+    },
+    "chromium": [
+      [
+        "/device-help/10-why-does-the-tv-read-menu-items-out-loud-family-member-using-a-screen-reader.html",
+        375,
+        "JS",
+        "click intercepted"
+      ],
+      [
+        "/device-help/index.html",
+        375,
+        "JS",
+        "click intercepted"
+      ],
+      [
+        "/device-help/10-why-does-the-tv-read-menu-items-out-loud-family-member-using-a-screen-reader.html",
+        1366,
+        "JS",
+        "click intercepted"
+      ],
+      [
+        "/device-help/index.html",
+        1366,
+        "JS",
+        "click intercepted"
+      ],
+      [
+        "/device-help/10-why-does-the-tv-read-menu-items-out-loud-family-member-using-a-screen-reader.html",
+        320,
+        "no JS",
+        "actionability only"
+      ],
+      [
+        "/device-help/index.html",
+        320,
+        "no JS",
+        "actionability only"
+      ]
+    ],
+    "messages_sent": 0,
+    "sources": [
+      "https://www.samsung.com/za/business/sustainability/accessibility/tv-audio/",
+      "https://www.samsung.com/za/support/tv-audio-video/how-to-disable-the-voice-guide-function-on-your-samsung-tv/"
+    ]
+  },
+  "production": {
+    "published": "pending verification",
+    "indexed": "NON MESURÉ",
+    "impressions": "NON MESURÉ",
+    "clicks": "NON MESURÉ"
+  }
+}
